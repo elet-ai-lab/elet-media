@@ -43,4 +43,4 @@ The support service is designed to expire confirmed reports after 90 days and re
 
 ## Privacy and deletion requests
 
-The project owner personally handles pilot privacy requests. Use the private contact in your invitation. If you have no verified contact, wait before sharing details. Say which kind of data the request concerns and ask how to identify it privately. Do not post a receipt, account name or diagnostic report in an issue. For vulnerabilities, see [private reporting](SECURITY.md).
+The project owner personally handles pilot privacy requests. For privacy questions or a deletion request, email `media@elet.ai`. Say which kind of data the request concerns and ask how to identify it privately. Do not post a receipt, account name or diagnostic report in an issue. For vulnerabilities, see [private reporting](SECURITY.md).
