@@ -1,0 +1,78 @@
+name: "Installation or update"
+description: "Report a version mismatch, queue failure or startup problem."
+title: "[Setup] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Treat this issue as public. Describe the problem in English using plain text.
+        Leave out names, VINs, credentials, titles, URLs, screenshots, QR codes and logs.
+        For security, safety or privacy concerns, stop here and follow SECURITY.md.
+  - type: input
+    id: version
+    attributes:
+      label: Elet Media version
+      description: "Include the installed and offered versions if known. Write first install if applicable."
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Test environment
+      options:
+        - "Prepared iDrive 7"
+        - "Emulator"
+        - "Other or unknown"
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Where did setup stop?
+      options:
+        - "MGU Store source or version"
+        - "Installation queue"
+        - "First normal startup"
+        - "In-app update"
+        - "After sleep"
+        - "Other or unknown"
+    validations:
+      required: true
+  - type: dropdown
+    id: connection
+    attributes:
+      label: Connection type
+      options:
+        - "Wi-Fi"
+        - "Phone hotspot"
+        - "Offline"
+        - "Other or unknown"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps before the problem
+      description: "Name the component and step. Do not retry an installation to fill out this form."
+    validations:
+      required: true
+  - type: input
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: What happened instead?
+      description: "Summarize any message without personal details or links."
+    validations:
+      required: true
+  - type: checkboxes
+    id: disclosure
+    attributes:
+      label: Safe to share
+      options:
+        - label: "I removed sensitive information and attachments. This is a routine bug report."
+          required: true

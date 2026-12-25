@@ -1,0 +1,78 @@
+name: "Search, playback or controls"
+description: "Report a reproducible problem while using Elet Media."
+title: "[Player] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Treat this issue as public. Describe the problem in English using plain text.
+        Leave out names, VINs, credentials, titles, URLs, screenshots, QR codes and logs.
+        For security, safety or privacy concerns, stop here and follow SECURITY.md.
+  - type: input
+    id: version
+    attributes:
+      label: Elet Media version
+      description: "See Settings → About."
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Test environment
+      options:
+        - "Prepared iDrive 7"
+        - "Emulator"
+        - "Other or unknown"
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: Which source was affected?
+      options:
+        - "HDRezka"
+        - "VK Video"
+        - "YouTube"
+        - "Downloaded video"
+        - "Multiple sources"
+        - "Other or unknown"
+    validations:
+      required: true
+  - type: dropdown
+    id: connection
+    attributes:
+      label: Connection type
+      options:
+        - "Wi-Fi"
+        - "Phone hotspot"
+        - "Offline"
+        - "Other or unknown"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps before the problem
+      description: "Which controls did you use? Mention touch or the iDrive controller and how often the problem occurred."
+    validations:
+      required: true
+  - type: input
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: What happened instead?
+      description: "Summarize any message without personal details or links."
+    validations:
+      required: true
+  - type: checkboxes
+    id: disclosure
+    attributes:
+      label: Safe to share
+      options:
+        - label: "I removed sensitive information and attachments. This is a routine bug report."
+          required: true
