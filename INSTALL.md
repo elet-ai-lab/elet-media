@@ -4,7 +4,7 @@
 
 **First installs are on hold.** Wait for an invitation with an approved version and source. An available update for existing users does not open enrollment. Never add this GitHub repository or an in-app update address to MGU Store.
 
-**Pilot status on 25 December 2026** · At the last check, the Store listing was outside the pilot. The in-app channel offered 0.4.90 to eligible existing installations. The [0.4.92 candidate](CHANGELOG.md) is still in testing. The latest [X7 playback check](COMPATIBILITY.md) used 0.4.89.
+**Pilot status on 26 December 2026** · At the last check, the Store listing was outside the pilot. The in-app channel offered [0.4.92](CHANGELOG.md) to eligible existing installations. The last documented [X7 playback check](COMPATIBILITY.md) used 0.4.89.
 
 ## Before you start
 
