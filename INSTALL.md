@@ -2,9 +2,9 @@
 
 [Overview](README.md) · [Compatibility](COMPATIBILITY.md) · [Privacy choices](PRIVACY.md)
 
-**Enrollment is closed.** We’re preparing 0.4.94. Wait for a private invitation with the exact version, installation route and test clip. A catalog entry alone does not authorize installation. Never add this repository or an in-app update address to MGU Store.
+**Enrollment is closed.** The pilot build under review is 0.4.94. Wait for a private invitation with the exact version, installation route and test clip. A catalog entry alone does not authorize installation. Never add this repository or an in-app update address to MGU Store.
 
-**Earlier test only.** On 26 December 2026, [0.4.93](CHANGELOG.md) was available through both channels. The test profile downloaded nine packages totaling 261,318,546 bytes. The app alone was 8,022,024 bytes. These figures apply only to that test. Use the sizes in your invitation for any future installation.
+**Package sizes for [0.4.94](CHANGELOG.md).** The complete Store package list totals 261,323,717 bytes across nine components. In our update test, the 0.4.89 and 0.4.93 profiles each needed two packages totaling 8,519,293 bytes. The app alone is 8,024,798 bytes. Your system may already have some components. Use the size confirmed for your installation.
 
 ## Before you start
 

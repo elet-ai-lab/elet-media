@@ -4,15 +4,15 @@
 
 Pilot enrollment is closed. The demo was recorded in the emulator on 0.4.90.
 
-## 0.4.94 · In preparation
+## 0.4.94 · Pilot review · 26 December 2026
 
-**Local candidate only.** No pilot installation has been authorized. The installation sizes and vehicle results are pending.
+**Enrollment is closed.** The app and video service changed. See [download sizes](INSTALL.md) for a full installation and the two simulated upgrades. The in-car check is pending.
 
 - Updated credits for playback components and added FFmpeg rebuild instructions.
 - Updated a shared video helper in the video service. The decoder binary is unchanged.
 - Included the decoder change history and license notices in the 0.2.9 video service. [See the component notes](NOTICE.md).
 
-The first check will use an approved test clip to verify playback, sound, seeking and resume while parked. See [what has been tested](COMPATIBILITY.md) before interpreting results from earlier versions.
+We tested a short HLS clip in the emulator. The first vehicle check will cover playback, sound, seeking and resume while parked. See [what has been tested](COMPATIBILITY.md) before interpreting results from earlier versions.
 
 ## 0.4.93 · Store and in-app update · 26 December 2026
 

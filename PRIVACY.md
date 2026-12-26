@@ -34,7 +34,7 @@ The same cutoff applies to monthly tokens from the time they were last received.
 
 ## What still happens with sharing off
 
-**On the head unit.** Settings, recent titles, playback positions, downloaded files, session data and local diagnostics can remain on the device. Other people with access to it may see them.
+**On the head unit.** Settings, recent titles, saved HLS addresses, playback positions, downloaded files, session data and local diagnostics can remain on the device. Other people with access to it may see them.
 
 **After an interruption.** A separate option under **Settings → Support → Offer a report after an interruption** is on by default. It saves a diagnostic snapshot locally so you can review it if the app stops unexpectedly. Turning it off clears that snapshot. Saving it does not send a report.
 

@@ -2,7 +2,7 @@
 
 When you park again, slide right on **Continue watching** to pick up where you left off. Turn on **Fill screen** to use the whole display.
 
-**Closed pilot · Parked use only.** We’re preparing [0.4.94](CHANGELOG.md). Enrollment is closed.
+**Closed pilot · Parked use only.** [0.4.94](CHANGELOG.md) is under review for the pilot. Enrollment is closed.
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/home-en.png">
