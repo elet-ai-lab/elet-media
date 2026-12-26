@@ -30,6 +30,7 @@ body:
     attributes:
       label: Which source was affected?
       options:
+        - "Approved test clip"
         - "HDRezka"
         - "VK Video"
         - "YouTube"
@@ -53,7 +54,7 @@ body:
     id: steps
     attributes:
       label: Steps before the problem
-      description: "Which controls did you use? Mention touch or the iDrive controller and how often the problem occurred."
+      description: "Which controls did you use? Mention touch or the iDrive controller. For resume issues, include only the elapsed times before and after the slide."
     validations:
       required: true
   - type: input

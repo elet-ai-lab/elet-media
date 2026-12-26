@@ -1,8 +1,8 @@
 # Elet Media for BMW iDrive 7
 
-Find a video on **HDRezka, VK Video or YouTube**. When you park again, slide right on **Continue watching** to pick up where you left off.
+When you park again, slide right on **Continue watching** to pick up where you left off. Turn on **Fill screen** to use the whole display.
 
-**Closed pilot · Parked use only.** Participation is free. We are not accepting new testers yet.
+**Closed pilot · Parked use only.** We’re preparing [0.4.94](CHANGELOG.md). Enrollment is closed.
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/home-en.png">
@@ -21,6 +21,8 @@ Find a video on **HDRezka, VK Video or YouTube**. When you park again, slide rig
 2. Pick a result. For a series, choose an episode where available. Pause or skip ten seconds in either direction.
 3. Return home. Use the slider for the most recent video or open **Watch history** to find an earlier one.
 
+**Video sources.** HDRezka, VK Video and YouTube are under review. The first test will use only a clip approved by the coordinator.
+
 The interface is available in **English and Russian**. Use **EN** or **RU** at the bottom right of the home screen. Titles, audio tracks and availability depend on the provider. More sources are planned.
 
 <details>
@@ -38,8 +40,8 @@ The interface is available in **English and Russian**. Use **EN** or **RU** at t
 
 ## Taking part
 
-This repository contains guides and issue forms. The core app is developed privately. [Third-party licenses](NOTICE.md) continue to apply. The pilot is for prepared iDrive 7 systems with MGU Store. The Store and in-app update channels both list [0.4.93](CHANGELOG.md). In-car testing of this build is still pending. This page offers no download or sign-up. If you already have access, follow the [pilot guide](INSTALL.md) and check the version in **Settings → About**.
+This free pilot is for prepared iDrive 7 systems with MGU Store. Wait for a personal invitation before installing or updating. The [setup guide](INSTALL.md) explains how to check your version. There is no download or sign-up on this page.
 
 For a reproducible bug, choose **Issues → New issue** and select playback or setup. Write in English and leave out identifying details. For personal help, use your invitation contact or the in-app feedback option if enabled. Read [what a support QR shares](PRIVACY.md) before scanning. For vulnerabilities, use [private reporting](SECURITY.md).
 
-Elet Media is independent of BMW and the video providers. It supplies no subscriptions or video catalog of its own. Use only material you are authorized to access. [Credits and software terms](NOTICE.md).
+Elet Media is independent of BMW and the video providers. The app is developed privately. This repository contains documentation and issue forms. [Third-party licenses](NOTICE.md) apply to the respective components. Elet Media provides no subscriptions or video rights.

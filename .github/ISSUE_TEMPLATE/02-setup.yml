@@ -35,6 +35,7 @@ body:
         - "First normal startup"
         - "In-app update"
         - "After sleep"
+        - "Return to iDrive"
         - "Other or unknown"
     validations:
       required: true
@@ -53,7 +54,7 @@ body:
     id: steps
     attributes:
       label: Steps before the problem
-      description: "Name the component and step. Do not retry an installation to fill out this form."
+      description: "Name the component and step. Omit invitation codes and source addresses. Do not retry an installation to fill out this form."
     validations:
       required: true
   - type: input

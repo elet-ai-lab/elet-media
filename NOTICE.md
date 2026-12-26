@@ -10,15 +10,15 @@ BMW and iDrive are trademarks of their respective owner. HDRezka, VK Video and Y
 
 The interface was recorded in an emulator using sample history. The two stills in *The Last Ferry* were generated for this demo with Google Flow and Nano Banana 3. The cover uses the same AI-generated ferry scene. The documentation was prepared with AI assistance. No video from a streaming provider appears in the demo. The sample titles do not imply catalog availability. The home and status controls around the app come from the iDrive7 Apps emulator by cauliflowermossgrape (MIT). Only rendered images appear here. No emulator software or font files are included.
 
-## Software supplied separately
+## Software supplied separately with 0.4.93
 
-The following is a guide to the notices in the pilot software. Each component retains its own terms. The license texts, copyright notices and applicable sources must accompany the relevant distribution as required by those terms.
+This summary describes the 0.4.93 package reviewed on 26 December. The notices and source materials for 0.4.94 are under review. Each component retains its own terms. Consult the license texts and source materials for the version you received.
 
 - **MGU media client and MGU App Kit** — MIT notices for Leopold Pöchinger / IbexData GmbH and cauliflowermossgrape.
 - **Cluster render client** — MPL 2.0. The client is included as source.
 - **Video and image decoding** — tinyh264 / h264bsd under Apache 2.0 and jpeg-js with its upstream notices. The FFmpeg 9.1 decoder uses libavcodec and libavutil under LGPL 2.1 or later. The package notice identifies the source, wrapper and rebuild instructions.
-- **Fonts and sounds** — Ubuntu Font Licence 1.0, Noto Sans SC under the SIL Open Font License and a UI sound by Josh Comeau under MIT.
-- **Playback tools** — yt-dlp and yt-dlp-ejs under the Unlicense. The video service includes a modified ytdec from RideTube. Its source archive in the service package includes the GNU GPL v3 text, build instructions and tests. Parts originate in Robert Nisipeanu’s waze-on-cluster. Component-specific notices also cover MPL and MIT files. The VK helper includes Playwright notices.
+- **Fonts and sounds** — Ubuntu Font Licence 1.0, Noto Sans SC under the SIL Open Font License and effects derived from Button Sounds by Josh Comeau under MIT.
+- **Playback tools** — yt-dlp and yt-dlp-ejs use the Unlicense for their original code. The bundled EJS library also contains astring (MIT) and meriyah (ISC). The video service includes a modified ytdec from RideTube (Copyright © 2026 JustAnotherPU, GPL-3.0-or-later). Its source archive in the service package includes the GNU GPL v3 text, build instructions and tests. Parts originate in Robert Nisipeanu’s waze-on-cluster. Component-specific notices also cover MPL and MIT files. The VK helper includes Playwright notices.
 
 ### Decoder changes in the 0.2.8 video service
 

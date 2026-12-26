@@ -4,9 +4,15 @@
 
 Pilot enrollment is closed. The demo was recorded in the emulator on 0.4.90.
 
+## 0.4.94 · In preparation
+
+**No pilot installation has been authorized.** We’re reviewing third-party credits and the source materials that accompany the video components. The final package, installation sizes and vehicle results are pending.
+
+The first check will use an approved test clip to verify playback, sound, seeking and resume while parked. See [what has been tested](COMPATIBILITY.md) before interpreting results from earlier versions.
+
 ## 0.4.93 · Store and in-app update · 26 December 2026
 
-**Both channels offer the same app package. In-car checks are pending.**
+**On 26 December, both channels offered the same 0.4.93 app package.**
 
 - The player spends less time waiting when a stream changes quality and the audio pause is confirmed. A bench test showed a shorter transition. Audible interruptions still need a vehicle test.
 - Optional usage statistics now count widescreen video such as 1280 × 544 in the 720p group. This changes how existing counters are classified. No new fields were added.
