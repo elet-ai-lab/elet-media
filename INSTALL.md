@@ -14,7 +14,10 @@ Check available space, a current backup and a recovery plan. Keep stable externa
 
 ## First install
 
-Copy this **Store source** into **MGU Store → Sources**. Never enter a GitHub URL, a video link or an in-app update address here.
+On a [prepared iDrive 7](COMPATIBILITY.md), you can install directly in the car without a computer or USB drive. [Check power and recovery first](#before-you-start).
+
+1. Open **MGU Store → Sources → Add source**. If the source already exists, refresh it and skip to step 3.
+2. Enter the full address below and confirm. Use only this Store address. A GitHub URL, a video link or an in-app update address will not work.
 
 ```text
 https://elet-updates.elet.ai/store/id7/catalog.json
@@ -22,9 +25,9 @@ https://elet-updates.elet.ai/store/id7/catalog.json
 
 [Matching video service and decoder sources](https://github.com/elet-ai-lab/elet-media/tree/e246a76c20725f33b3046534f926f050827c3756/video-service) · [Licenses and FFmpeg sources](NOTICE.md#finding-the-source-materials) · [Download sizes](#download-sizes)
 
-1. If this source already exists, refresh it. If two sources offer Elet Media, stop and [ask for help](#if-setup-stops).
-2. Open **Elet Media** and look for **0.4.94**. If it is missing or different, stop. Do not install an older version to reach a newer one.
-3. Select **Install** once. Keep power and network available while the queue runs. After it finishes, wait for the next normal head unit startup. Confirm the version under **Settings → About** before [testing playback](#first-minute-in-the-app).
+3. Return to the **Store** tab and find **Elet Media 0.4.94**. If the version differs, the entry is missing or you see two sources, [stop and ask for help](#if-setup-stops). Otherwise, select **Install** once. Store will queue the required components automatically.
+
+Keep power and network available while the queue runs. After it finishes, wait for the next normal head unit startup. Confirm the version under **Settings → About** before [testing playback](#first-minute-in-the-app).
 
 ## Already installed
 

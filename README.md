@@ -19,7 +19,7 @@
 
 No signup required. [Check your setup](COMPATIBILITY.md) before installing. First installation, audio sync and wake after sleep still need [in-car confirmation](COMPATIBILITY.md#test-results-for-0494).
 
-- **New to Elet Media?** [Add the source in MGU Store](INSTALL.md#first-install). Use the address in the guide. GitHub’s **Code** button downloads repository files only.
+- **New to Elet Media?** [Add the source in MGU Store](INSTALL.md#first-install). On a prepared system you can do this in the car, without a computer or USB drive.
 - **Already installed?** [Check for updates in the app](INSTALL.md#already-installed). Keep your existing Store source.
 - **Ready to play?** [Try the 96-second test clip](INSTALL.md#first-minute-in-the-app). Watch the sync markers, listen for the tone and try resuming after a minute. No video account needed.
 
