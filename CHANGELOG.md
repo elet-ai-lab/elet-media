@@ -2,7 +2,7 @@
 
 [Overview](README.md) · [Compatibility](COMPATIBILITY.md) · [Setup](INSTALL.md)
 
-Pilot enrollment is closed. The demo was recorded in the emulator on 0.4.90.
+Pilot enrollment is closed. The screenshots and edited slider demo show the 0.4.94 emulator with the built-in coastal background enabled.
 
 ## 0.4.94 · Store and in-app update · 26 December 2026
 

@@ -6,10 +6,10 @@ Watch video while parked. Slide right to pick up where you left off, then tap th
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/home-en.png">
-  <img src="assets/resume.gif" alt="Slide the blue play button to the right. The Last Ferry opens in full screen, showing a ferry in a fjord and the view from its deck.">
+  <img src="assets/resume.webp" alt="The blue slider moves right and The Last Ferry resumes across the full display.">
 </picture>
 
-*The Last Ferry* · 10 seconds at normal speed · iDrive 7 emulator, 0.4.90 · [Still image](assets/home-en.png)
+*The Last Ferry* · iDrive 7 emulator, 0.4.94 · 6-second edit · [Download MP4 · 1920 × 720](assets/resume.mp4?raw=1) · [Still image](assets/home-en.png)
 
 [**Compatibility**](COMPATIBILITY.md) &nbsp; · &nbsp; [**Pilot setup**](INSTALL.md) &nbsp; · &nbsp; [**Privacy**](PRIVACY.md) &nbsp; · &nbsp; [**Release notes**](CHANGELOG.md)
 
@@ -20,8 +20,14 @@ Watch video while parked. Slide right to pick up where you left off, then tap th
 | [![Title search with a source selector and an English keyboard](assets/search-en.png)](assets/search-en.png) | [![Full-screen player with pause, skip and Fit video controls](assets/player-en.png)](assets/player-en.png) |
 | Type a title or choose **Sources**. You can switch the keyboard language separately. | **Fill screen** crops the edges. **Fit video** brings the whole picture back. |
 
+### Watch history
+
+[![Eight sample titles with illustrated covers, elapsed time and progress bars in Watch history](assets/history-en.png)](assets/history-en.png)
+
+Pick an earlier video or filter by source. The blue bar shows how far you got. We added original artwork to this sample library. A plain HLS link can appear without a poster.
+
 <details>
-<summary><strong>See watch history and privacy settings</strong></summary>
+<summary><strong>Continue watching and privacy settings</strong></summary>
 
 **Continue watching** · Slide the blue button to resume. For an earlier video, open **Watch history**. The language switch sits in the lower right.
 
@@ -50,4 +56,4 @@ Watch video while parked. Slide right to pick up where you left off, then tap th
 - **Personal help** · Reply privately to your coordinator. If you use the optional feedback form, enter the version from **Settings → About**. [Check what a support QR shares](PRIVACY.md) before scanning.
 - **Security or safety concern** · Stop testing if a vehicle function is affected. [Report privately](SECURITY.md).
 
-Elet Media is independent of BMW and the video providers. The app is developed privately. This repository contains documentation and issue forms. The demo uses sample history and two AI-generated stills. [Credits and third-party licenses](NOTICE.md)
+Elet Media is independent of BMW and the video providers. The app is developed privately. This repository contains documentation and issue forms. The sample titles are fictional. The posters and ferry scenes were generated with AI. [Credits and third-party licenses](NOTICE.md)
