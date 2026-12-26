@@ -15,6 +15,8 @@ This project does not supply an SDK or instructions for modifying a factory head
 
 ## 0.4.94 · Pending checks
 
+**Emulator check.** In both Russian and English, we entered a local HTTPS test address with the on-screen keyboard, restarted the app and played the saved HLS clip. The English test also covered a minute of playback, pause, ten-second skips in both directions and switching from Fit to Fill on a 1920 × 720 display. Sliding right on Home resumed playback. We left at 01:03. Home showed 01:03, Saved links showed 00:58 and playback resumed just before 00:59. Vehicle audio and sleep are still untested on this build.
+
 Before anyone is invited, we need to confirm installation on a prepared iDrive 7 without Elet Media, an upgrade on an existing system, startup after sleep, audio sync and a return to normal vehicle functions. The coordinator will confirm the approved test clip and support route.
 
 ## Earlier checks
@@ -22,6 +24,7 @@ Before anyone is invited, we need to confirm installation on a prepared iDrive 7
 - **Vehicle.** An existing installation was updated to 0.4.89 on one BMW X7. Short playback checks covered HDRezka, VK Video and a downloaded episode. This does not establish a clean installation, long-session stability or compatibility across vehicle models.
 - **Emulator.** Interface checks include 1280 × 480 and 1920 × 720 layouts. The images here show the 1920 × 720 emulator. Screen size alone does not establish hardware support.
 - **Store test.** On 26 December, an isolated iDrive 7 test profile fetched the live Store catalog and installed all nine components for 0.4.93. All nine versions matched on readback. Five services were waiting for the next normal startup.
+
 These results apply only to the versions and setups listed above. They do not establish compatibility for 0.4.94.
 
 Use video only while parked in P. If a normal vehicle function is affected, stop using the app and contact the pilot coordinator.

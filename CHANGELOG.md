@@ -9,6 +9,7 @@ Pilot enrollment is closed. The demo was recorded in the emulator on 0.4.90.
 **Local candidate only.** No pilot installation has been authorized. The installation sizes and vehicle results are pending.
 
 - Updated credits for playback components and added FFmpeg rebuild instructions.
+- Updated a shared video helper in the video service. The decoder binary is unchanged.
 - Included the decoder change history and license notices in the 0.2.9 video service. [See the component notes](NOTICE.md).
 
 The first check will use an approved test clip to verify playback, sound, seeking and resume while parked. See [what has been tested](COMPATIBILITY.md) before interpreting results from earlier versions.

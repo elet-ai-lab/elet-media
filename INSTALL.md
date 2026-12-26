@@ -28,6 +28,8 @@ If installation fails, note the component, step and short error message. Leave s
 
 Open Elet Media from the apps menu. You can decline both daily reports with **No thanks** (the rightmost option on the Russian consent screen). Tap **RU → EN** on the home screen for English. Check the installed version again.
 
-Play only the agreed test clip while parked. Pause, resume and skip ten seconds each way. After one minute, go home and slide right on **Continue watching**. Check the saved position and sound. Return to the regular iDrive screen. After the next normal sleep cycle, check whether Elet Media starts again.
+**Open the test clip.** Go to **Settings → Technical → Advanced** (the row marked **HLS links**). In **Saved links**, choose **Add link**. The HTTPS prefix is already there. Type the rest of the address from your invitation, then choose **Done → Watch**. The app saves the address, so never enter passwords or access tokens. You don’t need a video service account for this test.
+
+Play only the agreed test clip while parked. Pause, resume and skip ten seconds each way. After one minute, note the time. Use **Back** to leave full screen, close the player and return through settings to Home. Slide right on **Continue watching**. Note where the picture starts again and check the sound. Playback may repeat a few seconds. Return to the regular iDrive screen. After the next normal sleep cycle, check whether Elet Media starts again.
 
 Stop if the app interferes with normal vehicle functions. Report the result privately to your coordinator, even if everything worked. The support QR is optional. [Review what it shares](PRIVACY.md) before scanning. Keep security and safety concerns out of public issues.
