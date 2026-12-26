@@ -4,9 +4,9 @@
 
 Pilot enrollment is closed. The demo was recorded in the emulator on 0.4.90.
 
-## 0.4.94 · Pilot review · 26 December 2026
+## 0.4.94 · Store and in-app update · 26 December 2026
 
-**Enrollment is closed.** The app and video service changed. See [download sizes](INSTALL.md) for a full installation and the two simulated upgrades. The in-car check is pending.
+**Enrollment is closed.** Both channels now list the same 0.4.94 app package. The video service is 0.2.9. See [download sizes](INSTALL.md) for a full installation and the two simulated upgrades. The in-car check is pending.
 
 - Updated credits for playback components and added FFmpeg rebuild instructions.
 - Updated a shared video helper in the video service. The decoder binary is unchanged.
@@ -16,7 +16,7 @@ We tested a short HLS clip in the emulator. The first vehicle check will cover p
 
 ## 0.4.93 · Store and in-app update · 26 December 2026
 
-**On 26 December, both channels offered the same 0.4.93 app package.**
+**Previous release. Superseded by 0.4.94 in both channels.**
 
 - The player spends less time waiting when a stream changes quality and the audio pause is confirmed. A bench test showed a shorter transition. Audible interruptions still need a vehicle test.
 - Optional usage statistics now count widescreen video such as 1280 × 544 in the 720p group. This changes how existing counters are classified. No new fields were added.

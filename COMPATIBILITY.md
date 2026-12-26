@@ -15,7 +15,9 @@ This project does not supply an SDK or instructions for modifying a factory head
 
 ## 0.4.94 · Pending checks
 
-**Package check.** All nine files matched the sizes and checksums in the prepared Store catalog. In a simulated update from 0.4.89 and 0.4.93, the updater selected video service 0.2.9 and then app 0.4.94. A second check found no further steps.
+**Package check.** On 26 December 2026, both live catalogs matched the release files. The packaged updater verified the signed catalog and the app and service downloads matched their checksums. In a simulated update from 0.4.89 and 0.4.93, the updater selected video service 0.2.9 and then app 0.4.94. A second check found no further steps.
+
+**First installation on a test profile.** A clean, simulated iDrive 7 profile downloaded and installed all nine components from the live Store. All nine were present on readback. Five services were waiting for the next normal startup. This check did not run on a vehicle.
 
 **Emulator check.** In both Russian and English, we entered a local HTTPS test address with the on-screen keyboard, restarted the app and played the saved HLS clip. The English test also covered a minute of playback, pause, ten-second skips in both directions and switching from Fit to Fill on a 1920 × 720 display. Sliding right on Home resumed playback. We left at 01:03. Home showed 01:03, Saved links showed 00:58 and playback resumed just before 00:59. Vehicle audio and sleep are still untested on this build.
 
