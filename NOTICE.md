@@ -2,13 +2,13 @@
 
 [Overview](README.md) · [Compatibility](COMPATIBILITY.md)
 
-This repository contains guides, screenshots, an emulator demo GIF and issue forms. It contains no application code, SDK, installer or streaming-provider footage. No additional license is granted here for the original Elet Media guides, brand or artwork. GitHub’s terms and the rights granted by third-party licenses still apply. This repository does not grant a license to distribute the application.
+This repository contains guides, screenshots, an emulator demo GIF, a cover image and issue forms. It contains no application code, SDK, installer or streaming-provider footage. No additional license is granted here for the original Elet Media guides, brand or artwork. [GitHub’s terms](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) allow viewing and forking a public repository on GitHub. Third-party licenses still apply. This repository does not grant a license to distribute the application.
 
 BMW and iDrive are trademarks of their respective owner. HDRezka, VK Video and YouTube are independent services. Their names describe compatibility. No endorsement or partnership is implied. Access, availability and permitted uses depend on each service and the rights to each work.
 
 ## Demonstration footage
 
-The interface was recorded in an emulator using sample history. The two stills in *The Last Ferry* were created for this demo with Google Flow and Nano Banana 3. No video from a streaming provider appears in the demo. The sample titles do not imply catalog availability. The home and status controls around the app come from the iDrive7 Apps emulator by cauliflowermossgrape (MIT). Only rendered images appear here. No emulator software or font files are included.
+The interface was recorded in an emulator using sample history. The two stills in *The Last Ferry* were generated for this demo with Google Flow and Nano Banana 3. The cover uses the same AI-generated ferry scene. The documentation was prepared with AI assistance. No video from a streaming provider appears in the demo. The sample titles do not imply catalog availability. The home and status controls around the app come from the iDrive7 Apps emulator by cauliflowermossgrape (MIT). Only rendered images appear here. No emulator software or font files are included.
 
 ## Software supplied separately
 

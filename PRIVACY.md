@@ -1,6 +1,16 @@
-# Privacy in the pilot
+# Privacy and support
 
 [Overview](README.md) · [Security reports](SECURITY.md)
+
+**Artem Dubik, Warsaw, Poland** is responsible for how Elet Media handles project data. For privacy requests, email `media@elet.ai`. The pilot is closed. Reading these guides does not enroll you or send app diagnostics.
+
+## On GitHub and by email
+
+- **GitHub issues are public once the repository is public.** Your profile, text and attachments can be read, copied and indexed. Use only a short, de-identified description. Leave out names, vehicle identifiers, viewing history, screenshots, QR codes and logs. Closing an issue leaves it visible. [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) explains its own processing.
+- **Email is optional.** The owner uses your address, message, timestamps and any material you send to answer you, investigate problems and handle requests. Without a return address a private reply may be impossible. Do not send passwords, raw logs or documents proving identity.
+- The owner relies on legitimate interests in answering questions, fixing faults, documenting solutions and keeping the service secure. Public technical discussions can remain useful for the life of the project. The target for private correspondence is deletion within 90 days of resolution. Unresolved incidents and legal duties can require longer retention. Requests to exercise data protection rights are handled to meet legal obligations.
+
+## In the app
 
 Open **Settings → Privacy** to inspect what you share. On a fresh profile the three options below are off. **No thanks** on the first screen declines both daily reports. Monthly counting has its own control.
 
@@ -16,9 +26,11 @@ Open **Settings → Privacy** to inspect what you share. On a fresh profile the 
 
 Daily summaries carry the app version, UTC day and a random report number. They omit persistent identifiers, account details, titles and viewing history. Use the two preview rows to inspect today's counters.
 
-The local queue covers today and the previous seven UTC days, with up to eight entries. Turning off a category clears its queue. The metrics service is designed to expire daily totals and report IDs 30 days after receipt. Turning sharing off does not recall earlier reports.
+Each optional category relies on your consent. You can withdraw it at any time without affecting earlier processing. Diagnostics help identify faults. Usage and monthly counts help prioritize improvements and estimate active installations.
 
-The stated retention period for a monthly token is up to 30 days after its last receipt. Turning the option off clears the local token. After a send attempt, turning it back on may take effect next month.
+The local queue covers today and the previous seven UTC days, with up to eight entries. Turning off a category clears its queue. The metrics service removes daily totals and report IDs on a minute-by-minute schedule with a 30-day cutoff. Turning sharing off does not recall earlier reports.
+
+The same cutoff applies to monthly tokens from the time they were last received. Turning the option off clears the local token. After a send attempt, turning it back on may take effect next month.
 
 ## What still happens with sharing off
 
@@ -36,11 +48,18 @@ If you received a separate installation guide, its support QR opens Telegram. In
 
 - **Feedback** links can include the app version, feedback type and selected platform.
 - **Diagnostics** and previous-session links can encode the displayed report. After a crash this may include the error type, module and line, last action, screen and memory use.
-- Opening the support form sends signed Telegram account information to verify your session. The support service uses a pseudonymous author ID. A confirmed report may include your message, selected screen, diagnostics and an optional attachment where enabled. Keep the receipt private.
-- Treat GitHub issues as public. Anyone with repository access can read them. Use plain text without identifiers, raw logs, media links or screenshots. See [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+- Opening the form sends signed Telegram account information to verify your session. The support service uses a pseudonymous author ID to restrict access and deter abuse. A confirmed report can include your message, app version, source, selected screen and any diagnostics you agree to share. Photo and voice attachments are currently disabled. Keep your receipt private. [Telegram’s privacy policy](https://telegram.org/privacy) covers its own copies.
 
-The support service is designed to expire confirmed reports after 90 days and remove them at the next scheduled cleanup. These settings do not describe Telegram’s own retention, network logs or backups.
+The service hides confirmed reports after 90 days and deletes them and their review summaries at the next hourly cleanup. Temporary command records expire after 48 hours. Abuse restrictions can last up to 30 days. These limits apply to the active support database.
+
+## Where information goes
+
+Google Workspace handles project mail. Cloudflare routes requests to Elet services. The support and metrics databases run on Oracle Cloud in Amsterdam, Netherlands. Elet uses connection information to deliver responses and protect these services. Network logs, provider records and backups have separate lifetimes. The project’s target for its own recovery copies is 30 days. The mail and backup targets have not yet been verified across all copies.
+
+Providers may process information outside the European Economic Area, including in the United States. Depending on the destination and service, safeguards may include an EU adequacy decision or standard contractual clauses. See the [Google processing terms](https://cloud.google.com/terms/data-processing-addendum) and [Cloudflare processing terms](https://www.cloudflare.com/cloudflare-customer-dpa/). Contact the owner for details or a copy of applicable safeguards.
 
 ## Privacy and deletion requests
 
-The project owner personally handles pilot privacy requests. For privacy questions or a deletion request, email `media@elet.ai`. Say which kind of data the request concerns and ask how to identify it privately. Do not post a receipt, account name or diagnostic report in an issue. For vulnerabilities, see [private reporting](SECURITY.md).
+You can ask for access, correction, deletion, restriction or portability where applicable. You may object to processing based on legitimate interests. Describe the type of data and approximate date privately. The owner may need limited information to verify a request. A receipt alone does not establish ownership. Some totals cannot be linked back to an individual. Removing a project record cannot recall copies held by others.
+
+You may also complain to your local data protection authority or [Poland’s data protection authority](https://www.uodo.gov.pl/en/681/2080). For vulnerabilities, follow the [private reporting instructions](SECURITY.md).
