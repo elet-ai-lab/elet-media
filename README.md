@@ -6,7 +6,7 @@
 
 **One watch history for your BMW.** Slide right to resume. Browse earlier videos by touch or with the iDrive controller. [Preview the experimental search](#one-search-three-sources) across HDRezka, VK Video and YouTube.
 
-**[Open beta 0.4.94](CHANGELOG.md)** · English and Russian · Prepared BMW iDrive 7 with MGU Store · **Parked in P only**
+**[Open beta 0.4.94](https://github.com/elet-ai-lab/elet-media/releases)** · English and Russian · Prepared BMW iDrive 7 with MGU Store · **Parked in P only**
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/home-en.png">
@@ -19,11 +19,22 @@
 
 No signup required. [Check your setup](COMPATIBILITY.md) before installing.
 
-So far, my BMW X7 is the only car I’ve tested. [See what worked on 0.4.89](COMPATIBILITY.md#vehicle-tests). [In-car checks for 0.4.94](COMPATIBILITY.md#test-results-for-0494) are still pending.
-
 - **New to Elet Media?** [Add the source in MGU Store](INSTALL.md#first-install). On a prepared system you can do this in the car, without a computer or USB drive.
 - **Already installed?** [Check for updates in the app](INSTALL.md#already-installed). Keep your existing Store source.
 - **Ready to play?** [Try the 96-second test clip](INSTALL.md#first-minute-in-the-app). Watch the sync markers, listen for the tone and try resuming after a minute. No video account needed.
+
+## Compatibility at a glance
+
+My BMW X7 is the only car I’ve tested so far. The current beta still needs an in-car check.
+
+| System | What we know |
+| --- | --- |
+| **BMW X7 · iDrive 7** | [0.4.87–0.4.89](COMPATIBILITY.md#vehicle-tests) · Search, controller navigation, updates and short playback sessions on one car. |
+| **iDrive 7 test profiles** | [0.4.94](COMPATIBILITY.md#test-results-for-0494) · First install and updates tested on simulated profiles. Playback and resume tested in the emulator. |
+| **Other BMW models with iDrive 7** | No confirmed results yet. [Share your experience](#share-feedback). |
+| **iDrive 8, 8.5 and 9** | Outside this beta. |
+
+[System requirements](COMPATIBILITY.md) · [Roadmap](ROADMAP.md) · [Release history](CHANGELOG.md)
 
 ## A closer look
 
@@ -73,9 +84,13 @@ Open **Downloads** on Home to find videos you saved for offline viewing. Downloa
 
 </details>
 
+## What’s next?
+
+The next X7 test will check sound against the sync markers, playback after sleep and how quickly video returns after a connection drops. [See the roadmap](ROADMAP.md) for upcoming checks and features under consideration.
+
 ## Share feedback
 
-**Did playback work on your BMW?** [Send a short private result](INSTALL.md#send-a-private-result) in English or Russian. Tell us how long the picture and sound took to start and whether playback resumed at the right time. A few seconds may repeat. The [feedback QR](PRIVACY.md#before-opening-a-support-link) is optional.
+**Did playback work on your BMW?** [Send a short private result](INSTALL.md#send-a-private-result) in English or Russian. Include your BMW model, app version and whether you installed or updated. How long did picture and sound take to start? Did playback resume at the right time? A few seconds may repeat. The [feedback QR](PRIVACY.md#before-opening-a-support-link) is optional.
 
 **Found a bug?** [Check existing issues](https://github.com/elet-ai-lab/elet-media/issues) or report a [player problem](https://github.com/elet-ai-lab/elet-media/issues/new?template=01-playback.yml) or [setup problem](https://github.com/elet-ai-lab/elet-media/issues/new?template=02-setup.yml). GitHub issues are public. Write in English and omit personal details, links, screenshots and logs.
 

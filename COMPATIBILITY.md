@@ -1,6 +1,6 @@
 # Compatibility
 
-[Overview](README.md) · [Install or update](INSTALL.md)
+[Overview](README.md) · [Install or update](INSTALL.md) · [Vehicle tests](#vehicle-tests) · [Roadmap](ROADMAP.md)
 
 **The beta covers prepared BMW iDrive 7 (MGU) systems only.** A model name or year alone cannot establish compatibility. A factory system without the required software is outside the beta.
 
@@ -15,22 +15,32 @@ This project does not supply an SDK or instructions for modifying a factory head
 
 ## Vehicle tests
 
-My BMW X7 is the only car I’ve tested so far.
+My BMW X7 is the only car I’ve tested so far. These are three checks on the **same prepared iDrive 7**, all on 25 December 2026.
 
-| Vehicle | Version | What I checked |
-| --- | --- | --- |
-| BMW X7 · iDrive 7 | 0.4.89 | I updated an existing installation and briefly played videos from HDRezka and VK Video, plus a downloaded episode. |
+| Build | BMW X7 · iDrive 7 |
+| --- | --- |
+| **0.4.89** | Updated from 0.4.88 and kept watch history. Played short segments from HDRezka, VK Video and a downloaded episode. |
+| **0.4.88** | Used the iDrive controller to move focus on Home and start a video. Other menus were tested in the emulator. |
+| **0.4.87** | Searched all three sources. Played HDRezka, VK Video, YouTube and a saved video. Switched in and out of full screen. |
 
-The update test did not cover a first installation or extended playback.
+**Limits.** On 0.4.87, YouTube was slow to resume after pausing. The car stayed connected during the saved-video check. On 0.4.89, timing differences appeared in the logs. The silent recording cannot establish lip sync.
+
+None of these runs covered a first installation on a clean system. **0.4.94 is still awaiting vehicle verification.**
+
+### Help extend the table
+
+[Send a private result](INSTALL.md#send-a-private-result) in English or Russian. Include the model, iDrive generation, build and whether you installed or updated. Mention the controls you tried, audio sync and what happened after sleep. “Not tested” is useful. Leave out VINs, account names, photos and logs.
+
+If you’d like your result listed, say whether we may publish an anonymous summary with the model and build. A single report describes one setup. It does not establish support for an entire model range.
 
 ## Test results for 0.4.94
 
-| Check | Result | Where |
-| --- | --- | --- |
-| First installation | All nine components installed | Simulated clean profile |
-| Update from 0.4.89 or 0.4.93 | Two packages selected, then no update left | Simulated update |
-| Test clip and resume | Played in both languages, about five seconds repeated | 1920 × 720 emulator |
-| In-car playback, audio and wake | Pending | Vehicle |
+| Check | Result for 0.4.94 |
+| --- | --- |
+| First install | All nine components installed on a clean simulated profile. |
+| Update | In simulations from 0.4.89 and 0.4.93, two packages were selected. The next check found no updates. |
+| Test clip | Played in both languages in the 1920 × 720 emulator. About five seconds repeated on resume. |
+| Vehicle | **Pending.** Both setup routes, playback, audio and wake after sleep. |
 
 <details>
 <summary><strong>See the test conditions and recovery results</strong></summary>
