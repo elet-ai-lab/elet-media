@@ -2,9 +2,9 @@
 
 [Overview](README.md) · [Compatibility](COMPATIBILITY.md) · [Privacy choices](PRIVACY.md)
 
-**First installs are on hold.** Wait for an invitation with an approved version and source. An available update for existing users does not open enrollment. Never add this GitHub repository or an in-app update address to MGU Store.
+**Pilot enrollment is closed.** Wait for an invitation with an approved version and source, even if you see the app in a catalog. Never add this GitHub repository or an in-app update address to MGU Store.
 
-**Pilot status on 26 December 2026** · At the last check, the Store listing was outside the pilot. The in-app channel offered [0.4.92](CHANGELOG.md) to eligible existing installations. The last documented [X7 playback check](COMPATIBILITY.md) used 0.4.89.
+**Checked on 26 December 2026.** The Store and the in-app updater offered the same [0.4.93](CHANGELOG.md) application package. A clean test profile downloaded nine packages totaling 261,318,546 bytes. The app alone is 8,022,024 bytes. These are download sizes. Allow additional space for unpacking and recovery. The last documented [X7 playback check](COMPATIBILITY.md) used 0.4.89.
 
 ## Before you start
 
@@ -14,7 +14,7 @@ Park, select P and keep stable external power connected throughout installation.
 
 1. Check **Settings → About**. If the invited version is installed, skip the update. If yours is newer, ask the coordinator before proceeding.
 2. Open **Settings → Support → App update**. Select **Check now** if needed.
-3. Match the version, size and notes to your invitation. If they match, select **Download and install** once. If the result is unclear, check **About** before taking another action.
+3. Match the version, size and notes to your invitation. If they match, select **Download and install** once. If the result is unclear, check **About** before taking another action. Do not retry if the new version is already present.
 
 ## First install after enrollment opens
 

@@ -17,6 +17,7 @@ This project does not supply an SDK or instructions for modifying a factory head
 
 - **Vehicle.** An existing installation was updated to 0.4.89 on one BMW X7. Short playback checks covered HDRezka, VK Video and a downloaded episode. This does not establish a clean installation, long-session stability or compatibility across vehicle models.
 - **Emulator.** Interface checks include 1280 × 480 and 1920 × 720 layouts. The images here show the 1920 × 720 emulator. Screen size alone does not establish hardware support.
-- **Still pending.** Vehicle verification of the newer builds, a first installation on a clean prepared system and startup after sleep. YouTube availability, account requirements and regional restrictions can vary.
+- **Store test.** On 26 December, an isolated iDrive 7 test profile fetched the live Store catalog and installed all nine components for 0.4.93. All nine versions matched on readback. Five services were waiting for the next normal startup.
+- **Still pending.** Verify 0.4.93 on an actual head unit, including a clean installation, service startup, playback, audio sync and wake from sleep. YouTube availability, account requirements and regional restrictions can vary.
 
 Use video only while parked in P. If a normal vehicle function is affected, stop using the app and contact the pilot coordinator.

@@ -18,6 +18,10 @@ The following is a guide to the notices in the pilot software. Each component re
 - **Cluster render client** — MPL 2.0. The client is included as source.
 - **Video and image decoding** — tinyh264 / h264bsd under Apache 2.0 and jpeg-js with its upstream notices. The FFmpeg 9.1 decoder uses libavcodec and libavutil under LGPL 2.1 or later. The package notice identifies the source, wrapper and rebuild instructions.
 - **Fonts and sounds** — Ubuntu Font Licence 1.0, Noto Sans SC under the SIL Open Font License and a UI sound by Josh Comeau under MIT.
-- **Playback tools** — yt-dlp and yt-dlp-ejs under the Unlicense. The video service includes ytdec from RideTube and a separate source archive with the GNU GPL v3 text. Parts originate in Robert Nisipeanu’s waze-on-cluster. Component-specific notices also cover MPL and MIT files. The VK helper includes Playwright notices.
+- **Playback tools** — yt-dlp and yt-dlp-ejs under the Unlicense. The video service includes a modified ytdec from RideTube. Its source archive in the service package includes the GNU GPL v3 text, build instructions and tests. Parts originate in Robert Nisipeanu’s waze-on-cluster. Component-specific notices also cover MPL and MIT files. The VK helper includes Playwright notices.
+
+### Decoder changes in the 0.2.8 video service
+
+The Elet Media project adapted ytdec on 2 December 2026 for its output paths, privilege handling, seeking and offline playback. On 11 December 2026 it added timing comparisons between video frames and the audio clock. The decoder rebuilt from the included source archive matched the distributed binary byte for byte. See the archive for the individual file notices.
 
 MGU Store and its dependencies are separate projects. This summary does not replace the terms, source materials or attribution supplied with any individual package.

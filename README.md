@@ -2,7 +2,7 @@
 
 Find a video on **HDRezka, VK Video or YouTube**. When you park again, slide right on **Continue watching** to pick up where you left off.
 
-**Closed pilot · Parked use only.** Participation is free. New installations are on hold.
+**Closed pilot · Parked use only.** Participation is free. We are not accepting new testers yet.
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/home-en.png">
@@ -38,7 +38,7 @@ The interface is available in **English and Russian**. Use **EN** or **RU** at t
 
 ## Taking part
 
-This repository contains guides and issue forms. The core app is developed privately. [Third-party licenses](NOTICE.md) continue to apply. The pilot is for prepared iDrive 7 systems with MGU Store. There is no public download or sign-up yet. If you already have access, follow the [pilot guide](INSTALL.md) and check the version in **Settings → About**.
+This repository contains guides and issue forms. The core app is developed privately. [Third-party licenses](NOTICE.md) continue to apply. The pilot is for prepared iDrive 7 systems with MGU Store. The Store and in-app update channels both list [0.4.93](CHANGELOG.md). In-car testing of this build is still pending. This page offers no download or sign-up. If you already have access, follow the [pilot guide](INSTALL.md) and check the version in **Settings → About**.
 
 For a reproducible bug, choose **Issues → New issue** and select playback or setup. Write in English and leave out identifying details. For personal help, use your invitation contact or the in-app feedback option if enabled. Read [what a support QR shares](PRIVACY.md) before scanning. For vulnerabilities, use [private reporting](SECURITY.md).
 
