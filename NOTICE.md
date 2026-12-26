@@ -2,15 +2,21 @@
 
 [Overview](README.md) · [Compatibility](COMPATIBILITY.md)
 
-The [video service 0.2.9, modified ytdec decoder and client adapter for 0.4.94](video-service/README.md) have their own [license notice](video-service/LICENSING.md). The grant covers the listed source and corresponding packaged code. It does not extend to the rest of the app, brand, guides or artwork. [GitHub’s terms](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) allow viewing and forking a public repository on GitHub. All third-party terms remain in effect. This repository includes no BMW SDK, installer or streaming-provider footage.
+The [video service 0.2.9, modified ytdec decoder and socket adapter for 0.4.94 and 0.4.95](video-service/README.md) have their own [license notice](video-service/LICENSING.md). The grant covers the listed source and corresponding packaged code. It does not extend to the rest of the app, brand, guides or artwork. [GitHub’s terms](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) allow viewing and forking a public repository on GitHub. All third-party terms remain in effect. This repository includes no BMW SDK, installer or streaming-provider footage.
 
 BMW and iDrive are trademarks of their respective owner. HDRezka, VK Video and YouTube are independent services. Their names describe compatibility. No endorsement or partnership is implied. Access, availability and permitted uses depend on each service and the rights to each work.
 
 ## Demonstration footage
 
-The interface was recorded in an emulator using sample history. We generated the eight posters and ferry stills with Google Flow and Nano Banana 3. We animated the ferry shot with Happy Wan in Higgsfield. The sample library was preloaded with artwork. The edited demo combines frames from the emulator with the generated video. We controlled the timing of the slider and transition for this recording. It does not show real startup speed or in-car performance. The cover uses the same AI-generated ferry scene. The documentation was prepared with AI assistance. No video from a streaming provider appears in the demo. The sample titles do not imply catalog availability. The home and status controls around the app come from the iDrive7 Apps emulator by cauliflowermossgrape (MIT). Only rendered images appear here. No emulator software or font files are included.
+The interface was recorded in the 0.4.94 emulator using sample history. We generated the eight posters and ferry stills with Google Flow and Nano Banana 3. We animated the ferry shot with Happy Wan in Higgsfield. The sample library was preloaded with artwork. The edited demo combines frames from the emulator with the generated video. We controlled the timing of the slider and transition for this recording. It does not show real startup speed or in-car performance. The cover uses the same AI-generated ferry scene. The documentation was prepared with AI assistance. No video from a streaming provider appears in the demo. The sample titles do not imply catalog availability. The home and status controls around the app come from the iDrive7 Apps emulator by cauliflowermossgrape (MIT). Only rendered images appear here. No emulator software or font files are included.
 
 The [search demo](README.md#one-search-three-sources) uses the 0.4.94 emulator. We entered `ferry` once and supplied fictional responses locally for HDRezka, VK Video and YouTube. The titles, channels and durations are examples. We added the touch indicator and sample-data label and edited the timing. This demo shows the interface only. It does not measure live search speed or verify playback from any service.
+
+The [silent ferry clip](INSTALL.md#try-the-ferry) loops the generated shot forward and backward for 96 seconds. The [sync timer](INSTALL.md#first-minute-in-the-app) is a separate clip with audio.
+
+## 0.4.95 · Playback components
+
+The video service package, decoder and published socket adapter are unchanged from 0.4.94. The app still includes the FFmpeg rebuild and relinking instructions. [Source files and build steps](video-service/README.md).
 
 ## 0.4.94 · Playback components
 
@@ -23,14 +29,14 @@ These details describe the packages reviewed on 26 December. We rebuilt ytdec fr
 The app and the video service are separate packages. You can inspect their archives on a computer without running the installer.
 
 - **ytdec** · Open the [decoder source](video-service/native/ytdec/README.md) or look inside video service 0.2.9 under `files/`. The archive starting with `ytdec-source` includes build files, tests, licenses and a change history. The credits are in `NOTICE.txt` alongside the archive.
-- **FFmpeg** · In app 0.4.94, open `FFmpeg-rebuild.txt` under `package/javascript/licenses/`. It identifies the source download, checksums and instructions for rebuilding the WebAssembly module.
+- **FFmpeg** · In app 0.4.94 or 0.4.95, open `FFmpeg-rebuild.txt` under `package/javascript/licenses/`. It identifies the source download, checksums and instructions for rebuilding the WebAssembly module.
 - **Cluster render client** · In the app, see `cluster_render_client.js` under `package/javascript/` and the MPL text in the adjacent `licenses/` folder.
 
 If you received an update and cannot find these materials, use the [project contact](PRIVACY.md). Include the component name and version. No vehicle information is needed.
 
-## Software supplied separately with 0.4.94
+## Software supplied separately with 0.4.94 and 0.4.95
 
-This summary describes the 0.4.94 package reviewed on 26 December. Each component retains its own terms. Consult the license texts and source materials for the version you received.
+This summary describes the 0.4.94 and 0.4.95 packages reviewed on 26 December. Each component retains its own terms. Consult the license texts and source materials for the version you received.
 
 - **MGU media client and MGU App Kit** — MIT notices for Leopold Pöchinger / IbexData GmbH and cauliflowermossgrape.
 - **Cluster render client** — MPL 2.0. The client is included as source.

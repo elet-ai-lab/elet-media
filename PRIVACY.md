@@ -36,11 +36,11 @@ The same cutoff applies to monthly tokens from the time they were last received.
 
 **On the head unit.** Settings, recent titles, saved HLS addresses, playback positions, downloaded files, session data and local diagnostics can remain on the device. Other people with access to it may see them.
 
-**Test clip.** When you play the test clip, the app requests a playlist and video segments from Elet through Cloudflare. Oracle Cloud hosts the files. Even with sharing off, these services may process your IP address, request time and path to deliver the clip and protect the service. The clip uses one shared address with no personal identifier and adds no separate view counter.
+**Test clips.** When you play the sync timer or The Last Ferry, the app requests a playlist and video segments from Elet through Cloudflare. Oracle Cloud hosts the files. Even with sharing off, these services may process your IP address, request time and path to deliver the clip and protect the service. Each clip uses one shared address with no personal identifier and adds no separate view counter.
 
 **After an interruption.** A separate option under **Settings → Support → Offer a report after an interruption** is on by default. It saves a diagnostic snapshot locally so you can review it if the app stops unexpectedly. Turning it off clears that snapshot. Saving it does not send a report.
 
-**Network requests.** Search, playback and sign-in can send queries, video requests and session information to providers. Installation and update checks contact distribution services. Automatic update checks are on by default and can run at startup. You can turn them off under **Settings → Support → App update → Auto-check**.
+**Network requests.** Search, playback and sign-in can send queries, video requests and session information to providers. YouTube search can retry a query after a temporary failure. VK cover images may be requested again from the provider’s image servers. Installation and update checks contact distribution services. Automatic update checks are on by default and can run at startup. You can turn them off under **Settings → Support → App update → Auto-check**.
 
 Connectivity checks may contact Elet and Google Public DNS. If the system cannot resolve a host name, the app may send it to a public DNS-over-HTTPS service. Network services can see your IP address.
 

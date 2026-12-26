@@ -10,4 +10,4 @@ Never include credentials, cookies, tokens, a VIN, location, a vehicle backup or
 
 The project owner handles private reports. For data removal, follow the [privacy instructions](PRIVACY.md#privacy-and-deletion-requests).
 
-The current open beta covers [0.4.94](CHANGELOG.md). There is no published maintenance schedule for earlier builds.
+The current open beta covers [0.4.95](CHANGELOG.md). There is no published maintenance schedule for earlier builds.

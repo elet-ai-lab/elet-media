@@ -17,22 +17,13 @@ body:
     validations:
       required: true
   - type: dropdown
-    id: environment
-    attributes:
-      label: Test environment
-      options:
-        - "Prepared iDrive 7"
-        - "Emulator"
-        - "Other or unknown"
-    validations:
-      required: true
-  - type: dropdown
     id: source
     attributes:
       label: Which source was affected?
       description: "Choose the source where you saw the problem. Omit the title and URL."
       options:
-        - "Elet test clip"
+        - "Elet sync timer"
+        - "The Last Ferry (silent)"
         - "HDRezka"
         - "VK Video"
         - "YouTube"
@@ -41,6 +32,27 @@ body:
         - "Other or unknown"
     validations:
       required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: What happened?
+      description: "Describe your last action, what you expected and what happened. Mention the control you used. For resume issues, include only the elapsed times before and after the slide."
+      placeholder: |
+        I tried …
+        I expected …
+        I saw or heard …
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Test environment
+      options:
+        - "Prepared iDrive 7"
+        - "Emulator"
+        - "Other or unknown"
+    validations:
+      required: false
   - type: dropdown
     id: connection
     attributes:
@@ -51,27 +63,7 @@ body:
         - "Offline"
         - "Other or unknown"
     validations:
-      required: true
-  - type: textarea
-    id: steps
-    attributes:
-      label: Steps before the problem
-      description: "Which controls did you use? Mention touch or the iDrive controller. For resume issues, include only the elapsed times before and after the slide."
-    validations:
-      required: true
-  - type: input
-    id: expected
-    attributes:
-      label: What did you expect?
-    validations:
-      required: true
-  - type: textarea
-    id: observed
-    attributes:
-      label: What happened instead?
-      description: "Summarize any message without personal details or links."
-    validations:
-      required: true
+      required: false
   - type: checkboxes
     id: disclosure
     attributes:

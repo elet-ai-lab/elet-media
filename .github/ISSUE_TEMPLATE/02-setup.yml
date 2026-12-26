@@ -17,16 +17,6 @@ body:
     validations:
       required: true
   - type: dropdown
-    id: environment
-    attributes:
-      label: Test environment
-      options:
-        - "Prepared iDrive 7"
-        - "Emulator"
-        - "Other or unknown"
-    validations:
-      required: true
-  - type: dropdown
     id: stage
     attributes:
       label: Where did setup stop?
@@ -40,6 +30,27 @@ body:
         - "Other or unknown"
     validations:
       required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: What happened?
+      description: "Describe your last action, what you expected and what happened. Name the component and step. Omit codes and source addresses. Do not retry an installation to fill out this form."
+      placeholder: |
+        I tried …
+        I expected …
+        I saw or heard …
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Test environment
+      options:
+        - "Prepared iDrive 7"
+        - "Emulator"
+        - "Other or unknown"
+    validations:
+      required: false
   - type: dropdown
     id: connection
     attributes:
@@ -50,27 +61,7 @@ body:
         - "Offline"
         - "Other or unknown"
     validations:
-      required: true
-  - type: textarea
-    id: steps
-    attributes:
-      label: Steps before the problem
-      description: "Name the component and step. Omit codes and source addresses. Do not retry an installation to fill out this form."
-    validations:
-      required: true
-  - type: input
-    id: expected
-    attributes:
-      label: What did you expect?
-    validations:
-      required: true
-  - type: textarea
-    id: observed
-    attributes:
-      label: What happened instead?
-      description: "Summarize any message without personal details or links."
-    validations:
-      required: true
+      required: false
   - type: checkboxes
     id: disclosure
     attributes:

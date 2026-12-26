@@ -6,31 +6,39 @@
 
 **One watch history for your BMW.** Slide right to resume. Browse earlier videos by touch or with the iDrive controller. [Preview the experimental search](#one-search-three-sources) across HDRezka, VK Video and YouTube.
 
-**[Open beta 0.4.94](https://github.com/elet-ai-lab/elet-media/releases)** · English and Russian · Prepared BMW iDrive 7 with MGU Store · **Parked in P only**
+**[Open beta 0.4.95](https://github.com/elet-ai-lab/elet-media/releases)** · English and Russian · Prepared BMW iDrive 7 with MGU Store · **Parked in P only**
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/home-en.png">
   <img width="100%" src="assets/resume.webp" alt="The blue slider moves right and The Last Ferry resumes across the full display.">
 </picture>
 
-*The Last Ferry* · [Edited emulator demo](NOTICE.md#demonstration-footage) · [Download MP4 (6 s)](assets/resume.mp4?raw=1) · [Still image](assets/home-en.png)
+*The Last Ferry* · [Try this clip in Elet Media](INSTALL.md#try-the-ferry) · [Edited 0.4.94 emulator demo](NOTICE.md#demonstration-footage) · [Download MP4 (6 s)](assets/resume.mp4?raw=1) · [Still image](assets/home-en.png)
 
 ## Try the beta
 
-No signup required. [Check your setup](COMPATIBILITY.md) before installing.
+No signup required. [Check your setup](COMPATIBILITY.md) before installing. [What changed in 0.4.95](CHANGELOG.md) · [Known issues](#known-issues)
 
 - **New to Elet Media?** [Add the source in MGU Store](INSTALL.md#first-install). On a prepared system you can do this in the car, without a computer or USB drive.
 - **Already installed?** [Check for updates in the app](INSTALL.md#already-installed). Keep your existing Store source.
-- **Ready to play?** [Try the 96-second test clip](INSTALL.md#first-minute-in-the-app). Watch the sync markers, listen for the tone and try resuming after a minute. No video account needed.
+- **Ready to play?** [Check sound and picture](INSTALL.md#first-minute-in-the-app) with the 96-second timer. No video account needed.
+- **Finished a test?** [Send a private result](INSTALL.md#send-a-private-result) in English or Russian. A successful test helps too.
 
 ## FAQ
+
+<details>
+<summary><strong>Why can I browse but not start a video?</strong></summary>
+
+Playback requires the car to be parked in P. If a normal vehicle function is affected, stop testing and [report it privately](SECURITY.md).
+
+</details>
 
 <details>
 <summary><strong>Which address goes where?</strong></summary>
 
 - **First install** · Copy the [full Store address](INSTALL.md#first-install) into **MGU Store → Sources → Add source**. GitHub’s ZIP and the repository name cannot install the app.
 - **Update** · Open **Settings → Support → App update** in Elet Media. No address to enter.
-- **Test video** · Open [Saved links](INSTALL.md#first-minute-in-the-app) in Elet Media. The app supplies `https://` for you.
+- **Test videos** · Open [Saved links](INSTALL.md#first-minute-in-the-app) in Elet Media. The app supplies `https://` for you. The timer has sound. [The ferry](INSTALL.md#try-the-ferry) is silent.
 
 </details>
 
@@ -44,19 +52,19 @@ Stop before installing either one. If Elet Media already opens, check **Settings
 <details>
 <summary><strong>Why did my video resume a few seconds early?</strong></summary>
 
-In one emulator check, Home showed **01:05** and playback resumed at **01:00**. If this happens in your car, [send both times privately](INSTALL.md#send-a-private-result). Mention whether sound and picture stayed in sync.
+In a 0.4.94 emulator check, Home showed **01:05** and playback resumed at **01:00**. If this happens in your car, [send both times privately](INSTALL.md#send-a-private-result). Mention whether sound and picture stayed in sync.
 
 </details>
 
 ## Compatibility at a glance
 
-My BMW X7 is the only car I’ve tested so far. The current beta still needs an in-car check.
+The only vehicle I’ve tested personally is a BMW X7. **0.4.95 is awaiting its first in-car check.**
 
 | System | What we know |
 | --- | --- |
 | **BMW X7 · iDrive 7** | [0.4.87–0.4.89](COMPATIBILITY.md#vehicle-tests) · Search, controller navigation, updates and short playback sessions on one car. |
-| **iDrive 7 test profiles** | [0.4.94](COMPATIBILITY.md#test-results-for-0494) · First install and updates tested on simulated profiles. Playback and resume tested in the emulator. |
-| **Other BMW models with iDrive 7** | No confirmed results yet. [Share your experience](#share-feedback). |
+| **iDrive 7 test profiles** | [0.4.95](COMPATIBILITY.md#test-results-for-0495) · Store packages and update plans checked. VK covers, YouTube search and Home tested on the bench. |
+| **Other BMW models with iDrive 7** | No published results yet. [Share your experience](#share-feedback). |
 | **iDrive 8, 8.5 and 9** | Outside this beta. |
 
 [System requirements](COMPATIBILITY.md) · [Roadmap](ROADMAP.md) · [Release history](CHANGELOG.md)
@@ -109,13 +117,21 @@ Open **Downloads** on Home to find videos you saved for offline viewing. Downloa
 
 </details>
 
+## Known issues
+
+- **YouTube search can still fail.** The app retries a temporary network failure. If it cannot reach YouTube, check the car’s connection before trying again. A declined request is a separate error.
+- **Missing artwork.** Saved video links can appear without a poster. The VK Video cover fix applies to artwork supplied by VK.
+- **A few seconds may repeat on resume.** We saw this in the [0.4.94 emulator](COMPATIBILITY.md#test-results-for-0494). If it happens on 0.4.95, [send both times privately](INSTALL.md#send-a-private-result).
+
+[See what to check next](COMPATIBILITY.md#pending-checks) · [Get help with a stalled installation](INSTALL.md#if-setup-stops)
+
 ## What’s next?
 
 The next X7 test will check sound against the sync markers, playback after sleep and how quickly video returns after a connection drops. [See the roadmap](ROADMAP.md) for upcoming checks and features under consideration.
 
 ## Share feedback
 
-**Did playback work on your BMW?** [Send a short private result](INSTALL.md#send-a-private-result) in English or Russian. Include your BMW model, app version and whether you installed or updated. How long did picture and sound take to start? Did playback resume at the right time? A few seconds may repeat. The [feedback QR](PRIVACY.md#before-opening-a-support-link) is optional.
+**Did playback work on your BMW?** [Send a short private result](INSTALL.md#send-a-private-result) in English or Russian. No GitHub account is required. The [feedback QR](PRIVACY.md#before-opening-a-support-link) is optional.
 
 **Found a bug?** [Check existing issues](https://github.com/elet-ai-lab/elet-media/issues) or report a [player problem](https://github.com/elet-ai-lab/elet-media/issues/new?template=01-playback.yml) or [setup problem](https://github.com/elet-ai-lab/elet-media/issues/new?template=02-setup.yml). GitHub issues are public. Write in English and omit personal details, links, screenshots and logs.
 

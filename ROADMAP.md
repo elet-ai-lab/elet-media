@@ -2,14 +2,15 @@
 
 [Overview](README.md) · [Vehicle tests](COMPATIBILITY.md#vehicle-tests) · [Release notes](CHANGELOG.md) · [Send feedback](INSTALL.md#send-a-private-result)
 
-**Open beta 0.4.94** · 26 December 2026
+**Open beta 0.4.95** · 26 December 2026
 
-We’re checking whether playback stays in sync and recovers after interruptions. Results from the car will guide the next changes.
+[0.4.95](CHANGELOG.md) updates VK artwork, YouTube search and the Home animation. The next step is to check these changes in the car.
 
 ## Now · verify the beta
 
 | Area | What to check |
 | --- | --- |
+| Home and search | Check the focus outline during resume, VK covers in history and YouTube search on the car’s connection. |
 | Installation | Upgrade the existing X7 installation and check history, settings and downloads. Separately test a first install on a prepared system that has never had Elet Media. |
 | Sound and picture | Compare the first frame with the first sound. Check the [96-second clip](INSTALL.md#first-minute-in-the-app) after pausing, skipping and resuming. |
 | Long sessions | Repeat playback starts, run a longer video and check for freezes, restarts or growing memory use. |
@@ -20,7 +21,6 @@ We’re checking whether playback stays in sync and recovers after interruptions
 
 - **Slow connections.** Compare startup time and sound interruptions before changing how much media the player buffers.
 - **Network changes.** Measure how long picture and sound take to return when a connection drops. Check quality changes separately.
-- **Home screen.** Keep the focus outline aligned with the moving cards while you slide to resume, in both languages and on both display sizes.
 
 ## Exploring
 

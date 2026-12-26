@@ -4,15 +4,25 @@
 
 The open beta is available without signup. GitHub release archives contain these guides, demo media and the published playback components. Use MGU Store to install the app. The screenshots and edited slider demo show the 0.4.94 emulator with the built-in coastal background enabled.
 
+## 0.4.95 · Store and in-app update · 26 December 2026
+
+**Open beta.** [Install with MGU Store](INSTALL.md#first-install) or [update inside Elet Media](INSTALL.md#already-installed). From 0.4.94, only the app changes.
+
+- **VK Video** now uses the cover images VK provides for the catalog and watch history. It retries temporary image download failures.
+- **YouTube search** retries a temporary network failure and distinguishes connection problems from a declined request or an unreadable response.
+- **Home** keeps the focus outline and controls aligned with the history cards as you slide to resume.
+
+[Bench results and pending vehicle checks](COMPATIBILITY.md#test-results-for-0495) · [Known issues](README.md#known-issues) · [Exact download sizes](INSTALL.md#download-sizes)
+
 ## 0.4.94 · Store and in-app update · 26 December 2026
 
-**Open beta.** Both channels now list the same 0.4.94 app package. The video service is 0.2.9. See [download sizes](INSTALL.md) for a full installation and the two simulated upgrades. The in-car check is pending.
+**Previous release.** Both channels offered the same 0.4.94 app package and video service 0.2.9. [Archived installation sizes](https://github.com/elet-ai-lab/elet-media/blob/v0.4.94/INSTALL.md#download-sizes).
 
 - Updated credits for playback components and added FFmpeg rebuild instructions.
 - Updated a shared video helper in the video service. The decoder binary is unchanged.
 - Included the decoder change history and license notices in the 0.2.9 video service. [See the component notes](NOTICE.md).
 
-We tested a short HLS clip in the emulator. The first vehicle check will cover playback, sound, seeking and resume while parked. See [what has been tested](COMPATIBILITY.md) before interpreting results from earlier versions.
+We tested a short HLS clip in the emulator. See [what has been tested](COMPATIBILITY.md) before interpreting results from earlier versions.
 
 ## 0.4.93 · Store and in-app update · 26 December 2026
 
