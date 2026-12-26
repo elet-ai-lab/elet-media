@@ -6,7 +6,7 @@
 
 ## On GitHub and by email
 
-- **GitHub issues are public once the repository is public.** Your profile, text and attachments can be read, copied and indexed. Use only a short, de-identified description. Leave out names, vehicle identifiers, viewing history, screenshots, QR codes and logs. Closing an issue leaves it visible. [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) explains its own processing.
+- **GitHub issues are public.** Your profile, text and attachments can be read, copied and indexed. Use only a short, de-identified description. Leave out names, vehicle identifiers, viewing history, screenshots, QR codes and logs. Closing an issue leaves it visible. [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) explains its own processing.
 - **Email is optional.** The owner uses your address, message, timestamps and any material you send to answer you, investigate problems and handle requests. Without a return address a private reply may be impossible. Do not send passwords, raw logs or documents proving identity.
 - The owner relies on legitimate interests in answering questions, fixing faults, documenting solutions and keeping the service secure. Public technical discussions can remain useful for the life of the project. An hourly check moves eligible project emails to Gmail Trash 90 days after it first detects that the whole conversation is marked resolved. A new reply or a hold resets the clock. Mixed threads, starred messages and other exceptions require manual review. Gmail can retain messages in Trash for up to another 30 days. Open incidents and legal duties may require longer retention. Requests to exercise data protection rights are handled to meet legal obligations.
 
@@ -35,6 +35,8 @@ The same cutoff applies to monthly tokens from the time they were last received.
 ## What still happens with sharing off
 
 **On the head unit.** Settings, recent titles, saved HLS addresses, playback positions, downloaded files, session data and local diagnostics can remain on the device. Other people with access to it may see them.
+
+**Pilot test clip.** When you play the test clip, the app requests a playlist and video segments from Elet through Cloudflare. Oracle Cloud hosts the files. Even with sharing off, these services may process your IP address, request time and path to deliver the clip and protect the service. The clip uses one shared address with no personal identifier and adds no separate view counter.
 
 **After an interruption.** A separate option under **Settings → Support → Offer a report after an interruption** is on by default. It saves a diagnostic snapshot locally so you can review it if the app stops unexpectedly. Turning it off clears that snapshot. Saving it does not send a report.
 
