@@ -1,0 +1,73 @@
+{
+  "schema": 3,
+  "components": [
+    {
+      "id": "rezka_touch",
+      "title": "Elet Media",
+      "version": "0.4.97",
+      "kind": "app",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "mgu-deploy": "0.8.34",
+        "mgu-render": "0.6.29",
+        "mgu-python": "1.0.3",
+        "mgu-uplink": "0.7.20",
+        "rezka-video-d": "0.2.6",
+        "rezka-vk-guest": "0.2.3"
+      },
+      "artifact": {
+        "name": "rezka_touch@0.4.97.tgz",
+        "size": 8041441,
+        "sha256": "5cb9141d49bb6ff4c57120df31a09f7ea3819da9cb707af523e30816192e14a4",
+        "url": "rezka_touch@0.4.97.tgz"
+      },
+      "description": "Media library and video player for BMW iDrive 7."
+    }
+  ],
+  "installerSha256": "dd4614aa2145b3362a8b9c252ae80358c9841ed2f4f185945fde8de6480801c0",
+  "distribution": "id7",
+  "manifests": {
+    "rezka-video-d": "04eb4b456512cd1a90521a509d9a48e0a9f5ebe22e73e24319cf6c022e76db2a",
+    "rezka-vk-guest": "bd2f64dc00c6edfc4895d4f84c469cc366a40778325a5b8c25e6801371dc6dc4"
+  },
+  "eletBundle": {
+    "base": {
+      "mgu-deploy": "0.8.34",
+      "mgu-render": "0.6.29",
+      "mgu-python": "1.0.3",
+      "mgu-uplink": "0.7.20",
+      "mgu-browser-engine": "0.1.0",
+      "jap-node22": "22.23.4"
+    },
+    "tools": [
+      {
+        "id": "rezka-video-d",
+        "version": "0.2.9",
+        "size": 494495,
+        "sha256": "3e68eaf27208d8d739bdb42a2d1c6999185410600b5bfb833471cee011501047"
+      },
+      {
+        "id": "rezka-vk-guest",
+        "version": "0.2.8",
+        "size": 3101615,
+        "sha256": "8a538a65c42a12f572ed668c7008d52b5cf616c3f44136283bfe2a15b1c5f7e0"
+      }
+    ]
+  },
+  "notes": {
+    "ru": [
+      "Подсказки при сбоях подключения к YouTube и HDRezka.",
+      "Если VLESS уже включён, подскажем, как проверить связь."
+    ],
+    "en": [
+      "Connection tips for YouTube and HDRezka.",
+      "If VLESS is already on, we suggest how to check it."
+    ]
+  },
+  "channel": "pilot",
+  "issued": 1798317503,
+  "expires": 1800909503,
+  "signature": "GkU9ySPPqbpiayc+eiJqnj5gyTt5X6CPqPTa4Weim8XgZBHLYy8PTzD4tLpX9PhbOXh81sTZazKOYJR+L5CgoW2pieo+5Fg6TFJNZ/1KlD0c3ffT3hXNz9oKW64rZkX7Nc9KLiSfmFIQ7TPiyOSfBNTez2L/VUuLYmRRlRRJshXtfelMVEe2gLYIw9kBkJ7R7/aqwGib+vwlOiLMbp2gU64Zvj7zcHYGo7BCEmzMuGAs3XOLK1vK8ZcUCy182gwqpCEG2/qab05qPBDc/t41XJIVZx3qXFO7UJB2jwAsEzMVaB+oJjSzRuyNvf+RriPdgu5vY7zgIfO2bNvvVKm06/2pNLAGUgejDlN8u/hXxCo9e1LMW1LBDCCtiH7aPkgrk4QrlY/TqDoFcvp/m2V8uQBjoDFHASr+sygf9Dt7BjoXtXQJU3r8xhezdtavbVwbdvtoWD0PtO4EH19wWI1NtnO9K6s0UVWkSOUSF1E8GLKf1unHGTxIOidOjAXvdu8W"
+}
