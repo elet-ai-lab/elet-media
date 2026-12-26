@@ -1,12 +1,12 @@
-# Pilot notes
+# Release notes
 
 [Overview](README.md) · [Compatibility](COMPATIBILITY.md) · [Setup](INSTALL.md)
 
-Pilot enrollment is closed. The screenshots and edited slider demo show the 0.4.94 emulator with the built-in coastal background enabled.
+The open beta is available without signup. The screenshots and edited slider demo show the 0.4.94 emulator with the built-in coastal background enabled.
 
 ## 0.4.94 · Store and in-app update · 26 December 2026
 
-**Enrollment is closed.** Both channels now list the same 0.4.94 app package. The video service is 0.2.9. See [download sizes](INSTALL.md) for a full installation and the two simulated upgrades. The in-car check is pending.
+**Open beta.** Both channels now list the same 0.4.94 app package. The video service is 0.2.9. See [download sizes](INSTALL.md) for a full installation and the two simulated upgrades. The in-car check is pending.
 
 - Updated credits for playback components and added FFmpeg rebuild instructions.
 - Updated a shared video helper in the video service. The decoder binary is unchanged.

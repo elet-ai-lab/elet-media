@@ -1,17 +1,17 @@
 # Compatibility
 
-[Overview](README.md) · [Pilot setup](INSTALL.md)
+[Overview](README.md) · [Install or update](INSTALL.md)
 
-**The pilot covers prepared BMW iDrive 7 (MGU) systems only.** A model name or year alone cannot establish compatibility. A factory system without the required software is outside the pilot.
+**The beta covers prepared BMW iDrive 7 (MGU) systems only.** A model name or year alone cannot establish compatibility. A factory system without the required software is outside the beta.
 
 | Check | What to confirm |
 | --- | --- |
 | Head unit | iDrive 7 with MGU Store, the required SDK already present and the built-in Node runtime |
-| Installation tools | The 0.4.94 test profile used MGU Updater 0.8.65 and mgu-deploy 0.8.34. Confirm the combination for your invited build with the coordinator. |
+| Installation tools | The 0.4.94 test profile used MGU Updater 0.8.65 and mgu-deploy 0.8.34. Check these versions with your installer if unsure. |
 | Network | A stable connection for MGU Store or the in-app updater, including access to the required download hosts |
-| Recovery | Stable external power, enough space for the installation queue and a backup the coordinator can restore |
+| Recovery | Stable external power, enough space for the installation queue and a backup you or your installer can restore |
 
-This project does not supply an SDK or instructions for modifying a factory head unit. iDrive 8, 8.5 and 9 are outside the pilot.
+This project does not supply an SDK or instructions for modifying a factory head unit. iDrive 8, 8.5 and 9 are outside the beta.
 
 ## Test results for 0.4.94
 
@@ -39,7 +39,7 @@ This project does not supply an SDK or instructions for modifying a factory head
 
 ## Pending checks
 
-Vehicle checks are still pending for both installation routes. We need to confirm an upgrade on an existing system and a first installation on a prepared iDrive 7 without Elet Media. We also need to check audio sync, normal vehicle functions, startup after sleep and the private support route. Wait for your coordinator to confirm your route.
+Vehicle checks are still pending for both installation routes. We need to confirm an upgrade on an existing system and a first installation on a prepared iDrive 7 without Elet Media. We also need to check audio sync, normal vehicle functions, startup after sleep and the private support route. [Choose the correct installation route](INSTALL.md) and [send a private result](INSTALL.md#send-a-private-result) if you take part.
 
 ## Earlier checks
 
@@ -49,4 +49,4 @@ Vehicle checks are still pending for both installation routes. We need to confir
 
 The earlier vehicle and emulator results apply only to the versions and setups listed above. Vehicle compatibility for 0.4.94 is still being checked.
 
-Use video only while parked in P. If a normal vehicle function is affected, stop using the app and contact the pilot coordinator.
+Use video only while parked in P. If a normal vehicle function is affected, stop using the app and [report it privately](SECURITY.md).

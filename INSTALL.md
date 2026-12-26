@@ -1,12 +1,38 @@
-# Pilot setup
+# Install or update Elet Media
 
 [Overview](README.md) · [Compatibility](COMPATIBILITY.md) · [Privacy choices](PRIVACY.md)
 
-**Enrollment is closed.** Wait for a private invitation with the version, installation route and test clip. Never enter this repository or an in-app update address in MGU Store.
+**Open beta 0.4.94** · [First install](#first-install) · [Update](#already-installed) · [Setup stopped](#if-setup-stops) · [Test playback](#first-minute-in-the-app) · [Send feedback](#send-a-private-result)
 
-[First install](#first-install-by-invitation) · [Already installed](#already-installed) · [Setup stopped](#if-setup-stops) · [Test playback](#first-minute-in-the-app)
+## Before you start
 
-## Download sizes for [0.4.94](CHANGELOG.md)
+You need a [prepared iDrive 7 with MGU Store](COMPATIBILITY.md), the required SDK and Node runtime. No signup is required. The beta is still awaiting vehicle checks. Use video only while parked in P.
+
+Check available space, a current backup and a recovery plan. Keep stable external power connected throughout installation. If anything is uncertain, stop and ask your installer or email `media@elet.ai` before proceeding.
+
+<a name="first-install-by-invitation"></a>
+
+## First install
+
+Copy this **Store source** into **MGU Store → Sources**. Never enter a GitHub URL, a video link or an in-app update address here.
+
+```text
+https://elet-updates.elet.ai/store/id7/catalog.json
+```
+
+[Matching video service and decoder sources](https://github.com/elet-ai-lab/elet-media/tree/e246a76c20725f33b3046534f926f050827c3756/video-service) · [Licenses and FFmpeg sources](NOTICE.md#finding-the-source-materials) · [Download sizes](#download-sizes)
+
+1. If this source already exists, refresh it. If two sources offer Elet Media, stop and [ask for help](#if-setup-stops).
+2. Open **Elet Media** and look for **0.4.94**. If it is missing or different, stop. Do not install an older version to reach a newer one.
+3. Select **Install** once. Keep power and network available while the queue runs. After it finishes, wait for the next normal head unit startup. Confirm the version under **Settings → About** before [testing playback](#first-minute-in-the-app).
+
+## Already installed
+
+1. Check **Settings → About**. On **0.4.94**, [try the clip](#first-minute-in-the-app). On **0.4.89** or **0.4.93**, follow the steps below. For other versions, ask for help first. Never downgrade or add a second Store source.
+2. Open **Settings → Support → App update**. Select **Check now** if needed. No address is required.
+3. Check for **0.4.94** and review the [download sizes](#download-sizes) and [release notes](CHANGELOG.md). Select **Download and install** once. If anything differs or the result is unclear, stop and check **About** before taking another action.
+
+## Download sizes
 
 | Test profile | Download |
 | --- | ---: |
@@ -14,60 +40,35 @@
 | Update from 0.4.89 or 0.4.93, two packages | 8,519,293 bytes |
 | App alone | 8,024,798 bytes |
 
-Your system may already have some components. Use the size confirmed for your installation.
+Your total may be smaller if you already have some components.
 
 **Component sources for 0.4.94** · [Video service 0.2.9, ytdec and the playback socket adapter](https://github.com/elet-ai-lab/elet-media/tree/e246a76c20725f33b3046534f926f050827c3756/video-service) · [Licenses and FFmpeg source instructions](NOTICE.md#finding-the-source-materials)
 
 Anyone can download these sources for free. Do not enter these links in Store.
 
-## Which address goes where?
-
-| What you received | Where to use it |
-| --- | --- |
-| Store source | **MGU Store → Sources**, for a first installation only |
-| Test clip | **Elet Media → Settings → Technical → Advanced → Add link** |
-| Update notice | Open **App update** in Elet Media. No address to type. |
-
-## Before you start
-
-Park, select P and keep stable external power connected throughout installation. Confirm the [head unit requirements](COMPATIBILITY.md), free space, a current backup and a recovery plan with your coordinator. Stop if anything is uncertain.
-
-## Already installed
-
-1. Check **Settings → About**. If the invited version is installed, [start the playback check](#first-minute-in-the-app). If yours is newer, stop and ask the coordinator. Do not add a second Store source.
-2. Open **Settings → Support → App update**. Select **Check now** if needed.
-3. Match the version, size and notes to your invitation. If they match, select **Download and install** once. If the result is unclear, check **About** before taking another action. Do not retry if the new version is already present.
-
-## First install by invitation
-
-1. In **MGU Store → Sources**, add only the source provided in your invitation. Refresh it if already present. If multiple sources offer Elet Media, stop and check with the coordinator.
-2. Open **Elet Media** and compare the version with your invitation. A missing or different version means **stop**. Do not install an older build to reach a newer one.
-3. Select **Install** once. Keep power and network available while the queue runs. After the queue finishes, wait for the next normal head unit startup. Check **Settings → About** before testing.
-
 ## If setup stops
 
 1. Keep power connected. Note the component, step and short error message. Don’t restart the head unit or remove shared components to clear an error.
-2. If the app opens, check **Settings → About**. If the invited version is already present, do not install it again. A completed queue can still have services waiting for the next normal startup.
-3. If a version is missing, a recovery prompt appears or the result is unclear, stop and contact your coordinator privately. A video service update can finish before the app does. Wait for the coordinator to confirm which component needs attention.
+2. If the app opens, check **Settings → About**. If 0.4.94 is already present, do not install it again. A completed queue can still have services waiting for the next normal startup.
+3. If a version is missing, a recovery prompt appears or the result is unclear, stop and email `media@elet.ai` privately. A video service update can finish before the app does. Wait for help before retrying.
 
 ## First minute in the app
 
-Open Elet Media from the apps menu. **No thanks** declines both daily reports. Monthly counting has its own switch under **Settings → Privacy**. Tap **RU → EN** on Home for English. Confirm the version under **Settings → About**.
+Open Elet Media from the apps menu. **No thanks** declines both daily reports. Monthly counting has its own switch under **Settings → Privacy**. Tap **RU → EN** on Home for English.
 
-**Open the test clip.** Go to **Settings → Technical → Advanced** (the row marked **HLS links**). In **Saved links**, choose **Add link**. The HTTPS prefix is already there. Type the rest of the address from your invitation, then choose **Done → Watch**. The app saves the address, so never enter passwords or access tokens. Never add the clip address to MGU Store. You don’t need a video service account for this test.
+**Try the test clip while parked in P.** No video service account is needed. [What happens when you play the clip](PRIVACY.md#what-still-happens-with-sharing-off).
 
-Use only the agreed 96-second clip while parked in P. Stop immediately if a vehicle function is affected.
-
-1. **Play.** Check the picture and sound. Pause, resume and skip ten seconds in each direction.
-2. **Leave.** After about a minute, note the playback time. Use **Back** to leave full screen, close the player and return to Home.
-3. **Resume.** Slide right on **Continue watching**. Note the first time shown and check whether the sound matches the picture. [A few seconds may repeat](COMPATIBILITY.md#test-results-for-0494).
-4. **Return to iDrive.** Check normal controls. After the next normal sleep cycle, check whether Elet Media starts again. If you have not tried this yet, say so.
+1. Open **Settings → Technical → Advanced** (the row marked **HLS links**). In **Saved links**, choose **Add link**.
+2. The HTTPS prefix is already there. Type only `elet-updates.elet.ai/v` and select **Done → Watch**. The app saves the address. Never include a password or access token. This video address does not belong in MGU Store.
+3. **Play.** The 96-second clip flashes two markers and plays a short tone every two seconds. Check whether they line up. Pause, resume and skip ten seconds in each direction.
+4. **Leave and resume.** After a minute, note the playback time. Use **Back** to leave full screen, close the player and return to Home. Slide right on **Continue watching**. Note the first time shown. [A few seconds may repeat](COMPATIBILITY.md#test-results-for-0494).
+5. **Return to iDrive.** Check normal controls. After the next normal sleep cycle, check whether Elet Media starts again. Stop immediately if a vehicle function is affected.
 
 ## Send a private result
 
-Reply to the person who invited you, even if everything worked. Use the example below as a guide. Replace the details with your own observations.
+Email `media@elet.ai` in English or Russian, even if everything worked. A short note is enough. Here is a fictional example.
 
-> X7 · 0.4.94 · phone hotspot. Sound, pause and both skips worked. I left at 01:04 and resumed at 00:59. Audio stayed in sync. Returned to iDrive normally. Wake from sleep still to check.
+> 0.4.94 · phone hotspot · picture in 3 seconds, sound in 4. Pausing and skipping worked. Left at 01:04, resumed at 00:59. Audio stayed in sync. Returned to iDrive normally. Wake from sleep still to check.
 
 For a problem, include the step, what you expected and what happened. Leave out names, VINs, addresses, video titles, links, codes, photos and logs. The support QR is optional. [Review what it shares](PRIVACY.md#before-opening-a-support-link) before scanning.
 

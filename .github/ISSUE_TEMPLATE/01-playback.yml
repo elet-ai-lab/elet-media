@@ -30,9 +30,9 @@ body:
     id: source
     attributes:
       label: Which source was affected?
-      description: "For the first pilot check, use only the approved clip. Other sources are listed for reports about earlier use."
+      description: "Choose the source where you saw the problem. Omit the title and URL."
       options:
-        - "Approved test clip"
+        - "Elet test clip"
         - "HDRezka"
         - "VK Video"
         - "YouTube"

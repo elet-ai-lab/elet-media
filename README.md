@@ -1,8 +1,12 @@
-# Elet Media for BMW iDrive 7
+<h1 align="center"><img width="100%" src="assets/elet-media.png" alt="Elet Media for BMW iDrive 7 · Open beta"></h1>
 
-[Search three video sources at once](#one-search-three-sources). Pick an earlier video from your watch history or slide right on Home to resume the last one.
+<p align="center">
+  <strong><a href="INSTALL.md#first-install">Install</a></strong> · <a href="INSTALL.md#already-installed">Update</a> · <a href="COMPATIBILITY.md">Compatibility</a> · <a href="#share-feedback">Feedback</a>
+</p>
 
-**Parked in P only** · **Enrollment closed** · EN/RU · [0.4.94](CHANGELOG.md)
+**One watch history for your BMW.** Slide right to resume. Browse earlier videos by touch or with the iDrive controller. [Preview the experimental search](#one-search-three-sources) across HDRezka, VK Video and YouTube.
+
+**[Open beta 0.4.94](CHANGELOG.md)** · English and Russian · Prepared BMW iDrive 7 with MGU Store · **Parked in P only**
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/home-en.png">
@@ -11,17 +15,17 @@
 
 *The Last Ferry* · [Edited emulator demo](NOTICE.md#demonstration-footage) · [Download MP4 (6 s)](assets/resume.mp4?raw=1) · [Still image](assets/home-en.png)
 
-[**Check compatibility**](COMPATIBILITY.md) · [**Invited? Start here**](INSTALL.md) · [Privacy](PRIVACY.md) · [Component source](video-service/README.md)
+## Try the beta
+
+No signup required. [Check your setup](COMPATIBILITY.md) before installing. First installation, audio sync and wake after sleep still need [in-car confirmation](COMPATIBILITY.md#test-results-for-0494).
+
+- **New to Elet Media?** [Add the source in MGU Store](INSTALL.md#first-install). Use the address in the guide. GitHub’s **Code** button downloads repository files only.
+- **Already installed?** [Check for updates in the app](INSTALL.md#already-installed). Keep your existing Store source.
+- **Ready to play?** [Try the 96-second test clip](INSTALL.md#first-minute-in-the-app). Watch the sync markers, listen for the tone and try resuming after a minute. No video account needed.
 
 ## A closer look
 
-### Continue from Home
-
-Slide the blue button to resume the last video. For an earlier one, open **Watch history** and filter by source. Each blue bar shows how far you got.
-
-[![Eight sample titles with illustrated covers, elapsed time and progress bars in Watch history](assets/history-en.png)](assets/history-en.png)
-
-*Sample library with original artwork. Saved HLS links may appear without posters.*
+[Search](#one-search-three-sources) · [Watch history](#continue-from-home) · [Full screen](#fit-or-fill-the-display) · [Offline viewing](#offline-viewing)
 
 ### One search, three sources
 
@@ -34,13 +38,25 @@ Open **Sources**, select **HDRezka**, **VK Video** and **YouTube**, then enter `
 
 [Download MP4 (9 s)](assets/search-demo.mp4?raw=1) · [Source selection](assets/search-sources-en.png) · [Full-size results](assets/search-results-en.png)
 
-*The emulator uses fictional results for this demo. All three integrations are experimental. Availability varies by service. More sources are planned.*
+*This emulator demo uses fictional results. It does not verify live search. All three integrations are experimental. Availability varies by service. More sources are planned.*
+
+### Continue from Home
+
+Slide the blue button to resume the last video. For an earlier one, open **Watch history** and filter by source. Each blue bar shows how far you got.
+
+[![Eight sample titles with illustrated covers, elapsed time and progress bars in Watch history](assets/history-en.png)](assets/history-en.png)
+
+*Sample library with original artwork. Saved HLS links may appear without posters.*
 
 ### Fit or fill the display
 
 Tap the picture to show the controls. Pause or skip ten seconds in either direction. **Fill screen** crops the edges to use the whole display. **Fit video** keeps the entire frame.
 
 [![Full-screen player with pause, skip and Fit video controls](assets/player-en.png)](assets/player-en.png)
+
+### Offline viewing
+
+Open **Downloads** on Home to find videos you saved for offline viewing. Download options vary by title and source. Only save material you have permission to download. [What we tested on an X7](COMPATIBILITY.md#earlier-checks)
 
 <details>
 <summary><strong>Language and privacy settings</strong></summary>
@@ -55,19 +71,11 @@ Tap the picture to show the controls. Pause or skip ten seconds in either direct
 
 </details>
 
-## Can I try it?
+## Share feedback
 
-**Enrollment is closed.** The free pilot requires a [prepared iDrive 7 with MGU Store](COMPATIBILITY.md). This repository has no app installer or signup form.
+**Did playback work on your BMW?** [Send a short private result](INSTALL.md#send-a-private-result) in English or Russian. Tell us how long the picture and sound took to start and whether playback resumed at the right time. A few seconds may repeat. The [feedback QR](PRIVACY.md#before-opening-a-support-link) is optional.
 
-**What works so far?** We tested installation and recovery on simulated profiles and streamed our own 96-second clip in the emulator. On resume, about five seconds played again. [In-car checks are pending.](COMPATIBILITY.md#test-results-for-0494)
-
-**Already invited?** Follow your coordinator’s instructions for [first installation](INSTALL.md#first-install-by-invitation) or [updating an existing installation](INSTALL.md#already-installed). [Try the 96-second clip](INSTALL.md#first-minute-in-the-app) without signing in to a video service.
-
-## Support
-
-**Taking part in the pilot?** [Reply privately to your coordinator](INSTALL.md#send-a-private-result), even if everything worked. The feedback QR is optional. [Check what it shares](PRIVACY.md#before-opening-a-support-link) before scanning.
-
-**Found a reproducible bug?** Choose [playback or controls](https://github.com/elet-ai-lab/elet-media/issues/new?template=01-playback.yml) or [installation or update](https://github.com/elet-ai-lab/elet-media/issues/new?template=02-setup.yml). GitHub issues are public. Write in English and omit personal details, links, screenshots and logs.
+**Found a bug?** [Check existing issues](https://github.com/elet-ai-lab/elet-media/issues) or report a [player problem](https://github.com/elet-ai-lab/elet-media/issues/new?template=01-playback.yml) or [setup problem](https://github.com/elet-ai-lab/elet-media/issues/new?template=02-setup.yml). GitHub issues are public. Write in English and omit personal details, links, screenshots and logs.
 
 **Security or vehicle safety concern?** Stop testing if a vehicle function is affected. [Report privately](SECURITY.md). For personal data, [contact the owner](PRIVACY.md#privacy-and-deletion-requests).
 

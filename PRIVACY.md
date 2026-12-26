@@ -2,7 +2,7 @@
 
 [Overview](README.md) · [Security reports](SECURITY.md)
 
-**Artem Dubik, Warsaw, Poland** is responsible for how Elet Media handles project data. For privacy requests, email `media@elet.ai`. The pilot is closed. Reading these guides does not enroll you or send app diagnostics.
+**Artem Dubik, Warsaw, Poland** is responsible for how Elet Media handles project data. For privacy requests, email `media@elet.ai`. The open beta requires no signup. Reading these guides does not send app diagnostics.
 
 ## On GitHub and by email
 
@@ -36,7 +36,7 @@ The same cutoff applies to monthly tokens from the time they were last received.
 
 **On the head unit.** Settings, recent titles, saved HLS addresses, playback positions, downloaded files, session data and local diagnostics can remain on the device. Other people with access to it may see them.
 
-**Pilot test clip.** When you play the test clip, the app requests a playlist and video segments from Elet through Cloudflare. Oracle Cloud hosts the files. Even with sharing off, these services may process your IP address, request time and path to deliver the clip and protect the service. The clip uses one shared address with no personal identifier and adds no separate view counter.
+**Test clip.** When you play the test clip, the app requests a playlist and video segments from Elet through Cloudflare. Oracle Cloud hosts the files. Even with sharing off, these services may process your IP address, request time and path to deliver the clip and protect the service. The clip uses one shared address with no personal identifier and adds no separate view counter.
 
 **After an interruption.** A separate option under **Settings → Support → Offer a report after an interruption** is on by default. It saves a diagnostic snapshot locally so you can review it if the app stops unexpectedly. Turning it off clears that snapshot. Saving it does not send a report.
 
