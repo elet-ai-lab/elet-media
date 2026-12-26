@@ -4,7 +4,7 @@
     {
       "id": "rezka_touch",
       "title": "Elet Media",
-      "version": "0.4.97",
+      "version": "0.4.98",
       "kind": "app",
       "mguHmi": [
         "ID7"
@@ -22,10 +22,10 @@
         "elet-channel": "0.1.2"
       },
       "artifact": {
-        "name": "rezka_touch@0.4.97.tgz",
-        "url": "rezka_touch@0.4.97.tgz",
-        "sha256": "5cb9141d49bb6ff4c57120df31a09f7ea3819da9cb707af523e30816192e14a4",
-        "size": 8041441
+        "name": "rezka_touch@0.4.98.tgz",
+        "url": "rezka_touch@0.4.98.tgz",
+        "sha256": "10f7c1c76adc934208b87ebe289083bc253a50881d6f3ee5aa9fe3e04e02bb3f",
+        "size": 8044376
       },
       "description": "ID7 only. Park with external power. Install this entry to include required services.",
       "texts": {

@@ -4,7 +4,7 @@
     {
       "id": "rezka_touch",
       "title": "Elet Media",
-      "version": "0.4.97",
+      "version": "0.4.98",
       "kind": "app",
       "mguHmi": [
         "ID7"
@@ -18,10 +18,10 @@
         "rezka-vk-guest": "0.2.3"
       },
       "artifact": {
-        "name": "rezka_touch@0.4.97.tgz",
-        "size": 8041441,
-        "sha256": "5cb9141d49bb6ff4c57120df31a09f7ea3819da9cb707af523e30816192e14a4",
-        "url": "rezka_touch@0.4.97.tgz"
+        "name": "rezka_touch@0.4.98.tgz",
+        "size": 8044376,
+        "sha256": "10f7c1c76adc934208b87ebe289083bc253a50881d6f3ee5aa9fe3e04e02bb3f",
+        "url": "rezka_touch@0.4.98.tgz"
       },
       "description": "Media library and video player for BMW iDrive 7."
     }
@@ -58,16 +58,16 @@
   },
   "notes": {
     "ru": [
-      "Подсказки при сбоях подключения к YouTube и HDRezka.",
-      "Если VLESS уже включён, подскажем, как проверить связь."
+      "Резервный адрес для обновлений и QR-кода VLESS.",
+      "В статистике видны итоги поиска без текста запросов."
     ],
     "en": [
-      "Connection tips for YouTube and HDRezka.",
-      "If VLESS is already on, we suggest how to check it."
+      "Alternate connections for updates and VLESS pairing.",
+      "Usage statistics include outcomes without search terms."
     ]
   },
   "channel": "pilot",
-  "issued": 1798317503,
-  "expires": 1800909503,
-  "signature": "GkU9ySPPqbpiayc+eiJqnj5gyTt5X6CPqPTa4Weim8XgZBHLYy8PTzD4tLpX9PhbOXh81sTZazKOYJR+L5CgoW2pieo+5Fg6TFJNZ/1KlD0c3ffT3hXNz9oKW64rZkX7Nc9KLiSfmFIQ7TPiyOSfBNTez2L/VUuLYmRRlRRJshXtfelMVEe2gLYIw9kBkJ7R7/aqwGib+vwlOiLMbp2gU64Zvj7zcHYGo7BCEmzMuGAs3XOLK1vK8ZcUCy182gwqpCEG2/qab05qPBDc/t41XJIVZx3qXFO7UJB2jwAsEzMVaB+oJjSzRuyNvf+RriPdgu5vY7zgIfO2bNvvVKm06/2pNLAGUgejDlN8u/hXxCo9e1LMW1LBDCCtiH7aPkgrk4QrlY/TqDoFcvp/m2V8uQBjoDFHASr+sygf9Dt7BjoXtXQJU3r8xhezdtavbVwbdvtoWD0PtO4EH19wWI1NtnO9K6s0UVWkSOUSF1E8GLKf1unHGTxIOidOjAXvdu8W"
+  "issued": 1798328585,
+  "expires": 1800920585,
+  "signature": "pne19gUji8qC/B22S2VLAwD9Tv+SlhOvi+gNc0KbNuPFkHcmyl+2mVmKDEoEQg5iDbi/7IjJ0MRWrxnoEr+g2mbWgUcI5pGUFDbwSOgld28Qsq8sHE324vRpwhog3TYmi5kVDHvGjAm6nfSQNMXzVHlx3Xa5WNiMs8QvXyQds7BUje8dPE9eeqZ6CR4oXpchX4bnIj4SHljWwrVuycqSVvHyL29F8cHCTjM2mhiTdlI0AxPTfsaOTSB7ICf440f9H2Qjk39IFFwgint3tLTAYwLqLxwSRm3APyC6WfMMXG1+de9nApIvnQn5ru0WRTL+QMxcdlhlKeCvTy+OnJYx2N230ebIfcshi3++B40yNw+F4oHtAAhS9vNmlCgTtB0i5M2GjVOQI27m81epirIoTFkAoZ08Rlyv/Xs2AllJ22FD3nEudt3yzgg7a++/tasNnMS0EshYHwRVGU1MvTbZPYXFDYduYdn1KuSTrD4N4rT+qESKKWLysCLHxaosZjLs"
 }
