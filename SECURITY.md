@@ -6,8 +6,8 @@
 2. For vehicle safety issues, or if you cannot use GitHub’s private form, email `media@elet.ai`. Start with a short description and wait for a secure follow-up before sending evidence. Do not use a public issue, the Telegram bot, a feedback form or a diagnostic QR code for disclosure.
 3. Send the app version, affected feature, a brief description of the impact and whether the issue is ongoing.
 
-Never include credentials, cookies, tokens, a VIN, location, a vehicle backup or a raw log. Do not reproduce an issue while driving or on someone else’s vehicle.
+Never include VLESS profiles, QR images, pairing links or codes, credentials, cookies, tokens, a VIN, location, a vehicle backup or a raw log. Do not reproduce an issue while driving or on someone else’s vehicle.
 
 The project owner handles private reports. For data removal, follow the [privacy instructions](PRIVACY.md#privacy-and-deletion-requests).
 
-The current open beta covers [0.4.95](CHANGELOG.md). There is no published maintenance schedule for earlier builds.
+See the [release notes](CHANGELOG.md) for the documented beta versions. There is no published maintenance schedule for earlier builds.

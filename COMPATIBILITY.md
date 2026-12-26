@@ -7,7 +7,7 @@
 | Check | What to confirm |
 | --- | --- |
 | Head unit | iDrive 7 with MGU Store, the required SDK already present and the built-in Node runtime |
-| Installation tools | The 0.4.95 Store catalog lists MGU Updater 0.8.65 and mgu-deploy 0.8.34. Check these versions with your installer if unsure. |
+| Installation tools | The 0.4.97 Store catalog lists MGU Updater 0.8.65 and mgu-deploy 0.8.34. Check these versions with your installer if unsure. |
 | Network | A stable connection for MGU Store or the in-app updater, including access to the required download hosts |
 | Recovery | Stable external power, enough space for the installation queue and a backup you or your installer can restore |
 
@@ -25,13 +25,24 @@ My BMW X7 is the only car I’ve tested so far. These are three checks on the **
 
 **Limits.** On 0.4.87, YouTube was slow to resume after pausing. The car stayed connected during the saved-video check. On 0.4.89, timing differences appeared in the logs. The silent recording cannot establish lip sync.
 
-None of these runs covered a first installation on a clean system. **0.4.95 is still awaiting vehicle verification.**
+None of these runs covered a first installation on a clean system. **0.4.97 is still awaiting vehicle verification.**
 
 ### Help extend the table
 
 [Send a private result](INSTALL.md#send-a-private-result) in English or Russian. Include the model, iDrive generation, build and whether you installed or updated. Mention the controls you tried, audio sync and what happened after sleep. “Not tested” is useful. Leave out VINs, account names, photos and logs.
 
 If you’d like your result listed, say whether we may publish an anonymous summary with the model and build. A single report describes one setup. It does not establish support for an entire model range.
+
+## Test results for 0.4.97
+
+| Check | Result |
+| --- | --- |
+| Store | All nine package sizes and hashes checked. The app archive matched the in-app channel byte for byte. |
+| Update | Clients from 0.4.94 through 0.4.97 verified the published signed catalog and all three archives. The simulated updater selected the app alone from 0.4.94–0.4.96 and the service plus the app from 0.4.89 or 0.4.93. A repeat check on 0.4.97 selected nothing. |
+| Connection tips | Simulated failures triggered a YouTube search tip at 1280 × 480 and an HDRezka tip at 1920 × 720. After recovery the YouTube search returned 20 results. |
+| Pairing and routing | Tested both languages and display sizes on the bench. A test server delivered all 48 segments of the sync clip. The public relay delivered a synthetic message once and rejected a repeat. |
+
+**Still pending** · A physical phone, a personal profile and playback on a real vehicle. The bench tests do not establish that a specific provider, title or network will work. [Connection help](CONNECTION.md#english) · [Download sizes](INSTALL.md#download-sizes)
 
 ## Test results for 0.4.95
 
@@ -77,6 +88,6 @@ Vehicle checks are still pending for both installation routes. We need to confir
 - **Emulator.** Interface checks include 1280 × 480 and 1920 × 720 layouts. The images here show the 1920 × 720 emulator. Screen size alone does not establish hardware support.
 - **Store test.** On 26 December, an isolated iDrive 7 test profile fetched the live Store catalog and installed all nine components for 0.4.93. All nine versions matched on readback. Five services were waiting for the next normal startup.
 
-The earlier vehicle and emulator results apply only to the versions and setups listed above. Vehicle compatibility for 0.4.95 is still being checked.
+The earlier vehicle and emulator results apply only to the versions and setups listed above. Vehicle compatibility for 0.4.97 is still being checked.
 
 Use video only while parked in P. If a normal vehicle function is affected, stop using the app and [report it privately](SECURITY.md).

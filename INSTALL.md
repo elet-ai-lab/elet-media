@@ -1,10 +1,14 @@
 # Install or update Elet Media
 
-[Overview](README.md) · [Compatibility](COMPATIBILITY.md) · [Privacy choices](PRIVACY.md)
+[Overview](README.md) · [Compatibility](COMPATIBILITY.md) · [Privacy choices](PRIVACY.md) · [Connection help](CONNECTION.md#english) · [На русском](CONNECTION.md#ru)
 
-**Open beta 0.4.95** · [First install](#first-install) · [Update](#already-installed) · [Setup stopped](#if-setup-stops) · [Test playback](#first-minute-in-the-app) · [Send feedback](#send-a-private-result)
+**Open beta** · [First install](#first-install) · [Update](#already-installed) · [Setup stopped](#if-setup-stops) · [Test playback](#first-minute-in-the-app) · [Send feedback](#send-a-private-result)
 
 ## Before you start
+
+**Which version should I use?** For a first install, check the refreshed official Store source below. For an update, use the app’s signed update check. The [download table](#download-sizes) describes a tested release. Newer builds can reach the app before this page changes. Never install an older build to match an example here.
+
+**Stop** if the source is unfamiliar, the refreshed offer conflicts with the catalog, or a signature, checksum or package verification fails. Do not bypass a warning or switch to an unverified source. [Get help](#if-setup-stops).
 
 You need a [prepared iDrive 7 with MGU Store](COMPATIBILITY.md), the required SDK and Node runtime. No signup is required. The beta is still awaiting vehicle checks. Use video only while parked in P.
 
@@ -16,8 +20,8 @@ Check available space, a current backup and a recovery plan. Keep stable externa
 
 On a [prepared iDrive 7](COMPATIBILITY.md), you can install directly in the car without a computer or USB drive. [Check power and recovery first](#before-you-start).
 
-1. Open **MGU Store → Sources → Add source**. If the source already exists, refresh it and skip to step 3.
-2. Enter the full address below and confirm. Use only this Store address. A GitHub URL, a video link or an in-app update address will not work.
+1. Open **MGU Store → Sources → Add source**. If the exact address below is already present, refresh it and skip to step 3. Never add a duplicate.
+2. Enter this full address with lowercase `https://` and confirm. Use this primary Store address. A GitHub project page, a video link or an in-app update address will not work.
 
 ```text
 https://elet-updates.elet.ai/store/id7/catalog.json
@@ -25,41 +29,51 @@ https://elet-updates.elet.ai/store/id7/catalog.json
 
 [Matching video service and decoder sources](https://github.com/elet-ai-lab/elet-media/tree/e246a76c20725f33b3046534f926f050827c3756/video-service) · [Licenses and FFmpeg sources](NOTICE.md#finding-the-source-materials) · [Download sizes](#download-sizes)
 
-3. Return to the **Store** tab and find **Elet Media 0.4.95**. If the version differs, the entry is missing or you see two sources, [stop and ask for help](#if-setup-stops). Otherwise, select **Install** once. Store will queue the required components automatically.
+3. Refresh the source and find **Elet Media** on the **Store** tab. Confirm that there is exactly one entry from the address above. Note the version listed by that source and check it matches the installation prompt. If the entry is missing, duplicated or inconsistent, [stop and ask for help](#if-setup-stops).
+4. Select **Install** once. Store queues the required components automatically.
 
-Keep power and network available while the queue runs. After it finishes, wait for the next normal head unit startup. Confirm the version under **Settings → About** before [testing playback](#first-minute-in-the-app).
+If the primary source is unreachable, ask for help before changing sources. Do not keep two Elet sources active together.
+
+Keep power and network available while the queue runs. After it finishes, wait for the next normal head unit startup. Check that **Settings → About** shows the version you selected before [testing playback](#first-minute-in-the-app).
 
 ## Already installed
 
-1. Check **Settings → About**. On **0.4.95**, [try the clip](#first-minute-in-the-app). On **0.4.89**, **0.4.93** or **0.4.94**, follow the steps below. For other versions, ask for help first. Never downgrade or add a second Store source.
-2. Open **Settings → Support → App update**. Select **Check now** if needed. No address is required.
-3. Check for **0.4.95** and review the [download sizes](#download-sizes) and [release notes](CHANGELOG.md). Select **Download and install** once. If anything differs or the result is unclear, stop and check **About** before taking another action.
+1. Note the installed version in **Settings → About**. Keep your existing Store source. Never downgrade or add a second source.
+2. Open **Settings → Support → App update → Check now**. No address is required. If the app reports that you are up to date, [try the sync timer](#first-minute-in-the-app). If the check fails, [stop and ask for help](#if-setup-stops).
+3. For a verified newer offer, review the target version, packages, size and release notes shown in the app. If the updater does not recognize your installation, asks for recovery or shows an unclear plan, stop and ask for help. [Tested paths for the documented build](#download-sizes).
+4. Select **Download and install** once. Confirm the offered version in **Settings → About** after completion. If it differs, do not retry before [checking the result](#if-setup-stops).
 
 ## Download sizes
 
-| Test profile | MB |
+**0.4.97 · verified on 26 December 2026.** The figures below apply to this build only. Your actual download depends on the components already installed.
+
+| Tested path to 0.4.97 | MB |
 | --- | ---: |
-| First install · all nine components | 261.33 |
-| Update from 0.4.89 or 0.4.93 · two packages | 8.52 |
-| Update from 0.4.94 · app only | 8.03 |
+| First install · all nine components | 261.34 |
+| From 0.4.89 or 0.4.93 · service and app | 8.54 |
+| From 0.4.94, 0.4.95 or 0.4.96 · app only | 8.04 |
 
 <details>
-<summary>Exact sizes in bytes</summary>
+<summary>Exact sizes and app checksum</summary>
 
-First install · 261,325,704 bytes. Update from 0.4.89 or 0.4.93 · 8,521,280 bytes. Update from 0.4.94 · 8,026,785 bytes.
+First install · 261,340,360 bytes. Two packages · 8,535,936 bytes. App only · 8,041,441 bytes. MB are decimal.
+
+The 0.4.97 app archive in both catalogs has this SHA-256 digest.
+
+```text
+5cb9141d49bb6ff4c57120df31a09f7ea3819da9cb707af523e30816192e14a4
+```
 
 </details>
 
-These are download sizes for the tested profiles, in decimal MB. Your total depends on the components already installed.
-
-**Component sources for 0.4.95** · The [video service 0.2.9, ytdec and playback socket adapter](https://github.com/elet-ai-lab/elet-media/tree/e246a76c20725f33b3046534f926f050827c3756/video-service) are unchanged from the 0.4.94 source snapshot. [Licenses and FFmpeg source instructions](NOTICE.md#finding-the-source-materials)
+**Component sources for 0.4.97** · The [video service 0.2.9, ytdec and playback socket adapter](https://github.com/elet-ai-lab/elet-media/tree/e246a76c20725f33b3046534f926f050827c3756/video-service) are unchanged from the 0.4.94 source snapshot. [Licenses and FFmpeg source instructions](NOTICE.md#finding-the-source-materials)
 
 Anyone can download these sources for free. Do not enter these links in Store.
 
 ## If setup stops
 
 1. Keep power connected. Note the component, step and short error message. Don’t restart the head unit or remove shared components to clear an error.
-2. If the app opens, check **Settings → About**. If 0.4.95 is already present, do not install it again. A completed queue can still have services waiting for the next normal startup.
+2. If the app opens, check **Settings → About**. If the selected version is already present, do not install it again. A completed queue can still have services waiting for the next normal startup.
 3. If a version is missing, a recovery prompt appears or the result is unclear, stop and email `media@elet.ai` privately. A video service update can finish before the app does. Wait for help before retrying.
 
 ## First minute in the app
@@ -105,8 +119,8 @@ Audio in sync / return to iDrive / after sleep
 
 Example with fictional timings
 
-> 0.4.95 · phone hotspot · picture in 3 seconds, sound in 4. Pausing and skipping worked. Left at 01:04, resumed at 00:59. Audio stayed in sync. Returned to iDrive normally. Wake from sleep still to check.
+> 0.4.97 · phone hotspot · picture in 3 seconds, sound in 4. Pausing and skipping worked. Left at 01:04, resumed at 00:59. Audio stayed in sync. Returned to iDrive normally. Wake from sleep still to check.
 
-For a problem, include the step, what you expected and what happened. Leave out names, VINs, addresses, video titles, links, codes, photos and logs. The support QR is optional. [Review what it shares](PRIVACY.md#before-opening-a-support-link) before scanning.
+For a problem, include the step, what you expected and what happened. Leave out names, VINs, addresses, video titles, links, codes, photos and logs. Never send a VLESS profile or a pairing QR, even to support. The support QR is optional. [Review what it shares](PRIVACY.md#before-opening-a-support-link) before scanning.
 
 For a security or safety concern, [use the private reporting route](SECURITY.md).

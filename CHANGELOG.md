@@ -4,15 +4,31 @@
 
 The open beta is available without signup. GitHub release archives contain these guides, demo media and the published playback components. Use MGU Store to install the app. The screenshots and edited slider demo show the 0.4.94 emulator with the built-in coastal background enabled.
 
+## 0.4.97 · Store and in-app update · 26 December 2026
+
+**Open beta.** [Install with MGU Store](INSTALL.md#first-install) or [update inside Elet Media](INSTALL.md#already-installed).
+
+- YouTube search and HDRezka can now show a connection tip after certain failures if Elet is reachable. If the selected service already uses VLESS, the app suggests checking that server.
+- The tip cannot establish why a request failed. Empty results, sign-in issues, certificate errors, quota errors and server errors do not trigger it.
+- From 0.4.94, 0.4.95 or 0.4.96 the tested update needs just the app. Video service 0.2.9 and the published socket adapter are unchanged.
+
+[Bench results](COMPATIBILITY.md#test-results-for-0497) · [Download sizes](INSTALL.md#download-sizes) · [Connection help](CONNECTION.md#english) · [На русском](CONNECTION.md#ru)
+
+## 0.4.96 · Store and in-app update · 26 December 2026
+
+**Previous release.** This build introduced one optional personal VLESS profile for selected services. The profile and service routes start off. Pairing uses a phone and a code shown on both screens. [Review what is transferred and stored](PRIVACY.md#optional-vless-profile) before pairing.
+
+The Store source also accepts mixed case in the catalog path. Use the [canonical address](INSTALL.md#first-install) with lowercase `https://`.
+
 ## 0.4.95 · Store and in-app update · 26 December 2026
 
-**Open beta.** [Install with MGU Store](INSTALL.md#first-install) or [update inside Elet Media](INSTALL.md#already-installed). From 0.4.94, only the app changes.
+**Previous release.** From 0.4.94, only the app changed.
 
 - **VK Video** now uses the cover images VK provides for the catalog and watch history. It retries temporary image download failures.
 - **YouTube search** retries a temporary network failure and distinguishes connection problems from a declined request or an unreadable response.
 - **Home** keeps the focus outline and controls aligned with the history cards as you slide to resume.
 
-[Bench results and pending vehicle checks](COMPATIBILITY.md#test-results-for-0495) · [Known issues](README.md#known-issues) · [Exact download sizes](INSTALL.md#download-sizes)
+[Bench results for 0.4.95](COMPATIBILITY.md#test-results-for-0495) · [Archived download sizes](https://github.com/elet-ai-lab/elet-media/blob/v0.4.95/INSTALL.md#download-sizes)
 
 ## 0.4.94 · Store and in-app update · 26 December 2026
 

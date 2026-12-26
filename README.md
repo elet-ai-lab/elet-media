@@ -6,7 +6,7 @@
 
 **One watch history for your BMW.** Slide right to resume. Browse earlier videos by touch or with the iDrive controller. [Preview the experimental search](#one-search-three-sources) across HDRezka, VK Video and YouTube.
 
-**[Open beta 0.4.95](https://github.com/elet-ai-lab/elet-media/releases)** · English and Russian · Prepared BMW iDrive 7 with MGU Store · **Parked in P only**
+**[Open beta 0.4.97](https://github.com/elet-ai-lab/elet-media/releases)** · English and Russian · Prepared BMW iDrive 7 with MGU Store · **Parked in P only**
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/home-en.png">
@@ -17,12 +17,14 @@
 
 ## Try the beta
 
-No signup required. [Check your setup](COMPATIBILITY.md) before installing. [What changed in 0.4.95](CHANGELOG.md) · [Known issues](#known-issues)
+No signup required. [Check your setup](COMPATIBILITY.md) before installing. [What changed in 0.4.97](CHANGELOG.md) · [Known issues](#known-issues)
 
 - **New to Elet Media?** [Add the source in MGU Store](INSTALL.md#first-install). On a prepared system you can do this in the car, without a computer or USB drive.
 - **Already installed?** [Check for updates in the app](INSTALL.md#already-installed). Keep your existing Store source.
 - **Ready to play?** [Check sound and picture](INSTALL.md#first-minute-in-the-app) with the 96-second timer. No video account needed.
 - **Finished a test?** [Send a private result](INSTALL.md#send-a-private-result) in English or Russian. A successful test helps too.
+
+**Connection help** · [English](CONNECTION.md#english) · [На русском](CONNECTION.md#ru). Direct is the default. A VLESS profile is optional.
 
 ## FAQ
 
@@ -43,9 +45,9 @@ Playback requires the car to be parked in P. If a normal vehicle function is aff
 </details>
 
 <details>
-<summary><strong>Store shows two copies or a different version. Which one should I install?</strong></summary>
+<summary><strong>What if Store shows a different version or two copies?</strong></summary>
 
-Stop before installing either one. If Elet Media already opens, check **Settings → About**. Keep the existing source and follow [the recovery guide](INSTALL.md#if-setup-stops).
+Refresh the [official Store source](INSTALL.md#first-install). Its live version can be newer than the examples here. If two copies appear, the source is unfamiliar or the offered version disagrees with the refreshed catalog, [stop and ask for help](INSTALL.md#if-setup-stops). For an existing installation, [update inside the app](INSTALL.md#already-installed).
 
 </details>
 
@@ -58,12 +60,12 @@ In a 0.4.94 emulator check, Home showed **01:05** and playback resumed at **01:0
 
 ## Compatibility at a glance
 
-The only vehicle I’ve tested personally is a BMW X7. **0.4.95 is awaiting its first in-car check.**
+The only vehicle I’ve tested personally is a BMW X7. **0.4.97 is awaiting its first in-car check.**
 
 | System | What we know |
 | --- | --- |
 | **BMW X7 · iDrive 7** | [0.4.87–0.4.89](COMPATIBILITY.md#vehicle-tests) · Search, controller navigation, updates and short playback sessions on one car. |
-| **iDrive 7 test profiles** | [0.4.95](COMPATIBILITY.md#test-results-for-0495) · Store packages and update plans checked. VK covers, YouTube search and Home tested on the bench. |
+| **iDrive 7 test profiles** | [0.4.97](COMPATIBILITY.md#test-results-for-0497) · Store packages and update plans checked. Connection tips tested with simulated failures. |
 | **Other BMW models with iDrive 7** | No published results yet. [Share your experience](#share-feedback). |
 | **iDrive 8, 8.5 and 9** | Outside this beta. |
 
@@ -119,9 +121,10 @@ Open **Downloads** on Home to find videos you saved for offline viewing. Downloa
 
 ## Known issues
 
-- **YouTube search can still fail.** The app retries a temporary network failure. If it cannot reach YouTube, check the car’s connection before trying again. A declined request is a separate error.
+- **YouTube or HDRezka connection failures.** A tip can appear when Elet is reachable. It does not tell you why a request failed. [Check your connection](CONNECTION.md#english).
+- **VK guest playback** requires a direct connection. Leave VK Video on **Direct** even if you use VLESS for other services.
 - **Missing artwork.** Saved video links can appear without a poster. The VK Video cover fix applies to artwork supplied by VK.
-- **A few seconds may repeat on resume.** We saw this in the [0.4.94 emulator](COMPATIBILITY.md#test-results-for-0494). If it happens on 0.4.95, [send both times privately](INSTALL.md#send-a-private-result).
+- **A few seconds may repeat on resume.** We saw this in the [0.4.94 emulator](COMPATIBILITY.md#test-results-for-0494). If it happens on your build, [send both times privately](INSTALL.md#send-a-private-result).
 
 [See what to check next](COMPATIBILITY.md#pending-checks) · [Get help with a stalled installation](INSTALL.md#if-setup-stops)
 
@@ -133,7 +136,7 @@ The next X7 test will check sound against the sync markers, playback after sleep
 
 **Did playback work on your BMW?** [Send a short private result](INSTALL.md#send-a-private-result) in English or Russian. No GitHub account is required. The [feedback QR](PRIVACY.md#before-opening-a-support-link) is optional.
 
-**Found a bug?** [Check existing issues](https://github.com/elet-ai-lab/elet-media/issues) or report a [player problem](https://github.com/elet-ai-lab/elet-media/issues/new?template=01-playback.yml) or [setup problem](https://github.com/elet-ai-lab/elet-media/issues/new?template=02-setup.yml). GitHub issues are public. Write in English and omit personal details, links, screenshots and logs.
+**Found a bug?** [Check existing issues](https://github.com/elet-ai-lab/elet-media/issues) or report a [player problem](https://github.com/elet-ai-lab/elet-media/issues/new?template=01-playback.yml) or [setup problem](https://github.com/elet-ai-lab/elet-media/issues/new?template=02-setup.yml). GitHub issues are public. Write in English and omit personal details, profile links, pairing codes, QR images, screenshots and logs.
 
 **Security or vehicle safety concern?** Stop testing if a vehicle function is affected. [Report privately](SECURITY.md). For personal data, [contact the owner](PRIVACY.md#privacy-and-deletion-requests).
 

@@ -2,14 +2,15 @@
 
 [Overview](README.md) · [Vehicle tests](COMPATIBILITY.md#vehicle-tests) · [Release notes](CHANGELOG.md) · [Send feedback](INSTALL.md#send-a-private-result)
 
-**Open beta 0.4.95** · 26 December 2026
+**Open beta 0.4.97** · 26 December 2026
 
-[0.4.95](CHANGELOG.md) updates VK artwork, YouTube search and the Home animation. The next step is to check these changes in the car.
+[0.4.97](CHANGELOG.md) adds connection tips for YouTube and HDRezka. The optional profile introduced in 0.4.96 still needs checks with a real phone and vehicle.
 
 ## Now · verify the beta
 
 | Area | What to check |
 | --- | --- |
+| Connection | Check search and playback separately on a direct connection. With an optional personal profile, verify phone pairing, the selected routes and the return to Direct. Keep guest VK on Direct. |
 | Home and search | Check the focus outline during resume, VK covers in history and YouTube search on the car’s connection. |
 | Installation | Upgrade the existing X7 installation and check history, settings and downloads. Separately test a first install on a prepared system that has never had Elet Media. |
 | Sound and picture | Compare the first frame with the first sound. Check the [96-second clip](INSTALL.md#first-minute-in-the-app) after pausing, skipping and resuming. |

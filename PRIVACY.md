@@ -40,9 +40,23 @@ The same cutoff applies to monthly tokens from the time they were last received.
 
 **After an interruption.** A separate option under **Settings → Support → Offer a report after an interruption** is on by default. It saves a diagnostic snapshot locally so you can review it if the app stops unexpectedly. Turning it off clears that snapshot. Saving it does not send a report.
 
-**Network requests.** Search, playback and sign-in can send queries, video requests and session information to providers. YouTube search can retry a query after a temporary failure. VK cover images may be requested again from the provider’s image servers. Installation and update checks contact distribution services. Automatic update checks are on by default and can run at startup. You can turn them off under **Settings → Support → App update → Auto-check**.
+**Network requests.** Search, playback and sign-in can send queries, video requests and session information to providers. YouTube search can retry a query after a temporary failure. VK cover images may be requested again from the provider’s image servers. Installation and update checks contact distribution services. If you use the alternate download source hosted on GitHub, GitHub receives the file request and connection information, including your IP address. See [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Automatic update checks are on by default and can run at startup. You can turn them off under **Settings → Support → App update → Auto-check**.
 
 Connectivity checks may contact Elet and Google Public DNS. If the system cannot resolve a host name, the app may send it to a public DNS-over-HTTPS service. Network services can see your IP address.
+
+## Optional VLESS profile
+
+[Connection help in English](CONNECTION.md#english) · [Помощь на русском](CONNECTION.md#ru)
+
+**Direct is the default.** Adding a personal profile is optional. It applies only to selected media services when enabled. It does not change BMW network settings, MGU Store or app updates. These requests can occur even if optional reporting is off.
+
+**Pairing with a phone.** Both devices need access to Elet. The head unit creates a one-time key for a pairing window of up to two minutes. Your phone runs a page served by Elet. The page reads the key from the URL fragment, removes the fragment from the address bar and encrypts the link in your browser using WebCrypto AES-256-GCM. The relay receives a transfer ID and an encrypted message. It keeps the message in memory until the first retrieval or 12 seconds, whichever comes first. A marker without the message prevents replay for up to 120 seconds. If delivery is interrupted, request a new QR.
+
+**Before saving.** Check the HTTPS host is exactly **elet-updates.elet.ai** and compare the six digits on both screens. Cancel if they differ or you did not initiate pairing. Matching codes identify the transfer but cannot verify the page code. Network, Cloudflare and hosting logs may retain IP addresses, request times and paths.
+
+**On the vehicle.** After confirmation the app saves the profile in a separate file with owner-only permissions (0600) and no additional encryption at rest. Delete it before handing over the car. Never share the profile, pairing URL, QR, code or screenshots, including with support. Revoke exposed access with the provider.
+
+**While connected.** The chosen provider can see destinations and traffic volume. The connection test requests an Elet HTTPS address through your server without sending the profile link or pairing code. It does not test a particular title. After certain YouTube or HDRezka failures, the app may separately check whether Elet is reachable before offering a tip. That check does not include search terms.
 
 ## Before opening a support link
 

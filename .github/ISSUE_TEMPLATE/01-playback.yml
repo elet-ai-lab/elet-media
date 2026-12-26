@@ -6,7 +6,7 @@ body:
     attributes:
       value: |
         Treat this issue as public. Describe the problem in English using plain text.
-        Leave out names, VINs, credentials, titles, URLs, screenshots, QR codes and logs.
+        Leave out names, VINs, credentials, VLESS profiles, pairing codes, titles, URLs, screenshots, QR codes and logs.
         For security or vehicle safety concerns, [report privately](https://github.com/elet-ai-lab/elet-media/blob/main/SECURITY.md).
         For [privacy or data removal](https://github.com/elet-ai-lab/elet-media/blob/main/PRIVACY.md#privacy-and-deletion-requests), contact the owner privately.
   - type: input
