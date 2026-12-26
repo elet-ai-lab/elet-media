@@ -10,6 +10,8 @@ BMW and iDrive are trademarks of their respective owner. HDRezka, VK Video and Y
 
 The interface was recorded in an emulator using sample history. We generated the eight posters and ferry stills with Google Flow and Nano Banana 3. We animated the ferry shot with Happy Wan in Higgsfield. The sample library was preloaded with artwork. The edited demo combines frames from the emulator with the generated video. We controlled the timing of the slider and transition for this recording. It does not show real startup speed or in-car performance. The cover uses the same AI-generated ferry scene. The documentation was prepared with AI assistance. No video from a streaming provider appears in the demo. The sample titles do not imply catalog availability. The home and status controls around the app come from the iDrive7 Apps emulator by cauliflowermossgrape (MIT). Only rendered images appear here. No emulator software or font files are included.
 
+The [search demo](README.md#one-search-three-sources) uses the 0.4.94 emulator. We entered `ferry` once and supplied fictional responses locally for HDRezka, VK Video and YouTube. The titles, channels and durations are examples. We added the touch indicator and sample-data label and edited the timing. This demo shows the interface only. It does not measure live search speed or verify playback from any service.
+
 ## 0.4.94 · Playback components
 
 The 0.4.94 app package includes FFmpeg rebuild and relinking instructions, credits for the Ubuntu font atlases and separate notices for astring and meriyah. The 0.2.9 video service credits JustAnotherPU for RideTube. Its ytdec source archive includes a change history for 2 and 11 December 2026, the GPL text, the MPL 2.0 text and the Intel header license.
