@@ -6,6 +6,10 @@
 
 **Package sizes for [0.4.94](CHANGELOG.md).** The complete Store package list totals 261,323,717 bytes across nine components. In our update test, the 0.4.89 and 0.4.93 profiles each needed two packages totaling 8,519,293 bytes. The app alone is 8,024,798 bytes. Your system may already have some components. Use the size confirmed for your installation.
 
+**Component sources for 0.4.94** · [Video service 0.2.9, ytdec and the playback socket adapter](https://github.com/elet-ai-lab/elet-media/tree/e246a76c20725f33b3046534f926f050827c3756/video-service) · [Licenses and FFmpeg source instructions](NOTICE.md#finding-the-source-materials)
+
+The source is free to download without an invitation. These links are for reading or rebuilding the components. Do not enter them in Store.
+
 ## Which address goes where?
 
 | What you received | Where to use it |
