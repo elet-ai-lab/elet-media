@@ -1,0 +1,26 @@
+[Unit]
+Description=Rezka Touch hardware video decoder service
+RequiresMountsFor=/var/opt/hdshare /dev/shm
+After=local-fs.target
+
+[Service]
+User=root
+SupplementaryGroups=video
+RuntimeDirectory=rezka-video-d
+RuntimeDirectoryMode=0700
+ExecStartPre=/bin/mkdir -p /run/rezka-video-media
+ExecStartPre=/bin/mount -t tmpfs -o size=128m,mode=0711,nosuid,nodev,noexec tmpfs /run/rezka-video-media
+ExecStart=/usr/bin/node /var/opt/rezka-video-d/current/daemon.js
+ExecStopPost=/usr/bin/node /var/opt/rezka-video-d/current/daemon.js --clean-output
+ExecStopPost=/usr/bin/node /var/opt/rezka-video-d/current/daemon.js --unmount-audio
+ExecStopPost=-/bin/umount /run/rezka-video-media
+ExecStopPost=-/bin/rmdir /run/rezka-video-media
+# Give the daemon a chance to send quit. systemd kills the whole cgroup on timeout.
+KillMode=mixed
+TimeoutStopSec=5
+Restart=on-failure
+RestartSec=3
+LimitCORE=1
+
+[Install]
+WantedBy=multi-user.target

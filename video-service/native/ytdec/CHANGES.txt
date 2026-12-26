@@ -1,0 +1,11 @@
+Elet Media modifications to the RideTube ytdec decoder
+Copyright (c) 2026 JustAnotherPU (upstream RideTube)
+GNU General Public License, version 3 or later. See LICENSE and the notices in individual files.
+
+2 December 2026
+Changed output naming and privilege handling, refreshed the live index on seek, adapted index and player behavior for offline playback, and updated tests.
+Files: README.md, src/main.cpp, src/mgvf.cpp, src/mgvf.h, src/output_path.h, src/index.cpp, src/index.h, src/player.cpp, src/player.h, test/player_test.cpp.
+
+11 December 2026
+Added comparisons of the last published video timestamp with incoming audio clock values and retained signed offsets in timing statistics.
+Files: README.md, src/player.cpp, src/player.h.

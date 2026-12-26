@@ -1,0 +1,11 @@
+Video service · third-party software
+
+This service includes ytdec from RideTube.
+Copyright (c) 2026 JustAnotherPU
+https://github.com/JustAnotherPU/ridetube/tree/3aa3667ee1e3d3543cb69e4885b1dc6fd28632b2
+The Elet Media project modified ytdec on 2 and 11 December 2026.
+The modified decoder is distributed under the GNU General Public License, version 3 or later, without warranty to the extent permitted by law. You may copy, modify and redistribute it under those terms.
+
+The accompanying ytdec-source.tgz contains the decoder source code, Makefile, tests, build tools, README.md, modification history and the GNU GPL text in LICENSE. See the individual files for additional notices. Parts originate in Robert Nisipeanu's waze-on-cluster. The libvsomeip3 symbol list is under MPL 2.0. Intel Media SDK headers retain their MIT license in abi/include/mfx/LICENSE.
+
+The MIT notice for the media client does not replace the decoder's terms. No rights to third-party video services or content are granted by these software licenses.

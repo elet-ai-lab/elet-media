@@ -1,0 +1,27 @@
+{
+  "id": "rezka-video-d",
+  "kind": "tool",
+  "version": "0.2.9",
+  "title": "Rezka Touch video service",
+  "description": "Local hardware H.264 decoding into the mgu-render video layer for Rezka Touch",
+  "requires": { "mgu-deploy": "0.7.0", "mgu-render": "0.6.11" },
+  "uninstallable": true,
+  "mguHmi": ["ID7"],
+  "files": [
+    { "path": "preserve-history.js", "mode": "0644" },
+    { "path": "profile-recovery.js", "mode": "0644" },
+    { "path": "daemon.js", "mode": "0644" },
+    { "path": "ipc.js", "mode": "0644" },
+    { "path": "download-store.js", "mode": "0644" },
+    { "path": "session-key.js", "mode": "0644" },
+    { "path": "mgyi.js", "mode": "0644" },
+    { "path": "ytdec", "mode": "0755" },
+    { "path": "LICENSE", "mode": "0644" },
+    { "path": "NOTICE.txt", "mode": "0644" },
+    { "path": "ytdec-source.tgz", "mode": "0644" }
+  ],
+  "units": [{ "name": "rezka-video-d.service", "from": "systemd/rezka-video-d.service" }],
+  "enable": [{ "unit": "rezka-video-d.service", "target": "multi-user.target" }],
+  "crashNames": ["ytdec"],
+  "restart": ["rezka-video-d.service"]
+}

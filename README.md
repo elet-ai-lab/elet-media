@@ -56,4 +56,4 @@ Pick an earlier video or filter by source. The blue bar shows how far you got. W
 - **Personal help** · Reply privately to your coordinator. If you use the optional feedback form, enter the version from **Settings → About**. [Check what a support QR shares](PRIVACY.md) before scanning.
 - **Security or safety concern** · Stop testing if a vehicle function is affected. [Report privately](SECURITY.md).
 
-Elet Media is independent of BMW and the video providers. The app is developed privately. This repository contains documentation and issue forms. The sample titles are fictional. The posters and ferry scenes were generated with AI. [Credits and third-party licenses](NOTICE.md)
+Elet Media is independent of BMW and the video providers. The [video service, ytdec decoder and client adapter](video-service/README.md) are available as source under GPL-3.0-or-later with the listed third-party notices. The rest of the app is developed privately. The sample titles are fictional. The posters and ferry scenes were generated with AI. [Credits and third-party licenses](NOTICE.md)

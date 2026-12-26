@@ -2,7 +2,7 @@
 
 [Overview](README.md) · [Compatibility](COMPATIBILITY.md)
 
-This repository contains guides, screenshots, a short emulator animation and MP4, a cover image and issue forms. It contains no application code, SDK, installer or streaming-provider footage. No additional license is granted here for the original Elet Media guides, brand or artwork. [GitHub’s terms](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) allow viewing and forking a public repository on GitHub. Third-party licenses still apply. This repository does not grant a license to distribute the application.
+The [video service 0.2.9, modified ytdec decoder and client adapter for 0.4.94](video-service/README.md) have their own [license notice](video-service/LICENSING.md). The grant covers the listed source and corresponding packaged code. It does not extend to the rest of the app, brand, guides or artwork. [GitHub’s terms](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) allow viewing and forking a public repository on GitHub. All third-party terms remain in effect. This repository includes no BMW SDK, installer or streaming-provider footage.
 
 BMW and iDrive are trademarks of their respective owner. HDRezka, VK Video and YouTube are independent services. Their names describe compatibility. No endorsement or partnership is implied. Access, availability and permitted uses depend on each service and the rights to each work.
 
@@ -14,7 +14,7 @@ The interface was recorded in an emulator using sample history. We generated the
 
 The 0.4.94 app package includes FFmpeg rebuild and relinking instructions, credits for the Ubuntu font atlases and separate notices for astring and meriyah. The 0.2.9 video service credits JustAnotherPU for RideTube. Its ytdec source archive includes a change history for 2 and 11 December 2026, the GPL text, the MPL 2.0 text and the Intel header license.
 
-These details describe the packages reviewed on 26 December. The earlier decoder rebuild result below applies to the 0.2.8 service.
+These details describe the packages reviewed on 26 December. We rebuilt ytdec from the sources in 0.2.9 and repackaged the service. Both files matched their distributed counterparts byte for byte. See the [build steps and reference hashes](video-service/README.md).
 
 ### Finding the source materials
 
@@ -28,9 +28,9 @@ The app and the video service are separate packages. You can inspect their archi
 
 If you received an update and cannot find these materials, use the [project contact](PRIVACY.md). Include the component name and version. No vehicle information is needed.
 
-## Software supplied separately with 0.4.93
+## Software supplied separately with 0.4.94
 
-This summary describes the 0.4.93 package reviewed on 26 December. Each component retains its own terms. Consult the license texts and source materials for the version you received.
+This summary describes the 0.4.94 package reviewed on 26 December. Each component retains its own terms. Consult the license texts and source materials for the version you received.
 
 - **MGU media client and MGU App Kit** — MIT notices for Leopold Pöchinger / IbexData GmbH and cauliflowermossgrape.
 - **Cluster render client** — MPL 2.0. The client is included as source.
@@ -38,7 +38,7 @@ This summary describes the 0.4.93 package reviewed on 26 December. Each componen
 - **Fonts and sounds** — Ubuntu Font Licence 1.0, Noto Sans SC under the SIL Open Font License and effects derived from Button Sounds by Josh Comeau under MIT.
 - **Playback tools** — yt-dlp and yt-dlp-ejs use the Unlicense for their original code. The bundled EJS library also contains astring (MIT) and meriyah (ISC). The video service includes a modified ytdec from RideTube (Copyright © 2026 JustAnotherPU, GPL-3.0-or-later). Its source archive in the service package includes the GNU GPL v3 text, build instructions and tests. Parts originate in Robert Nisipeanu’s waze-on-cluster. Component-specific notices also cover MPL and MIT files. The VK helper includes Playwright notices.
 
-### Decoder changes in the 0.2.8 video service
+### Decoder changes in the 0.2.9 video service
 
 The Elet Media project adapted ytdec on 2 December 2026 for its output paths, privilege handling, seeking and offline playback. On 11 December 2026 it added timing comparisons between video frames and the audio clock. The decoder rebuilt from the included source archive matched the distributed binary byte for byte. See the archive for the individual file notices.
 
