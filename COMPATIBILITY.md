@@ -13,7 +13,7 @@
 
 This project does not supply an SDK or instructions for modifying a factory head unit. iDrive 8, 8.5 and 9 are outside the pilot.
 
-## 0.4.94 · Pending checks
+## Tested on 0.4.94
 
 **Package check.** On 26 December 2026, both live catalogs matched the release files. The packaged updater verified the signed catalog and the app and service downloads matched their checksums. In a simulated update from 0.4.89 and 0.4.93, the updater selected video service 0.2.9 and then app 0.4.94. A second check found no further steps.
 
@@ -22,6 +22,10 @@ This project does not supply an SDK or instructions for modifying a factory head
 **Emulator check.** In Russian and English, we entered the test clip address with the on-screen keyboard, restarted the app and played the saved HLS stream over HTTPS. On the 1920 × 720 display we also tested pause, ten-second skips in both directions, Fit, Fill and the home screen slider after a minute of playback.
 
 **Resume time.** The player repeated about five seconds. In the network test, Home showed 01:05 and playback resumed at 01:00. In an earlier local test, Home showed 01:03 and Saved links showed 00:58. The first frame appeared just before 00:59. Please record both times if you take part.
+
+**Interrupted installations.** Eight in-app update cases and four Store cases passed on local models. We tested interrupted downloads, damaged files and a partially completed update. In the last case the video service had already changed to 0.2.9. With approval, the updater finished by installing just the app. A separate recovery test restored the previous video service. These checks simulated component installation. They did not interrupt power on a vehicle.
+
+## Pending checks
 
 Before anyone is invited, we need to confirm installation on a prepared iDrive 7 without Elet Media, an upgrade on an existing system, startup after sleep, audio sync and a return to normal vehicle functions. The coordinator will confirm the approved test clip and support route.
 

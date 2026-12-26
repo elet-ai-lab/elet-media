@@ -6,6 +6,14 @@
 
 **Package sizes for [0.4.94](CHANGELOG.md).** The complete Store package list totals 261,323,717 bytes across nine components. In our update test, the 0.4.89 and 0.4.93 profiles each needed two packages totaling 8,519,293 bytes. The app alone is 8,024,798 bytes. Your system may already have some components. Use the size confirmed for your installation.
 
+## Which address goes where?
+
+| What you received | Where to use it |
+| --- | --- |
+| Store source | **MGU Store → Sources**, for a first installation only |
+| Test clip | **Elet Media → Settings → Technical → Advanced → Add link** |
+| Update notice | Open **App update** in Elet Media. No address to type. |
+
 ## Before you start
 
 Park, select P and keep stable external power connected throughout installation. Confirm the [head unit requirements](COMPATIBILITY.md), free space, a current backup and a recovery plan with your coordinator. Stop if anything is uncertain.
@@ -22,7 +30,11 @@ Park, select P and keep stable external power connected throughout installation.
 2. Open **Elet Media** and compare the version with your invitation. A missing or different version means **stop**. Do not install an older build to reach a newer one.
 3. Select **Install** once. Keep power and network available while the queue runs. After the queue finishes, wait for the next normal head unit startup. Check **Settings → About** before testing.
 
-If installation fails, note the component, step and short error message. Leave shared components in place. Ask the coordinator for recovery instructions before retrying or removing anything.
+## If setup stops
+
+1. Keep power connected. Note the component, step and short error message. Don’t restart the head unit or remove shared components to clear an error.
+2. If the app opens, check **Settings → About**. If the invited version is already present, do not install it again. A completed queue can still have services waiting for the next normal startup.
+3. If a version is missing, a recovery prompt appears or the result is unclear, stop and contact your coordinator privately. A video service update can finish before the app does. Wait for the coordinator to confirm which component needs attention.
 
 ## First minute in the app
 

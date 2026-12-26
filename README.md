@@ -1,47 +1,53 @@
 # Elet Media for BMW iDrive 7
 
-When you park again, slide right on **Continue watching** to pick up where you left off. Turn on **Fill screen** to use the whole display.
+Watch video while parked. Slide right to pick up where you left off, then tap the picture to pause, skip ten seconds or fill the display.
 
-**Closed pilot · Parked use only.** [0.4.94](CHANGELOG.md) is under review for the pilot. Enrollment is closed.
+**Closed pilot · Parked in P only** &nbsp; · &nbsp; **English / Russian** &nbsp; · &nbsp; [Version 0.4.94](CHANGELOG.md)
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/home-en.png">
-  <img src="assets/resume.gif" alt="Slide the blue play button to the right. The Last Ferry fills the display as the player opens. A ferry crosses a fjord, followed by a view from its deck.">
+  <img src="assets/resume.gif" alt="Slide the blue play button to the right. The Last Ferry opens in full screen, showing a ferry in a fjord and the view from its deck.">
 </picture>
 
-**10 seconds · 1× speed · iDrive 7 emulator · Elet Media 0.4.90** · [Still image](assets/home-en.png) · [Player controls](assets/player-en.png)
+*The Last Ferry* · 10 seconds at normal speed · iDrive 7 emulator, 0.4.90 · [Still image](assets/home-en.png)
 
-*The Last Ferry is a local test video made from two AI-generated stills. The history is fictional. Fill screen is enabled.*
+[**Compatibility**](COMPATIBILITY.md) &nbsp; · &nbsp; [**Pilot setup**](INSTALL.md) &nbsp; · &nbsp; [**Privacy**](PRIVACY.md) &nbsp; · &nbsp; [**Release notes**](CHANGELOG.md)
 
-[Check compatibility](COMPATIBILITY.md) · [Pilot setup](INSTALL.md) · [Privacy](PRIVACY.md) · [What changed](CHANGELOG.md)
+## A closer look
 
-## From search to playback
-
-1. Open **Find a video** and choose **Sources** to narrow your search.
-2. Pick a result. For a series, choose an episode where available. Pause or skip ten seconds in either direction.
-3. Return home. Use the slider for the most recent video or open **Watch history** to find an earlier one.
-
-**Video sources.** HDRezka, VK Video and YouTube are under review. The first test will use only a clip approved by the coordinator.
-
-The interface is available in **English and Russian**. Use **EN** or **RU** at the bottom right of the home screen. Titles, audio tracks and availability depend on the provider. More sources are planned.
+| Find a video | Fit or fill |
+| :--- | :--- |
+| [![Title search with a source selector and an English keyboard](assets/search-en.png)](assets/search-en.png) | [![Full-screen player with pause, skip and Fit video controls](assets/player-en.png)](assets/player-en.png) |
+| Type a title or choose **Sources**. You can switch the keyboard language separately. | **Fill screen** crops the edges. **Fit video** brings the whole picture back. |
 
 <details>
-<summary><strong>See the search keyboard and playback controls</strong></summary>
+<summary><strong>See watch history and privacy settings</strong></summary>
 
-**Search** · Use the keyboard to enter a title. The keyboard language can change independently of the app language.
+**Continue watching** · Slide the blue button to resume. For an earlier video, open **Watch history**. The language switch sits in the lower right.
 
-![English search field with Sources and a Latin keyboard](assets/search-en.png)
+![Home screen with the resume slider and three sample videos](assets/home-en.png)
 
-**Playback** · Tap the picture to reveal the timeline, pause and ten-second skip controls. When available, choose **Fill screen** to use the entire display. This can crop the top and bottom of the picture. Choose **Fit video** to see the whole frame again.
+**Settings → Privacy** · Diagnostics, usage statistics and monthly installation counts are optional. [What still happens when sharing is off](PRIVACY.md)
 
-![The Last Ferry playing in the emulator with the transport controls visible](assets/player-en.png)
+![Three optional reporting switches turned off in the privacy settings](assets/privacy-en.png)
 
 </details>
 
-## Taking part
+## Can I try it?
 
-This free pilot is for prepared iDrive 7 systems with MGU Store. Wait for a personal invitation before installing or updating. The [setup guide](INSTALL.md) explains how to check your version. There is no download or sign-up on this page.
+**Enrollment is closed.** The free pilot is for prepared iDrive 7 systems with MGU Store. Wait for a personal invitation. This repository provides no installer or registration form.
 
-For a reproducible bug, choose **Issues → New issue** and select playback or setup. Write in English and leave out identifying details. For personal help, use your invitation contact or the in-app feedback option if enabled. Read [what a support QR shares](PRIVACY.md) before scanning. For vulnerabilities, use [private reporting](SECURITY.md).
+| Question | Answer |
+| --- | --- |
+| Which systems? | Prepared BMW iDrive 7 (MGU). A model year alone is not enough. [Check requirements](COMPATIBILITY.md) |
+| What has been tested? | Installation and recovery on test profiles, plus streamed playback in the emulator. Vehicle checks for 0.4.94 are pending. [Test results](COMPATIBILITY.md) |
+| Which videos? | The first test uses a 96-second clip we made for the pilot. No video account is needed. HDRezka, VK Video and YouTube are under review. More sources are planned. |
+| Already invited? | Use **MGU Store** for a first installation or **App update** for an existing installation. [Follow your route](INSTALL.md) |
 
-Elet Media is independent of BMW and the video providers. The app is developed privately. This repository contains documentation and issue forms. [Third-party licenses](NOTICE.md) apply to the respective components. Elet Media provides no subscriptions or video rights.
+## Support
+
+- **Reproducible bug** · Choose **Issues → New issue** and select playback or setup. Write in English and leave out identifying details, screenshots and logs.
+- **Personal help** · Reply privately to your coordinator. If you use the optional feedback form, enter the version from **Settings → About**. [Check what a support QR shares](PRIVACY.md) before scanning.
+- **Security or safety concern** · Stop testing if a vehicle function is affected. [Report privately](SECURITY.md).
+
+Elet Media is independent of BMW and the video providers. The app is developed privately. This repository contains documentation and issue forms. The demo uses sample history and two AI-generated stills. [Credits and third-party licenses](NOTICE.md)

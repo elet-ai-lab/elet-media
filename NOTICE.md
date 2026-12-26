@@ -16,6 +16,18 @@ The 0.4.94 app package includes FFmpeg rebuild and relinking instructions, credi
 
 These details describe the packages reviewed on 26 December. The earlier decoder rebuild result below applies to the 0.2.8 service.
 
+### Finding the source materials
+
+The app and the video service are separate packages. You can inspect their archives on a computer without running the installer.
+
+| Component | Where to look |
+| --- | --- |
+| ytdec | In video service 0.2.9, open `files/NOTICE.txt` and the archive whose name starts with `ytdec-source` in the same folder. The archive includes the decoder source, build files, tests, licenses and modification history. |
+| FFmpeg | In app 0.4.94, open `package/javascript/licenses/FFmpeg-rebuild.txt`. It identifies the source download, checksums and instructions for rebuilding the WebAssembly module. |
+| Cluster render client | In the app, see `package/javascript/cluster_render_client.js` and the MPL text under `package/javascript/licenses/`. |
+
+If you received an update and cannot find these materials, use the [project contact](PRIVACY.md). Include the component name and version. No vehicle information is needed.
+
 ## Software supplied separately with 0.4.93
 
 This summary describes the 0.4.93 package reviewed on 26 December. Each component retains its own terms. Consult the license texts and source materials for the version you received.
