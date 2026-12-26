@@ -13,7 +13,17 @@
 
 This project does not supply an SDK or instructions for modifying a factory head unit. iDrive 8, 8.5 and 9 are outside the pilot.
 
-## Tested on 0.4.94
+## Test results for 0.4.94
+
+| Check | Result | Where |
+| --- | --- | --- |
+| First installation | All nine components installed | Simulated clean profile |
+| Update from 0.4.89 or 0.4.93 | Two packages selected, then no update left | Simulated update |
+| Test clip and resume | Played in both languages, about five seconds repeated | 1920 × 720 emulator |
+| In-car playback, audio and wake | Pending | Vehicle |
+
+<details>
+<summary><strong>See the test conditions and recovery results</strong></summary>
 
 **Package check.** On 26 December 2026, both live catalogs matched the release files. The packaged updater verified the signed catalog and the app and service downloads matched their checksums. In a simulated update from 0.4.89 and 0.4.93, the updater selected video service 0.2.9 and then app 0.4.94. A second check found no further steps.
 
@@ -25,9 +35,11 @@ This project does not supply an SDK or instructions for modifying a factory head
 
 **Interrupted installations.** Eight in-app update cases and four Store cases passed on local models. We tested interrupted downloads, damaged files and a partially completed update. In the last case the video service had already changed to 0.2.9. With approval, the updater finished by installing just the app. A separate recovery test restored the previous video service. These checks simulated component installation. They did not interrupt power on a vehicle.
 
+</details>
+
 ## Pending checks
 
-Before anyone is invited, we need to confirm installation on a prepared iDrive 7 without Elet Media, an upgrade on an existing system, startup after sleep, audio sync and a return to normal vehicle functions. The coordinator will confirm the approved test clip and support route.
+Vehicle checks are still pending for both installation routes. We need to confirm an upgrade on an existing system and a first installation on a prepared iDrive 7 without Elet Media. We also need to check audio sync, normal vehicle functions, startup after sleep and the private support route. Wait for your coordinator to confirm your route.
 
 ## Earlier checks
 
@@ -35,6 +47,6 @@ Before anyone is invited, we need to confirm installation on a prepared iDrive 7
 - **Emulator.** Interface checks include 1280 × 480 and 1920 × 720 layouts. The images here show the 1920 × 720 emulator. Screen size alone does not establish hardware support.
 - **Store test.** On 26 December, an isolated iDrive 7 test profile fetched the live Store catalog and installed all nine components for 0.4.93. All nine versions matched on readback. Five services were waiting for the next normal startup.
 
-These results apply only to the versions and setups listed above. They do not establish compatibility for 0.4.94.
+The earlier vehicle and emulator results apply only to the versions and setups listed above. Vehicle compatibility for 0.4.94 is still being checked.
 
 Use video only while parked in P. If a normal vehicle function is affected, stop using the app and contact the pilot coordinator.

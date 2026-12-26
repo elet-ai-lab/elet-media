@@ -1,1 +1,9 @@
 blank_issues_enabled: false
+
+contact_links:
+  - name: "Security or vehicle safety"
+    url: https://github.com/elet-ai-lab/elet-media/blob/main/SECURITY.md
+    about: "Stop testing if a vehicle function is affected. Read how to report privately."
+  - name: "Privacy or data removal"
+    url: https://github.com/elet-ai-lab/elet-media/blob/main/PRIVACY.md#privacy-and-deletion-requests
+    about: "Contact the project owner privately. Do not post personal data in an issue."

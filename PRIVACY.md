@@ -62,6 +62,8 @@ Providers may process information outside the European Economic Area, including 
 
 ## Privacy and deletion requests
 
+Email `media@elet.ai` privately. Do not put your request or a support receipt in a public GitHub issue.
+
 You can ask for access, correction, deletion, restriction or portability where applicable. You may object to processing based on legitimate interests. Describe the type of data and approximate date privately. The owner may need limited information to verify a request. A receipt alone does not establish ownership. Some totals cannot be linked back to an individual. Removing a project record cannot recall copies held by others.
 
 You may also complain to your local data protection authority or [Poland’s data protection authority](https://www.uodo.gov.pl/en/681/2080). For vulnerabilities, follow the [private reporting instructions](SECURITY.md).

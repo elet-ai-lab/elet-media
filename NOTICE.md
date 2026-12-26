@@ -20,11 +20,9 @@ These details describe the packages reviewed on 26 December. We rebuilt ytdec fr
 
 The app and the video service are separate packages. You can inspect their archives on a computer without running the installer.
 
-| Component | Where to look |
-| --- | --- |
-| ytdec | In video service 0.2.9, open `files/NOTICE.txt` and the archive whose name starts with `ytdec-source` in the same folder. The archive includes the decoder source, build files, tests, licenses and modification history. |
-| FFmpeg | In app 0.4.94, open `package/javascript/licenses/FFmpeg-rebuild.txt`. It identifies the source download, checksums and instructions for rebuilding the WebAssembly module. |
-| Cluster render client | In the app, see `package/javascript/cluster_render_client.js` and the MPL text under `package/javascript/licenses/`. |
+- **ytdec** · Open the [decoder source](video-service/native/ytdec/README.md) or look inside video service 0.2.9 under `files/`. The archive starting with `ytdec-source` includes build files, tests, licenses and a change history. The credits are in `NOTICE.txt` alongside the archive.
+- **FFmpeg** · In app 0.4.94, open `FFmpeg-rebuild.txt` under `package/javascript/licenses/`. It identifies the source download, checksums and instructions for rebuilding the WebAssembly module.
+- **Cluster render client** · In the app, see `cluster_render_client.js` under `package/javascript/` and the MPL text in the adjacent `licenses/` folder.
 
 If you received an update and cannot find these materials, use the [project contact](PRIVACY.md). Include the component name and version. No vehicle information is needed.
 

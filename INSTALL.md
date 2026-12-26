@@ -2,13 +2,23 @@
 
 [Overview](README.md) · [Compatibility](COMPATIBILITY.md) · [Privacy choices](PRIVACY.md)
 
-**Enrollment is closed.** The pilot build under review is 0.4.94. Wait for a private invitation with the exact version, installation route and test clip. A catalog entry alone does not authorize installation. Never add this repository or an in-app update address to MGU Store.
+**Enrollment is closed.** Wait for a private invitation with the version, installation route and test clip. Never enter this repository or an in-app update address in MGU Store.
 
-**Package sizes for [0.4.94](CHANGELOG.md).** The complete Store package list totals 261,323,717 bytes across nine components. In our update test, the 0.4.89 and 0.4.93 profiles each needed two packages totaling 8,519,293 bytes. The app alone is 8,024,798 bytes. Your system may already have some components. Use the size confirmed for your installation.
+[First install](#first-install-by-invitation) · [Already installed](#already-installed) · [Setup stopped](#if-setup-stops) · [Test playback](#first-minute-in-the-app)
+
+## Download sizes for [0.4.94](CHANGELOG.md)
+
+| Test profile | Download |
+| --- | ---: |
+| First install, all nine components | 261,323,717 bytes |
+| Update from 0.4.89 or 0.4.93, two packages | 8,519,293 bytes |
+| App alone | 8,024,798 bytes |
+
+Your system may already have some components. Use the size confirmed for your installation.
 
 **Component sources for 0.4.94** · [Video service 0.2.9, ytdec and the playback socket adapter](https://github.com/elet-ai-lab/elet-media/tree/e246a76c20725f33b3046534f926f050827c3756/video-service) · [Licenses and FFmpeg source instructions](NOTICE.md#finding-the-source-materials)
 
-The source is free to download without an invitation. These links are for reading or rebuilding the components. Do not enter them in Store.
+Anyone can download these sources for free. Do not enter these links in Store.
 
 ## Which address goes where?
 
@@ -24,7 +34,7 @@ Park, select P and keep stable external power connected throughout installation.
 
 ## Already installed
 
-1. Check **Settings → About**. If the invited version is installed, skip the update. If yours is newer, ask the coordinator before proceeding.
+1. Check **Settings → About**. If the invited version is installed, [start the playback check](#first-minute-in-the-app). If yours is newer, stop and ask the coordinator. Do not add a second Store source.
 2. Open **Settings → Support → App update**. Select **Check now** if needed.
 3. Match the version, size and notes to your invitation. If they match, select **Download and install** once. If the result is unclear, check **About** before taking another action. Do not retry if the new version is already present.
 
@@ -42,10 +52,23 @@ Park, select P and keep stable external power connected throughout installation.
 
 ## First minute in the app
 
-Open Elet Media from the apps menu. You can decline both daily reports with **No thanks** (the rightmost option on the Russian consent screen). Tap **RU → EN** on the home screen for English. Check the installed version again.
+Open Elet Media from the apps menu. **No thanks** declines both daily reports. Monthly counting has its own switch under **Settings → Privacy**. Tap **RU → EN** on Home for English. Confirm the version under **Settings → About**.
 
 **Open the test clip.** Go to **Settings → Technical → Advanced** (the row marked **HLS links**). In **Saved links**, choose **Add link**. The HTTPS prefix is already there. Type the rest of the address from your invitation, then choose **Done → Watch**. The app saves the address, so never enter passwords or access tokens. Never add the clip address to MGU Store. You don’t need a video service account for this test.
 
-Play only the agreed test clip while parked. Pause, resume and skip ten seconds each way. After one minute, note the time. Use **Back** to leave full screen, close the player and return through settings to Home. Slide right on **Continue watching**. Note where the picture starts again and check the sound. Playback may repeat a few seconds. Return to the regular iDrive screen. After the next normal sleep cycle, check whether Elet Media starts again.
+Use only the agreed 96-second clip while parked in P. Stop immediately if a vehicle function is affected.
 
-Stop if the app interferes with normal vehicle functions. Report the result privately to your coordinator, even if everything worked. The support QR is optional. [Review what it shares](PRIVACY.md) before scanning. Keep security and safety concerns out of public issues.
+1. **Play.** Check the picture and sound. Pause, resume and skip ten seconds in each direction.
+2. **Leave.** After about a minute, note the playback time. Use **Back** to leave full screen, close the player and return to Home.
+3. **Resume.** Slide right on **Continue watching**. Note the first time shown and check whether the sound matches the picture. [A few seconds may repeat](COMPATIBILITY.md#test-results-for-0494).
+4. **Return to iDrive.** Check normal controls. After the next normal sleep cycle, check whether Elet Media starts again. If you have not tried this yet, say so.
+
+## Send a private result
+
+Reply to the person who invited you, even if everything worked. Use the example below as a guide. Replace the details with your own observations.
+
+> X7 · 0.4.94 · phone hotspot. Sound, pause and both skips worked. I left at 01:04 and resumed at 00:59. Audio stayed in sync. Returned to iDrive normally. Wake from sleep still to check.
+
+For a problem, include the step, what you expected and what happened. Leave out names, VINs, addresses, video titles, links, codes, photos and logs. The support QR is optional. [Review what it shares](PRIVACY.md#before-opening-a-support-link) before scanning.
+
+For a security or safety concern, [use the private reporting route](SECURITY.md).

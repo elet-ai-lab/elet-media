@@ -7,7 +7,8 @@ body:
       value: |
         Treat this issue as public. Describe the problem in English using plain text.
         Leave out names, VINs, credentials, titles, URLs, screenshots, QR codes and logs.
-        For security, safety or privacy concerns, stop here and follow SECURITY.md.
+        For security or vehicle safety concerns, [report privately](https://github.com/elet-ai-lab/elet-media/blob/main/SECURITY.md).
+        For [privacy or data removal](https://github.com/elet-ai-lab/elet-media/blob/main/PRIVACY.md#privacy-and-deletion-requests), contact the owner privately.
   - type: input
     id: version
     attributes:
@@ -29,6 +30,7 @@ body:
     id: source
     attributes:
       label: Which source was affected?
+      description: "For the first pilot check, use only the approved clip. Other sources are listed for reports about earlier use."
       options:
         - "Approved test clip"
         - "HDRezka"
