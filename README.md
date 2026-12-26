@@ -17,7 +17,9 @@
 
 ## Try the beta
 
-No signup required. [Check your setup](COMPATIBILITY.md) before installing. First installation, audio sync and wake after sleep still need [in-car confirmation](COMPATIBILITY.md#test-results-for-0494).
+No signup required. [Check your setup](COMPATIBILITY.md) before installing.
+
+So far, my BMW X7 is the only car I’ve tested. [See what worked on 0.4.89](COMPATIBILITY.md#vehicle-tests). [In-car checks for 0.4.94](COMPATIBILITY.md#test-results-for-0494) are still pending.
 
 - **New to Elet Media?** [Add the source in MGU Store](INSTALL.md#first-install). On a prepared system you can do this in the car, without a computer or USB drive.
 - **Already installed?** [Check for updates in the app](INSTALL.md#already-installed). Keep your existing Store source.
@@ -56,7 +58,7 @@ Tap the picture to show the controls. Pause or skip ten seconds in either direct
 
 ### Offline viewing
 
-Open **Downloads** on Home to find videos you saved for offline viewing. Download options vary by title and source. Only save material you have permission to download. [What we tested on an X7](COMPATIBILITY.md#earlier-checks)
+Open **Downloads** on Home to find videos you saved for offline viewing. Download options vary by title and source. Only save material you have permission to download. [What I tested on my X7](COMPATIBILITY.md#vehicle-tests)
 
 <details>
 <summary><strong>Language and privacy settings</strong></summary>

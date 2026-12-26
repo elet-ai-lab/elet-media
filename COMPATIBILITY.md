@@ -13,6 +13,16 @@
 
 This project does not supply an SDK or instructions for modifying a factory head unit. iDrive 8, 8.5 and 9 are outside the beta.
 
+## Vehicle tests
+
+My BMW X7 is the only car I’ve tested so far.
+
+| Vehicle | Version | What I checked |
+| --- | --- | --- |
+| BMW X7 · iDrive 7 | 0.4.89 | I updated an existing installation and briefly played videos from HDRezka and VK Video, plus a downloaded episode. |
+
+The update test did not cover a first installation or extended playback.
+
 ## Test results for 0.4.94
 
 | Check | Result | Where |
@@ -43,7 +53,6 @@ Vehicle checks are still pending for both installation routes. We need to confir
 
 ## Earlier checks
 
-- **Vehicle.** An existing installation was updated to 0.4.89 on one BMW X7. Short playback checks covered HDRezka, VK Video and a downloaded episode. This does not establish a clean installation, long-session stability or compatibility across vehicle models.
 - **Emulator.** Interface checks include 1280 × 480 and 1920 × 720 layouts. The images here show the 1920 × 720 emulator. Screen size alone does not establish hardware support.
 - **Store test.** On 26 December, an isolated iDrive 7 test profile fetched the live Store catalog and installed all nine components for 0.4.93. All nine versions matched on readback. Five services were waiting for the next normal startup.
 
