@@ -1,7 +1,7 @@
 <h1 align="center"><img width="100%" src="assets/elet-media.png" alt="Elet Media for BMW iDrive 7 · Open beta"></h1>
 
 <p align="center">
-  <strong><a href="INSTALL.md#first-install">Install</a></strong> · <a href="INSTALL.md#already-installed">Update</a> · <a href="COMPATIBILITY.md">Compatibility</a> · <a href="#share-feedback">Feedback</a>
+  <strong><a href="INSTALL.md#first-install">Install</a></strong> · <a href="INSTALL.md#already-installed">Update</a> · <a href="COMPATIBILITY.md">Compatibility</a> · <a href="#faq">FAQ</a> · <a href="#share-feedback">Feedback</a>
 </p>
 
 **One watch history for your BMW.** Slide right to resume. Browse earlier videos by touch or with the iDrive controller. [Preview the experimental search](#one-search-three-sources) across HDRezka, VK Video and YouTube.
@@ -22,6 +22,31 @@ No signup required. [Check your setup](COMPATIBILITY.md) before installing.
 - **New to Elet Media?** [Add the source in MGU Store](INSTALL.md#first-install). On a prepared system you can do this in the car, without a computer or USB drive.
 - **Already installed?** [Check for updates in the app](INSTALL.md#already-installed). Keep your existing Store source.
 - **Ready to play?** [Try the 96-second test clip](INSTALL.md#first-minute-in-the-app). Watch the sync markers, listen for the tone and try resuming after a minute. No video account needed.
+
+## FAQ
+
+<details>
+<summary><strong>Which address goes where?</strong></summary>
+
+- **First install** · Copy the [full Store address](INSTALL.md#first-install) into **MGU Store → Sources → Add source**. GitHub’s ZIP and the repository name cannot install the app.
+- **Update** · Open **Settings → Support → App update** in Elet Media. No address to enter.
+- **Test video** · Open [Saved links](INSTALL.md#first-minute-in-the-app) in Elet Media. The app supplies `https://` for you.
+
+</details>
+
+<details>
+<summary><strong>Store shows two copies or a different version. Which one should I install?</strong></summary>
+
+Stop before installing either one. If Elet Media already opens, check **Settings → About**. Keep the existing source and follow [the recovery guide](INSTALL.md#if-setup-stops).
+
+</details>
+
+<details>
+<summary><strong>Why did my video resume a few seconds early?</strong></summary>
+
+In one emulator check, Home showed **01:05** and playback resumed at **01:00**. If this happens in your car, [send both times privately](INSTALL.md#send-a-private-result). Mention whether sound and picture stayed in sync.
+
+</details>
 
 ## Compatibility at a glance
 

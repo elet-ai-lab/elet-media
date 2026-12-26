@@ -69,7 +69,19 @@ Open Elet Media from the apps menu. **No thanks** declines both daily reports. M
 
 ## Send a private result
 
-Email `media@elet.ai` in English or Russian, even if everything worked. A short note is enough. Here is a fictional example.
+[Email a short report](mailto:media@elet.ai?subject=Elet%20Media%20beta%20feedback&body=BMW%20model%20%2F%20iDrive%20%2F%20app%20version%3A%20%0D%0AFirst%20install%20or%20update%20%2F%20connection%3A%20%0D%0ASeconds%20to%20first%20picture%20%2F%20sound%3A%20%0D%0ALeft%20at%20%2F%20resumed%20at%3A%20%0D%0AAudio%20in%20sync%20%2F%20return%20to%20iDrive%20%2F%20after%20sleep%3A%20%0D%0A%0D%0APlease%20omit%20personal%20details%2C%20VINs%2C%20links%2C%20screenshots%20and%20logs.) to `media@elet.ai` in English or Russian. No GitHub account is needed. A successful test is useful too.
+
+Fill in only what you tested. If your email app opens a blank message, copy these lines.
+
+```text
+BMW model / iDrive / app version
+First install or update / connection
+Seconds to first picture / sound
+Left at / resumed at
+Audio in sync / return to iDrive / after sleep
+```
+
+Example with fictional timings
 
 > 0.4.94 · phone hotspot · picture in 3 seconds, sound in 4. Pausing and skipping worked. Left at 01:04, resumed at 00:59. Audio stayed in sync. Returned to iDrive normally. Wake from sleep still to check.
 

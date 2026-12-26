@@ -1,6 +1,9 @@
 blank_issues_enabled: false
 
 contact_links:
+  - name: "Share a test result privately"
+    url: https://github.com/elet-ai-lab/elet-media/blob/main/INSTALL.md#send-a-private-result
+    about: "Send a short result in English or Russian, including successful tests."
   - name: "Security or vehicle safety"
     url: https://github.com/elet-ai-lab/elet-media/blob/main/SECURITY.md
     about: "Stop testing if a vehicle function is affected. Read how to report privately."
