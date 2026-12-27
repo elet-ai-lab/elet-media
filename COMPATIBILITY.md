@@ -9,7 +9,7 @@
 | Head unit | iDrive 7 with MGU Store, the required SDK already present and the built-in Node runtime |
 | Installation tools | The 0.4.97 Store catalog lists MGU Updater 0.8.65 and mgu-deploy 0.8.34. Check these versions with your installer if unsure. |
 | Network | A stable connection for MGU Store or the in-app updater, including access to the required download hosts |
-| Recovery | Stable external power, enough space for the installation queue and a backup you or your installer can restore |
+| Recovery | Enough space for the installation queue and a backup you or your installer can restore |
 
 This project does not supply an SDK or instructions for modifying a factory head unit. iDrive 8, 8.5 and 9 are outside the beta.
 

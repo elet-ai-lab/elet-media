@@ -12,13 +12,13 @@
 
 You need a [prepared iDrive 7 with MGU Store](COMPATIBILITY.md), the required SDK and Node runtime. No signup is required. The beta is still awaiting vehicle checks. Use video only while parked in P.
 
-Check available space, a current backup and a recovery plan. Keep stable external power connected throughout installation. If anything is uncertain, stop and ask your installer or email `media@elet.ai` before proceeding.
+Check available space, a current backup and a recovery plan. Keep the car in Park and the system on until installation finishes. If anything is uncertain, stop and ask your installer or email `media@elet.ai` before proceeding.
 
 <a name="first-install-by-invitation"></a>
 
 ## First install
 
-On a [prepared iDrive 7](COMPATIBILITY.md), you can install directly in the car without a computer or USB drive. [Check power and recovery first](#before-you-start).
+On a [prepared iDrive 7](COMPATIBILITY.md), you can install directly in the car without a computer or USB drive. [Check your setup first](#before-you-start).
 
 1. Open **MGU Store → Sources → Add source**. If the exact address below is already present, refresh it and skip to step 3. Never add a duplicate.
 2. Enter this full address with lowercase `https://` and confirm. Use this primary Store address. A GitHub project page, a video link or an in-app update address will not work.
@@ -34,7 +34,7 @@ https://elet-updates.elet.ai/store/id7/catalog.json
 
 If the primary source is unreachable, ask for help before changing sources. Do not keep two Elet sources active together.
 
-Keep power and network available while the queue runs. After it finishes, wait for the next normal head unit startup. Check that **Settings → About** shows the version you selected before [testing playback](#first-minute-in-the-app).
+Keep the network connected while the queue runs. After it finishes, wait for the next normal head unit startup. Check that **Settings → About** shows the version you selected before [testing playback](#first-minute-in-the-app).
 
 ## Already installed
 
@@ -72,7 +72,7 @@ Anyone can download these sources for free. Do not enter these links in Store.
 
 ## If setup stops
 
-1. Keep power connected. Note the component, step and short error message. Don’t restart the head unit or remove shared components to clear an error.
+1. Note the component, step and short error message. Don’t restart the head unit or remove shared components to clear an error.
 2. If the app opens, check **Settings → About**. If the selected version is already present, do not install it again. A completed queue can still have services waiting for the next normal startup.
 3. If a version is missing, a recovery prompt appears or the result is unclear, stop and email `media@elet.ai` privately. A video service update can finish before the app does. Wait for help before retrying.
 
