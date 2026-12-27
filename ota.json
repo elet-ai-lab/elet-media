@@ -4,7 +4,7 @@
     {
       "id": "rezka_touch",
       "title": "Elet Media",
-      "version": "0.4.99",
+      "version": "0.4.100",
       "kind": "app",
       "mguHmi": [
         "ID7"
@@ -18,10 +18,10 @@
         "rezka-vk-guest": "0.2.3"
       },
       "artifact": {
-        "name": "rezka_touch@0.4.99.tgz",
-        "size": 8054979,
-        "sha256": "8864f984980a52109d5f45389a992cd1653726be63640c941e1eb92b2c618951",
-        "url": "rezka_touch@0.4.99.tgz"
+        "name": "rezka_touch@0.4.100.tgz",
+        "size": 8056866,
+        "sha256": "9dc8eded3c7a3ea006e81438fdcc1cd47e6a4d28e6e9353642be5a3dcd9fcb1d",
+        "url": "rezka_touch@0.4.100.tgz"
       },
       "description": "Media library and video player for BMW iDrive 7."
     }
@@ -58,16 +58,16 @@
   },
   "notes": {
     "ru": [
-      "VLESS теперь поддерживает XHTTP и REALITY для совместимых профилей.",
-      "В YouTube можно менять качество видео, сохраняя звуковую дорожку."
+      "VLESS различает ошибки адреса сервера и запуска клиента.",
+      "Если QQ не работает, попробуйте Chrome и сохраните его после проверки."
     ],
     "en": [
-      "VLESS now supports XHTTP and REALITY for compatible profiles.",
-      "Change YouTube video quality while keeping the same audio track."
+      "VLESS now distinguishes server lookup failures from client startup errors.",
+      "If QQ fails, try Chrome and save it after a successful test."
     ]
   },
   "channel": "pilot",
-  "issued": 1798371638,
-  "expires": 1800963638,
-  "signature": "ZVMczDRRNK6Nz8e+eKANGFBRwS/T5pvW2uGbC6s+h+pR3eN/w075UIForNr/m3ObYZIhgCShE4X9T0vRP+Ejz1VHUfrl0yYsdzMXka2uFoGLrf5UTgNBVenpr1GGEOKqRX9LqqB30qVRtDc7wgPyugPWAYk75BujlOs+F2jnMSBlH1wXoGuJbjbSgLvLcGuhVrQR1E16kmnLbzDyl4NoHq3Ejo/ziylFMwqqpXtIz6bLMoxa2x0QRO7WBomDLU7Nl+Z4LCGjELO05UwM8BSD3Y4Uqpov1Zne8M+usSZPBRhVm1scUqIqUJLcFyvX5bAoaz2HyQu6kP+qKI8OgJHgh2b0wGgZTCPeBF0e50icSUWt2xSn6ZIUDtjiX5xEENxwS72yy3kXb8cpepyXAgkRTfyF38yjQl8y/brB0F7MvcL+77LkpTBU1Uab0+oLDYJGeR4bkGw7btxvmionpexZsM7W2nNuKC7hjGc9HbgRDrUyKmcxChKxORjiGVZ6PW7s"
+  "issued": 1798373396,
+  "expires": 1800965396,
+  "signature": "tBWa9opneqhdsC6mApyRu98+9H0U5xptkxLG2T3/S/OddeeHRtbdGTpbnkAaf3oMda3wGpJFGuACo3Rmirw6CRn1QWvLqaecvDzFllqI9O4XunpanJBUiLXTBrfQfeCOF/GPVNfixyoruZjFoHyxhOnctwNZO50MyIfjWpIx4LyAm7iNKdVcUMAHoTRbHasGpGI0f5P1fwotF23wfJTjfK5yTxeQWFKV3w6kYRe5mRCcMt+68cXxN+H5vsBrGLklxrSr7jOSfhpE411aqhKVj8vxXLKAbImIcHVuXmY2EqGRwE5kluwTug9emCSVbJbBfpqmMmIsn2UJ4EufiLxmSHYO2g6QkvXsycNPUPNtCfGnULgyUY6hvbRngGaKG1TsPBMHX7i1MFr0FER3EnIpFsokG0r7vj6g3DTsTwVFuBU+eYEtZEWiP5A9mabhM3mOWaeskwdQFnO2q0RxqmLS46OPwpndJd0A0QnwllbP4kDfEfzZp3n0SjjeVjzUOl6l"
 }
