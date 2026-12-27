@@ -1,0 +1,61 @@
+"""Reconcile releases with the signed ID7 catalogs from the same public commit."""
+import os
+import sys
+import tempfile
+import time
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from core import candidate, digest, require, version
+from docs import HOME, overview
+from github import GitHub, REPO
+from publish import CANON, ID7, MAIN, MIN, render, sync, tag_of
+
+ENABLE = Path(__file__).with_name('enabled')
+
+
+def needs_update(client):
+    refs = client.heads()
+    require(refs[MAIN] == os.environ['GITHUB_SHA'], 'stale workflow revision')
+    index = client.index()
+    if CANON not in index:
+        return True
+    head = refs[ID7]
+    doc = candidate(client.snapshot(head,'ota.json'), client.snapshot(head,CANON), time.time())
+    tag = tag_of(doc)
+    require(version(tag[1:]) >= version(MIN), 'release floor')
+    rows = client.releases()
+    return (index[CANON]['digest'] != 'sha256:'+digest(render(doc))
+            or overview(client.snapshot(refs[MAIN],'README.md',262144).decode()) != tag[1:]
+            or HOME+'/releases/tag/'+tag+')' not in rows['catalog']['body'])
+
+
+def main(mode):
+    require(mode in ('check','inspect','publish'), 'invalid mode')
+    enabled = ENABLE.is_file() and ENABLE.read_text().strip() == 'id7-releases-v1'
+    if mode != 'check':
+        require(os.environ.get('GITHUB_ACTIONS') == 'true' and os.environ.get('GH_TOKEN')
+                and os.environ.get('GITHUB_REPOSITORY') == REPO
+                and os.environ.get('GITHUB_REF') == 'refs/heads/main'
+                and os.environ.get('GITHUB_EVENT_NAME') in ('schedule','repository_dispatch','workflow_dispatch'),
+                'only the main workflow can synchronize')
+    if mode == 'inspect':
+        changed = needs_update(GitHub())
+        if changed:
+            require(enabled, 'publisher disabled for handover')
+            with open(os.environ['GITHUB_OUTPUT'],'a') as out:
+                print('publish=true',file=out)
+            print('A release change or recovery requires reconciliation.')
+            return
+    write = mode == 'publish'
+    require(not write or enabled, 'publisher disabled')
+    with tempfile.TemporaryDirectory() as state:
+        result = sync(GitHub(write), Path(state), apply=write, full=(mode=='check'))
+    print('ID7',result['version'],result['status'],'main',result['main'],'id7',result['id7'],
+          'catalog SHA-256',result['catalog'])
+    if mode=='check':
+        print('Verified all nine package downloads, sizes and SHA-256 digests.')
+
+
+if __name__ == '__main__':
+    main(sys.argv[1] if len(sys.argv)==2 else 'check')
