@@ -1,0 +1,52 @@
+name: ID7 releases
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Synchronize a new signed release
+        type: boolean
+        default: false
+  repository_dispatch:
+    types: [id7-published]
+  schedule:
+    - cron: '3-58/5 * * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: id7-releases
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    if: github.repository == 'elet-ai-lab/elet-media' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    outputs:
+      publish: ${{ steps.check.outputs.publish }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: python3 -IB .github/release/test_sync.py
+      - id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MODE: ${{ github.event_name == 'workflow_dispatch' && !inputs.publish && 'check' || 'inspect' }}
+        run: python3 -IB .github/release/run.py "$MODE"
+
+  publish:
+    needs: verify
+    if: needs.verify.outputs.publish == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -IB .github/release/run.py publish
