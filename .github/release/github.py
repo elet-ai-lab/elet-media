@@ -2,12 +2,12 @@
 import os, re, json, subprocess, tempfile
 from pathlib import Path
 import hashlib
+from urllib.parse import quote
 from core import compact, digest, require, unique
 
 REPO = 'elet-ai-lab/elet-media'
 BASE = 'https://github.com/'+REPO
 DOWNLOAD = BASE+'/releases/download/'
-RAW = 'https://raw.githubusercontent.com/'+REPO+'/'
 GH = '/usr/bin/gh' if Path('/usr/bin/gh').is_file() else '/opt/homebrew/bin/gh'
 CAT = 500040283
 ENV = dict(PATH='/usr/bin:/bin:/opt/homebrew/bin', HOME=str(Path.home()),
@@ -68,7 +68,12 @@ class GitHub:
         return result
 
     def snapshot(self, sha, name, size=32768):
-        return fetch(RAW+sha+'/'+name,size)
+        require(re.fullmatch('[a-f0-9]{40}',sha) and '..' not in name.split('/'), 'invalid snapshot')
+        path='repos/'+REPO+'/contents/'+quote(name,safe='/')+'?ref='+sha
+        # The +json representation is not binary-safe with some CLI versions.
+        data=cmd([GH,'api','--hostname','github.com',path,'-H','Accept: application/vnd.github.raw'])
+        require(0 < len(data) <= size, 'snapshot size')
+        return data
 
     def releases(self):
         rows=[]
