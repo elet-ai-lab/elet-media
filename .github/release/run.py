@@ -9,6 +9,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from core import candidate, digest, require, version
 from docs import HOME, overview
 from github import GitHub, REPO
+from origins import confirm
+from publish import origins
 from publish import CANON, ID7, MAIN, MIN, render, sync, tag_of
 
 ENABLE = Path(__file__).with_name('enabled')
@@ -31,6 +33,9 @@ def needs_update(client):
 
 
 def main(mode):
+    if mode=='confirm':
+        require(not os.environ.get('GITHUB_ACTIONS'), 'confirm from the publishing host')
+        return confirm(origins)
     require(mode in ('check','inspect','publish'), 'invalid mode')
     enabled = ENABLE.is_file() and ENABLE.read_text().strip() == 'id7-releases-v1'
     if mode != 'check':

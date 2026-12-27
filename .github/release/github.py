@@ -46,12 +46,18 @@ class GitHub:
     def __init__(self, write=False):
         self.write = write
 
+    def api_user(self):
+        return json.loads(cmd([GH,'api','--hostname','github.com','user']))['id']
+
     def api(self, path, method='GET', obj=None):
         require(self.write or method=='GET','read-only')
         args=[GH,'api','--hostname','github.com','repos/'+REPO+'/'+path,'-X',method]
         if obj is not None:
             args.extend(['--input','-'])
-        return json.loads(cmd(args, compact(obj) if obj is not None else b''))
+        result=cmd(args, compact(obj) if obj is not None else b'')
+        if path=='dispatches' and method=='POST' and not result:
+            return None
+        return json.loads(result)
 
     def heads(self):
         raw=cmd(['/usr/bin/git','-c','http.followRedirects=false','ls-remote',BASE+'.git',

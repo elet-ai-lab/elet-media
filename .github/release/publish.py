@@ -7,6 +7,7 @@ from urllib.parse import quote, urljoin
 from core import APP, LOCAL, PUBLIC, ROOT, candidate, compare, digest, parse, parts, require, signed, unique, verified, version
 from github import CAT, DOWNLOAD, fetch
 from docs import FILES, HOME, body, docs, overview
+from origins import verify_receipt
 
 STORE='https://elet-updates.elet.ai/store/id7/catalog.json'
 OTA='https://elet-updates.elet.ai/id7/catalog.json'
@@ -58,12 +59,23 @@ def asset_ok(asset, data):
             and asset['size']==len(data),'uploaded asset mismatch')
 
 
-def origins(doc, raw, get=fetch):
-    require(get(OTA)==raw,'live OTA differs')
-    for url,base in [(STORE,''),(SHORT,urljoin(STORE,'.')),(RU,PUBLIC)]:
-        live=parse(get(url))
-        expected=route(doc,base)
-        require(live==expected,'Store does not match signed release at '+url)
+def origins(doc, raw, get=fetch, proof=None):
+    blocked=[]
+    for url,base in [(OTA,None),(STORE,''),(SHORT,urljoin(STORE,'.')),(RU,PUBLIC)]:
+        try:
+            data=get(url)
+        except RuntimeError as error:
+            if not proof or url==RU or str(error)!='curl failed 22 HTTP 403':
+                raise
+            blocked.append(url)
+            continue
+        if url==OTA:
+            require(data==raw,'live OTA differs')
+        else:
+            require(parse(data)==route(doc,base),'Store does not match signed release at '+url)
+    if blocked:
+        print('HTTP 403 on', ', '.join(blocked))
+        proof()
 
 
 def audit_app(raw, version_text, read_source):
@@ -208,7 +220,10 @@ def sync(gh,state,apply=False,full=False,clock=time.time,web=fetch):
     # Never republish a different codec without its matching public source.
     require(parts(doc)['rezka-video-d']['artifact']['sha256']==parts(BASE)['rezka-video-d']['artifact']['sha256'],
             'video-service sources need review')
-    origins(doc,raw,web)
+    proof=None
+    if os.environ.get('GITHUB_ACTIONS')=='true':
+        proof=lambda: verify_receipt(gh,head,doc,raw)
+    origins(doc,raw,web,proof)
     rows=gh.releases()
     require(rows['catalog']['id']==CAT,'wrong catalog release')
     versions=[version(k[1:]) for k in set(rows)|{key[10:] for key in refs if key.startswith('refs/tags/')}
@@ -270,7 +285,7 @@ def sync(gh,state,apply=False,full=False,clock=time.time,web=fetch):
             require(r['body'].strip()==body(ota).strip() and r['prerelease'],'draft changed')
             gh.check_commit(main,r['target_commitish'],target_files)
             signed(raw,clock())
-            origins(doc,raw,web)
+            origins(doc,raw,web,proof)
             phase('publishing-beta')
             r=gh.publish(r)
         asset_map(r,doc,True)
@@ -289,7 +304,7 @@ def sync(gh,state,apply=False,full=False,clock=time.time,web=fetch):
         require(now=={**refs,MAIN:main,ref:dest},'concurrent tag')
         asset_map(gh.releases()[tag],doc,True)
         signed(raw,clock())
-        origins(doc,raw,web)
+        origins(doc,raw,web,proof)
     if changed:
         phase('switching-catalog')
         switch(gh,state,old,render(doc),guard)

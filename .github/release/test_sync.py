@@ -6,7 +6,8 @@ from unittest import TestCase, main
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from core import digest
-from publish import BASE, CANON, repair, render
+from publish import BASE, CANON, repair, render, origins, RU, PUBLIC, route, dump
+from origins import receipt, CONTEXT, PUBLISHER
 
 
 class Index:
@@ -50,6 +51,30 @@ class TestRecovery(TestCase):
         with self.assertRaises(ValueError):
             repair(self.gh,self.root)
         self.assertNotIn(CANON,self.gh.entries)
+
+    def test_receipt(self):
+        good = dict(context=CONTEXT, state='success', creator={'id':PUBLISHER},description='verified')
+        self.assertTrue(receipt([good],'verified'))
+        for change in (dict(creator={'id':0}),dict(state='error'),dict(description='other')):
+            self.assertFalse(receipt([dict(good,**change),good],'verified'))
+        self.assertFalse(receipt([],'verified'))
+
+    def test_origin_guard(self):
+        calls=[]
+        def get(url):
+            if url==RU:
+                return dump(route(BASE,PUBLIC))
+            raise RuntimeError('curl failed 22 HTTP 403')
+        origins(BASE,b'ota',get,lambda:calls.append(1))
+        self.assertEqual(calls,[1])
+        with self.assertRaises(RuntimeError):
+            origins(BASE,b'ota',get)
+        with self.assertRaises(RuntimeError):
+            origins(BASE,b'ota',lambda url:get('all'),lambda:None)
+        with self.assertRaises(ValueError):
+            origins(BASE,b'ota',lambda url:b'bad',lambda:None)
+        with self.assertRaises(RuntimeError):
+            origins(BASE,b'ota',lambda url:(_ for _ in ()).throw(RuntimeError('HTTP 500')),lambda:None)
 
     def test_keep_existing(self):
         self.gh.entries[CANON]=33

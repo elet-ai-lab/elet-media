@@ -4,7 +4,7 @@ The [ID7 releases workflow](https://github.com/elet-ai-lab/elet-media/actions/wo
 
 ## Maintainers
 
-Publish the packages to the ID7 branch before publishing both catalogs. Verify the Store and OTA endpoints. Trigger the workflow on main with the **Synchronize a new signed release** option or send the `id7-published` repository dispatch event. No payload is required. The schedule provides a fallback. A manual run without the option verifies the existing release, including all nine downloads.
+Publish the packages to the ID7 branch before publishing both catalogs. Verify the Store and OTA endpoints. From a current checkout of main on the publishing host, run `python3 -IB .github/release/run.py confirm` with the authorized GitHub CLI account. It checks the live endpoints, records the verification on the Store commit and sends the `id7-published` event. An unattended runner receiving HTTP 403 from the primary edge requires that publisher receipt for the exact release and a live match from the independent Store mirror. Other download failures or a mismatch stop the run. The schedule provides a fallback. A manual run without the option verifies the existing release, including all nine downloads.
 
 The workflow only accepts a signed update and a matching Store catalog. It never signs an update or executes downloaded packages. It checks the playback sources before uploading the four Elet packages. Five external packages remain at their original publishers.
 

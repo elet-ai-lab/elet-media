@@ -1,0 +1,62 @@
+"""Public ID7 publishing receipt for an edge challenge on a GitHub-hosted runner."""
+import json
+import re
+import time
+from core import candidate, compact, digest, require, signed
+from github import GitHub, REPO, fetch
+
+CONTEXT = 'elet-media/id7-origins'
+PUBLISHER = 7089491
+
+
+def fingerprint(doc, raw):
+    # A timestamp-only renewal must not require a second release.
+    payload = signed(raw, time.time())
+    for name in ('issued', 'expires'):
+        payload.pop(name)
+    return 'ID7 catalogs verified '+digest(compact([doc, payload]))
+
+
+def anchor(client, head):
+    commits = client.api('commits?sha='+head+'&path=catalog.json&per_page=1')
+    sha = commits[0]['sha']
+    require(re.fullmatch('[0-9a-f]{40}', sha), 'invalid Store commit')
+    return sha
+
+
+def receipt(rows, expected):
+    matching = [r for r in rows if r['context'] == CONTEXT]
+    if not matching:
+        return False
+    r = matching[0]
+    return (r['state']=='success' and r['creator']['id']==PUBLISHER
+            and r['description']==expected)
+
+
+def verify_receipt(client, head, doc, raw):
+    sha = anchor(client,head)
+    url = 'https://api.github.com/repos/'+REPO+'/commits/'+sha+'/statuses?per_page=30'
+    rows = json.loads(fetch(url,524288))
+    require(receipt(rows,fingerprint(doc,raw)), 'missing verified origin status for this release')
+    print('Verified the publisher receipt at',sha,'for challenged origins.')
+
+
+def confirm(check_live):
+    # This runs on the publishing host, after Store, OTA and both mirrors are live.
+    client = GitHub(write=True)
+    require(client.api_user()==PUBLISHER, 'unexpected publisher')
+    ref = 'refs/heads/id7'
+    head = client.heads()[ref]
+    raw = client.snapshot(head,'ota.json')
+    doc = candidate(raw,client.snapshot(head,'catalog.json'),time.time())
+    check_live(doc,raw,fetch)
+    sha = anchor(client,head)
+    label = fingerprint(doc,raw)
+    rows = client.api('commits/'+sha+'/statuses?per_page=30')
+    require(client.heads()[ref]==head, 'release changed during confirmation')
+    if not receipt(rows,label):
+        client.api('statuses/'+sha,'POST',dict(state='success',context=CONTEXT,description=label))
+    rows = client.api('commits/'+sha+'/statuses?per_page=30')
+    require(receipt(rows,label) and client.heads()[ref]==head, 'origin status readback')
+    client.api('dispatches','POST',dict(event_type='id7-published'))
+    print('Verified live catalogs and dispatched ID7 reconciliation at',sha)
