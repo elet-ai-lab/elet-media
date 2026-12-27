@@ -2,7 +2,7 @@
 
 [Overview](README.md) · [Compatibility](COMPATIBILITY.md)
 
-The [video service 0.2.9, modified ytdec decoder and socket adapter for 0.4.94 through 0.4.98](video-service/README.md) have their own [license notice](video-service/LICENSING.md). The grant covers the listed source and corresponding packaged code. It does not extend to the rest of the app, brand, guides or artwork. [GitHub’s terms](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) allow viewing and forking a public repository on GitHub. All third-party terms remain in effect. This repository includes no BMW SDK, installer or streaming-provider footage.
+The [video service 0.2.9, modified ytdec decoder and socket adapter for 0.4.94 through 0.4.100](video-service/README.md) have their own [license notice](video-service/LICENSING.md). The grant covers the listed source and corresponding packaged code. It does not extend to the rest of the app, brand, guides or artwork. [GitHub’s terms](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) allow viewing and forking a public repository on GitHub. All third-party terms remain in effect. This repository includes no BMW SDK, installer or streaming-provider footage.
 
 BMW and iDrive are trademarks of their respective owner. HDRezka, VK Video and YouTube are independent services. Their names describe compatibility. No endorsement or partnership is implied. Access, availability and permitted uses depend on each service and the rights to each work.
 
@@ -14,7 +14,7 @@ The [search demo](README.md#one-search-three-sources) uses the 0.4.94 emulator. 
 
 The [silent ferry clip](INSTALL.md#try-the-ferry) loops the generated shot forward and backward for 96 seconds. The [sync timer](INSTALL.md#first-minute-in-the-app) is a separate clip with audio.
 
-## 0.4.95 through 0.4.98 · Playback components
+## 0.4.95 through 0.4.100 · Playback components
 
 The video service package, decoder and published socket adapter are unchanged from 0.4.94. The app still includes the FFmpeg rebuild and relinking instructions. [Source files and build steps](video-service/README.md).
 
@@ -29,20 +29,21 @@ These details describe the packages reviewed on 26 and 27 December. We rebuilt y
 The app and the video service are separate packages. You can inspect their archives on a computer without running the installer.
 
 - **ytdec** · Open the [decoder source](video-service/native/ytdec/README.md) or look inside video service 0.2.9 under `files/`. The archive starting with `ytdec-source` includes build files, tests, licenses and a change history. The credits are in `NOTICE.txt` alongside the archive.
-- **FFmpeg** · In app 0.4.94 through 0.4.98, open `FFmpeg-rebuild.txt` under `package/javascript/licenses/`. It identifies the source download, checksums and instructions for rebuilding the WebAssembly module.
+- **FFmpeg** · In app 0.4.94 through 0.4.100, open `FFmpeg-rebuild.txt` under `package/javascript/licenses/`. It identifies the source download, checksums and instructions for rebuilding the WebAssembly module.
 - **Cluster render client** · In the app, see `cluster_render_client.js` under `package/javascript/` and the MPL text in the adjacent `licenses/` folder.
 
 If you received an update and cannot find these materials, use the [project contact](PRIVACY.md). Include the component name and version. No vehicle information is needed.
 
-## Software supplied separately with 0.4.94 through 0.4.98
+## Software supplied separately with 0.4.94 through 0.4.100
 
-This summary describes the 0.4.94 through 0.4.98 packages reviewed on 26 and 27 December. Each component retains its own terms. Consult the license texts and source materials for the version you received.
+This summary describes the 0.4.94 through 0.4.100 packages reviewed on 26 and 27 December. Each component retains its own terms. Consult the license texts and source materials for the version you received.
 
 - **MGU media client and MGU App Kit** — MIT notices for Leopold Pöchinger / IbexData GmbH and cauliflowermossgrape.
 - **Cluster render client** — MPL 2.0. The client is included as source.
 - **Video and image decoding** — tinyh264 / h264bsd under Apache 2.0 and jpeg-js with its upstream notices. The FFmpeg 9.1 decoder uses libavcodec and libavutil under LGPL 2.1 or later. The package notice identifies the source, wrapper and rebuild instructions.
 - **Fonts and sounds** — Ubuntu Font Licence 1.0, Noto Sans SC under the SIL Open Font License and effects derived from Button Sounds by Josh Comeau under MIT.
 - **Playback tools** — yt-dlp and yt-dlp-ejs use the Unlicense for their original code. The bundled EJS library also contains astring (MIT) and meriyah (ISC). The video service includes a modified ytdec from RideTube (Copyright © 2026 JustAnotherPU, GPL-3.0-or-later). Its source archive in the service package includes the GNU GPL v3 text, build instructions and tests. Parts originate in Robert Nisipeanu’s waze-on-cluster. Component-specific notices also cover MPL and MIT files. The VK helper includes Playwright notices.
+- **Xray-core** · Guest helper 0.2.9 includes Xray-core v26.12.22 by Project X contributors under MPL 2.0. [Corresponding upstream source](https://github.com/XTLS/Xray-core/tree/cb0b20ee851d7fd68a903756b0c6ae3cd6486349). In the helper archive, see `files/NOTICE-Xray.md` for build instructions, `files/LICENSE-Xray.txt` for the license and `files/Xray-third-party.txt` for dependency notices.
 
 ### Decoder changes in the 0.2.9 video service
 

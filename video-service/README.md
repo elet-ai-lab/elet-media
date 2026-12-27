@@ -1,6 +1,6 @@
 # Elet Media video service 0.2.9
 
-This directory contains the video service, the modified RideTube decoder and the socket adapter used by Elet Media 0.4.94 through 0.4.98 for iDrive 7. It is a source snapshot for study, modification and rebuilding. The rest of the app, service credentials, BMW SDK, firmware and signing infrastructure are outside this snapshot.
+This directory contains the video service, the modified RideTube decoder and the socket adapter used by Elet Media 0.4.94 through 0.4.100 for iDrive 7. It is a source snapshot for study, modification and rebuilding. The rest of the app, service credentials, BMW SDK, firmware and signing infrastructure are outside this snapshot.
 
 ## How it works
 
@@ -10,7 +10,7 @@ The [client adapter](apps/rezka_touch/hardware-video.js) talks to the [service](
 
 The service uses local sockets, per-session keys, temporary media and on-device downloads. Profile recovery can restore viewing history from a previous installation. The source does not include user databases, keys or media. Back up your data before testing any changes. Removing the application may leave files outside its profile.
 
-The source component description is an input to the packer. It records historical minimum versions. The [packer](https://github.com/robertnisipeanu/mgu-store/blob/8acd23203a2da35713e3e00cd803b57a821ad8df/deploy/hu#L180-L191) leaves dependency and removal policy to the distribution catalog. The reviewed 0.4.94 through 0.4.98 Store routes use mgu-render 0.6.29 and mgu-deploy 0.8.34. This source tree cannot be used as a Store catalog.
+The source component description is an input to the packer. It records historical minimum versions. The [packer](https://github.com/robertnisipeanu/mgu-store/blob/8acd23203a2da35713e3e00cd803b57a821ad8df/deploy/hu#L180-L191) leaves dependency and removal policy to the distribution catalog. The reviewed 0.4.94 through 0.4.100 Store routes use mgu-render 0.6.29 and mgu-deploy 0.8.34. This source tree cannot be used as a Store catalog.
 
 ## Build and test on a development machine
 

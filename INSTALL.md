@@ -4,6 +4,8 @@
 
 **Open beta** · [First install](#first-install) · [Update](#already-installed) · [Setup stopped](#if-setup-stops) · [Test playback](#first-minute-in-the-app) · [Send feedback](#send-a-private-result)
 
+**One-page guide** · [English PDF](guides/Elet-Media-EN.pdf) · [Памятка на русском (PDF)](guides/Elet-Media-RU.pdf)
+
 ## Before you start
 
 **Which version should I use?** For a first install, check the refreshed official Store source below. For an update, use the app’s signed update check. The [download table](#download-sizes) describes a tested release. Newer builds can reach the app before this page changes. Never install an older build to match an example here.
@@ -20,17 +22,21 @@ Check available space, a current backup and a recovery plan. Keep the car in Par
 
 On a [prepared iDrive 7](COMPATIBILITY.md), you can install directly in the car without a computer or USB drive. [Check your setup first](#before-you-start).
 
-1. Open **MGU Store → Sources → Add source**. If the exact address below is already present, refresh it and skip to step 3. Never add a duplicate.
-2. Enter this full address with lowercase `https://` and confirm. Use this primary Store address. A GitHub project page, a video link or an in-app update address will not work.
+**Already have Elet Media or an Elet source?** Keep it. The original long address and the backup source still work. Do not add the short address as a second source. If the app is installed, [update in the app](#already-installed). If only the source is present, refresh it and continue at step 3.
+
+1. For a new setup, open **MGU Store → Sources → Add source**.
+2. Enter the address below once. If the field already shows `https://`, type only `elet.ai/7`. Check the full address before confirming.
 
 ```text
-https://elet-updates.elet.ai/store/id7/catalog.json
+https://elet.ai/7
 ```
 
-[Matching video service and decoder sources](https://github.com/elet-ai-lab/elet-media/tree/e246a76c20725f33b3046534f926f050827c3756/video-service) · [Licenses and FFmpeg sources](NOTICE.md#finding-the-source-materials) · [Download sizes](#download-sizes)
-
-3. Refresh the source and find **Elet Media** on the **Store** tab. Confirm that there is exactly one entry from the address above. Note the version listed by that source and check it matches the installation prompt. If the entry is missing, duplicated or inconsistent, [stop and ask for help](#if-setup-stops).
+3. Refresh the source and find **Elet Media** on the **Store** tab. Confirm that there is exactly one entry from the selected official source. Check that the version in the installation prompt matches the refreshed listing. If the entry is missing, duplicated or inconsistent, [stop and ask for help](#if-setup-stops).
 4. Select **Install** once. Store queues the required components automatically.
+
+The short address returns the Store catalog directly. Seeing JSON in a browser is normal. Use it only in MGU Store. App updates, pairing QR codes and test videos use different routes.
+
+[Matching video service and decoder sources](https://github.com/elet-ai-lab/elet-media/tree/e246a76c20725f33b3046534f926f050827c3756/video-service) · [Licenses and FFmpeg sources](NOTICE.md#finding-the-source-materials) · [Download sizes](#download-sizes)
 
 If the primary source is unreachable, ask for help before changing sources. Do not keep two Elet sources active together.
 
@@ -38,35 +44,34 @@ Keep the network connected while the queue runs. After it finishes, wait for the
 
 ## Already installed
 
-1. Note the installed version in **Settings → About**. Keep your existing Store source. Never downgrade or add a second source.
+1. Note the installed version in **Settings → About**. Keep your existing Store source. Never downgrade or add a second source. You do not need to enter `elet.ai/7` to update.
 2. Open **Settings → Support → App update → Check now**. No address is required. Starting with 0.4.98, the updater can try a GitHub backup if the primary download is unreachable. The same signature and checksum checks apply. Earlier versions may still need the primary connection. If the app reports that you are up to date, [try the sync timer](#first-minute-in-the-app). If the check fails, [stop and ask for help](#if-setup-stops).
 3. For a verified newer offer, review the target version, packages, size and release notes shown in the app. If the updater does not recognize your installation, asks for recovery or shows an unclear plan, stop and ask for help. [Tested paths for the documented build](#download-sizes).
 4. Select **Download and install** once. Confirm the offered version in **Settings → About** after completion. If it differs, do not retry before [checking the result](#if-setup-stops).
 
 ## Download sizes
 
-**0.4.98 · verified on 27 December 2026.** The figures below apply to this build only. Your actual download depends on the components already installed.
+**0.4.100 · verified on 27 December 2026.** These figures apply to the tested installations below. Earlier versions may need additional components. Use the plan shown on your system.
 
-| Tested path to 0.4.98 | MB |
+| Tested path to 0.4.100 | MB |
 | --- | ---: |
-| First install · all nine components | 261.34 |
-| From 0.4.89 or 0.4.93 · service and app | 8.54 |
-| From 0.4.94 through 0.4.97 · app only | 8.04 |
+| First install · all nine components | 271.75 |
+| From 0.4.99 · app only | 8.06 |
 
 <details>
 <summary>Exact sizes and app checksum</summary>
 
-First install · 261,343,295 bytes. Two packages · 8,538,871 bytes. App only · 8,044,376 bytes. MB are decimal.
+First install · 271,753,362 bytes. App only · 8,056,866 bytes. MB are decimal.
 
-The 0.4.98 app archive in both catalogs has this SHA-256 digest.
+The 0.4.100 app archive in Store and the signed update channel has this SHA-256 digest.
 
 ```text
-10f7c1c76adc934208b87ebe289083bc253a50881d6f3ee5aa9fe3e04e02bb3f
+9dc8eded3c7a3ea006e81438fdcc1cd47e6a4d28e6e9353642be5a3dcd9fcb1d
 ```
 
 </details>
 
-**Component sources for 0.4.98** · The [video service 0.2.9, ytdec and playback socket adapter](https://github.com/elet-ai-lab/elet-media/tree/e246a76c20725f33b3046534f926f050827c3756/video-service) are unchanged from the 0.4.94 source snapshot. [Licenses and FFmpeg source instructions](NOTICE.md#finding-the-source-materials)
+**Component sources for 0.4.100** · The [video service 0.2.9, ytdec and playback socket adapter](https://github.com/elet-ai-lab/elet-media/tree/e246a76c20725f33b3046534f926f050827c3756/video-service) are unchanged from the 0.4.94 source snapshot. [Licenses and FFmpeg source instructions](NOTICE.md#finding-the-source-materials)
 
 Anyone can download these sources for free. Do not enter these links in Store.
 
@@ -78,7 +83,7 @@ Anyone can download these sources for free. Do not enter these links in Store.
 
 ## First minute in the app
 
-Open Elet Media from the apps menu. On first launch, **No thanks** declines daily reporting. Choosing usage statistics in 0.4.98 also enables [search outcome counts](PRIVACY.md#search-statistics). Monthly counting has its own switch under **Settings → Privacy**. Tap **RU → EN** on Home for English.
+Open Elet Media from the apps menu. On first launch, **No thanks** declines daily reporting. Choosing usage statistics in the opening dialog also enables [search outcome counts](PRIVACY.md#search-statistics). Monthly counting has its own switch under **Settings → Privacy**. Tap **RU → EN** on Home for English.
 
 **Try the sync timer while parked in P.** No video service account is needed. [What happens when you play the clip](PRIVACY.md#what-still-happens-with-sharing-off).
 
@@ -119,7 +124,7 @@ Audio in sync / return to iDrive / after sleep
 
 Example with fictional timings
 
-> 0.4.98 · phone hotspot · picture in 3 seconds, sound in 4. Pausing and skipping worked. Left at 01:04, resumed at 00:59. Audio stayed in sync. Returned to iDrive normally. Wake from sleep still to check.
+> 0.4.100 · phone hotspot · picture in 3 seconds, sound in 4. Pausing and skipping worked. Left at 01:04, resumed at 00:59. Audio stayed in sync. Returned to iDrive normally. Wake from sleep still to check.
 
 For a problem, include the step, what you expected and what happened. Leave out names, VINs, addresses, video titles, links, codes, photos and logs. Never send a VLESS profile or a pairing QR, even to support. The support QR is optional. [Review what it shares](PRIVACY.md#before-opening-a-support-link) before scanning.
 

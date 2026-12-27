@@ -4,13 +4,25 @@
 
 The open beta is available without signup. GitHub release archives contain these guides, demo media and the published playback components. Use MGU Store to install the app. The screenshots and edited slider demo show the 0.4.94 emulator with the built-in coastal background enabled.
 
+## 0.4.100 · Store and in-app update · 27 December 2026
+
+- **First install** · Use `https://elet.ai/7` in [MGU Store](INSTALL.md#first-install). If the field includes `https://`, enter only `elet.ai/7`. Existing users should [update in the app](INSTALL.md#already-installed) and keep their current source.
+- **Connection check** · VLESS distinguishes server lookup failures from client startup errors. If QQ fails and the app offers Chrome, you can test it before saving. [English](CONNECTION.md#english) · [На русском](CONNECTION.md#ru)
+- **Phone pairing** · The pairing pages were updated for WebKit. Scan a fresh QR if an earlier transfer failed.
+
+[Bench results and limits](COMPATIBILITY.md#test-results-for-04100) · [Sizes and checksum](INSTALL.md#download-sizes)
+
+## 0.4.99 · Store and in-app update · 27 December 2026
+
+This release added XHTTP and REALITY for compatible VLESS profiles and a YouTube video quality control that keeps the current audio track. The guest helper changed to 0.2.9. Quality switching in the car is still awaiting verification.
+
 ## 0.4.98 · Store and in-app update · 27 December 2026
 
 - **Downloads.** The 0.4.98 updater can use a verified GitHub backup when the primary connection fails. Keep your existing Store source. [Update in the app](INSTALL.md#already-installed).
 - **Phone pairing.** If the standard page doesn’t load, request a fresh QR for the alternate address. [English](CONNECTION.md#english) · [На русском](CONNECTION.md#ru)
 - **Search statistics.** Choosing usage statistics at first launch includes daily outcome counts by service. Previous consent alone leaves this off. [Review the setting](PRIVACY.md#search-statistics).
 
-[Bench results and pending checks](COMPATIBILITY.md#test-results-for-0498) · [Sizes and checksum](INSTALL.md#download-sizes)
+[Bench results and pending checks](COMPATIBILITY.md#test-results-for-0498) · [0.4.98 sizes](https://github.com/elet-ai-lab/elet-media/blob/v0.4.98/INSTALL.md#download-sizes)
 
 ## 0.4.97 · Store and in-app update · 26 December 2026
 
