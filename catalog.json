@@ -4,7 +4,7 @@
     {
       "id": "rezka_touch",
       "title": "Elet Media",
-      "version": "0.4.98",
+      "version": "0.4.99",
       "kind": "app",
       "mguHmi": [
         "ID7"
@@ -18,20 +18,20 @@
         "mgu-browser-engine": "0.1.0",
         "jap-node22": "22.23.4",
         "rezka-video-d": "0.2.9",
-        "rezka-vk-guest": "0.2.8",
+        "rezka-vk-guest": "0.2.9",
         "elet-channel": "0.1.2"
       },
       "artifact": {
-        "name": "rezka_touch@0.4.98.tgz",
-        "url": "rezka_touch@0.4.98.tgz",
-        "sha256": "10f7c1c76adc934208b87ebe289083bc253a50881d6f3ee5aa9fe3e04e02bb3f",
-        "size": 8044376
+        "name": "rezka_touch@0.4.99.tgz",
+        "url": "rezka_touch@0.4.99.tgz",
+        "sha256": "8864f984980a52109d5f45389a992cd1653726be63640c941e1eb92b2c618951",
+        "size": 8054979
       },
-      "description": "ID7 only. Park with external power. Install this entry to include required services.",
+      "description": "iDrive 7 only. Install in Park. Store includes all required services.",
       "texts": {
         "ru": {
           "title": "Elet Media",
-          "description": "Только ID7. Выберите этот пункт для установки со службами. Нужны P и внешнее питание."
+          "description": "Только iDrive 7. Установка в P. Магазин сам установит все нужные службы."
         }
       }
     },
@@ -175,7 +175,7 @@
     {
       "id": "rezka-vk-guest",
       "kind": "tool",
-      "version": "0.2.8",
+      "version": "0.2.9",
       "title": "Elet Media · VK",
       "texts": {
         "ru": {
@@ -193,10 +193,10 @@
       },
       "optional": true,
       "artifact": {
-        "name": "rezka-vk-guest@0.2.8.tgz",
-        "url": "rezka-vk-guest@0.2.8.tgz",
-        "sha256": "8a538a65c42a12f572ed668c7008d52b5cf616c3f44136283bfe2a15b1c5f7e0",
-        "size": 3101615
+        "name": "rezka-vk-guest@0.2.9.tgz",
+        "url": "rezka-vk-guest@0.2.9.tgz",
+        "sha256": "08f935243ead169d0171caadca2059b0d13904033a2a092537a79f6a3599cd41",
+        "size": 13499192
       },
       "uninstallable": true
     },

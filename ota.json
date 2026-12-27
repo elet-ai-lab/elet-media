@@ -4,7 +4,7 @@
     {
       "id": "rezka_touch",
       "title": "Elet Media",
-      "version": "0.4.98",
+      "version": "0.4.99",
       "kind": "app",
       "mguHmi": [
         "ID7"
@@ -18,10 +18,10 @@
         "rezka-vk-guest": "0.2.3"
       },
       "artifact": {
-        "name": "rezka_touch@0.4.98.tgz",
-        "size": 8044376,
-        "sha256": "10f7c1c76adc934208b87ebe289083bc253a50881d6f3ee5aa9fe3e04e02bb3f",
-        "url": "rezka_touch@0.4.98.tgz"
+        "name": "rezka_touch@0.4.99.tgz",
+        "size": 8054979,
+        "sha256": "8864f984980a52109d5f45389a992cd1653726be63640c941e1eb92b2c618951",
+        "url": "rezka_touch@0.4.99.tgz"
       },
       "description": "Media library and video player for BMW iDrive 7."
     }
@@ -30,7 +30,7 @@
   "distribution": "id7",
   "manifests": {
     "rezka-video-d": "04eb4b456512cd1a90521a509d9a48e0a9f5ebe22e73e24319cf6c022e76db2a",
-    "rezka-vk-guest": "bd2f64dc00c6edfc4895d4f84c469cc366a40778325a5b8c25e6801371dc6dc4"
+    "rezka-vk-guest": "1243fe049b14f46304949c919737755be28ead049cb1e2e45b0ca011dfc1b9c6"
   },
   "eletBundle": {
     "base": {
@@ -50,24 +50,24 @@
       },
       {
         "id": "rezka-vk-guest",
-        "version": "0.2.8",
-        "size": 3101615,
-        "sha256": "8a538a65c42a12f572ed668c7008d52b5cf616c3f44136283bfe2a15b1c5f7e0"
+        "version": "0.2.9",
+        "size": 13499192,
+        "sha256": "08f935243ead169d0171caadca2059b0d13904033a2a092537a79f6a3599cd41"
       }
     ]
   },
   "notes": {
     "ru": [
-      "Резервный адрес для обновлений и QR-кода VLESS.",
-      "В статистике видны итоги поиска без текста запросов."
+      "VLESS теперь поддерживает XHTTP и REALITY для совместимых профилей.",
+      "В YouTube можно менять качество видео, сохраняя звуковую дорожку."
     ],
     "en": [
-      "Alternate connections for updates and VLESS pairing.",
-      "Usage statistics include outcomes without search terms."
+      "VLESS now supports XHTTP and REALITY for compatible profiles.",
+      "Change YouTube video quality while keeping the same audio track."
     ]
   },
   "channel": "pilot",
-  "issued": 1798328585,
-  "expires": 1800920585,
-  "signature": "pne19gUji8qC/B22S2VLAwD9Tv+SlhOvi+gNc0KbNuPFkHcmyl+2mVmKDEoEQg5iDbi/7IjJ0MRWrxnoEr+g2mbWgUcI5pGUFDbwSOgld28Qsq8sHE324vRpwhog3TYmi5kVDHvGjAm6nfSQNMXzVHlx3Xa5WNiMs8QvXyQds7BUje8dPE9eeqZ6CR4oXpchX4bnIj4SHljWwrVuycqSVvHyL29F8cHCTjM2mhiTdlI0AxPTfsaOTSB7ICf440f9H2Qjk39IFFwgint3tLTAYwLqLxwSRm3APyC6WfMMXG1+de9nApIvnQn5ru0WRTL+QMxcdlhlKeCvTy+OnJYx2N230ebIfcshi3++B40yNw+F4oHtAAhS9vNmlCgTtB0i5M2GjVOQI27m81epirIoTFkAoZ08Rlyv/Xs2AllJ22FD3nEudt3yzgg7a++/tasNnMS0EshYHwRVGU1MvTbZPYXFDYduYdn1KuSTrD4N4rT+qESKKWLysCLHxaosZjLs"
+  "issued": 1798371638,
+  "expires": 1800963638,
+  "signature": "ZVMczDRRNK6Nz8e+eKANGFBRwS/T5pvW2uGbC6s+h+pR3eN/w075UIForNr/m3ObYZIhgCShE4X9T0vRP+Ejz1VHUfrl0yYsdzMXka2uFoGLrf5UTgNBVenpr1GGEOKqRX9LqqB30qVRtDc7wgPyugPWAYk75BujlOs+F2jnMSBlH1wXoGuJbjbSgLvLcGuhVrQR1E16kmnLbzDyl4NoHq3Ejo/ziylFMwqqpXtIz6bLMoxa2x0QRO7WBomDLU7Nl+Z4LCGjELO05UwM8BSD3Y4Uqpov1Zne8M+usSZPBRhVm1scUqIqUJLcFyvX5bAoaz2HyQu6kP+qKI8OgJHgh2b0wGgZTCPeBF0e50icSUWt2xSn6ZIUDtjiX5xEENxwS72yy3kXb8cpepyXAgkRTfyF38yjQl8y/brB0F7MvcL+77LkpTBU1Uab0+oLDYJGeR4bkGw7btxvmionpexZsM7W2nNuKC7hjGc9HbgRDrUyKmcxChKxORjiGVZ6PW7s"
 }
