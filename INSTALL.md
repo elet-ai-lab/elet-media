@@ -39,34 +39,34 @@ Keep the network connected while the queue runs. After it finishes, wait for the
 ## Already installed
 
 1. Note the installed version in **Settings → About**. Keep your existing Store source. Never downgrade or add a second source.
-2. Open **Settings → Support → App update → Check now**. No address is required. If the app reports that you are up to date, [try the sync timer](#first-minute-in-the-app). If the check fails, [stop and ask for help](#if-setup-stops).
+2. Open **Settings → Support → App update → Check now**. No address is required. Starting with 0.4.98, the updater can try a GitHub backup if the primary download is unreachable. The same signature and checksum checks apply. Earlier versions may still need the primary connection. If the app reports that you are up to date, [try the sync timer](#first-minute-in-the-app). If the check fails, [stop and ask for help](#if-setup-stops).
 3. For a verified newer offer, review the target version, packages, size and release notes shown in the app. If the updater does not recognize your installation, asks for recovery or shows an unclear plan, stop and ask for help. [Tested paths for the documented build](#download-sizes).
 4. Select **Download and install** once. Confirm the offered version in **Settings → About** after completion. If it differs, do not retry before [checking the result](#if-setup-stops).
 
 ## Download sizes
 
-**0.4.97 · verified on 26 December 2026.** The figures below apply to this build only. Your actual download depends on the components already installed.
+**0.4.98 · verified on 27 December 2026.** The figures below apply to this build only. Your actual download depends on the components already installed.
 
-| Tested path to 0.4.97 | MB |
+| Tested path to 0.4.98 | MB |
 | --- | ---: |
 | First install · all nine components | 261.34 |
 | From 0.4.89 or 0.4.93 · service and app | 8.54 |
-| From 0.4.94, 0.4.95 or 0.4.96 · app only | 8.04 |
+| From 0.4.94 through 0.4.97 · app only | 8.04 |
 
 <details>
 <summary>Exact sizes and app checksum</summary>
 
-First install · 261,340,360 bytes. Two packages · 8,535,936 bytes. App only · 8,041,441 bytes. MB are decimal.
+First install · 261,343,295 bytes. Two packages · 8,538,871 bytes. App only · 8,044,376 bytes. MB are decimal.
 
-The 0.4.97 app archive in both catalogs has this SHA-256 digest.
+The 0.4.98 app archive in both catalogs has this SHA-256 digest.
 
 ```text
-5cb9141d49bb6ff4c57120df31a09f7ea3819da9cb707af523e30816192e14a4
+10f7c1c76adc934208b87ebe289083bc253a50881d6f3ee5aa9fe3e04e02bb3f
 ```
 
 </details>
 
-**Component sources for 0.4.97** · The [video service 0.2.9, ytdec and playback socket adapter](https://github.com/elet-ai-lab/elet-media/tree/e246a76c20725f33b3046534f926f050827c3756/video-service) are unchanged from the 0.4.94 source snapshot. [Licenses and FFmpeg source instructions](NOTICE.md#finding-the-source-materials)
+**Component sources for 0.4.98** · The [video service 0.2.9, ytdec and playback socket adapter](https://github.com/elet-ai-lab/elet-media/tree/e246a76c20725f33b3046534f926f050827c3756/video-service) are unchanged from the 0.4.94 source snapshot. [Licenses and FFmpeg source instructions](NOTICE.md#finding-the-source-materials)
 
 Anyone can download these sources for free. Do not enter these links in Store.
 
@@ -78,7 +78,7 @@ Anyone can download these sources for free. Do not enter these links in Store.
 
 ## First minute in the app
 
-Open Elet Media from the apps menu. **No thanks** declines both daily reports. Monthly counting has its own switch under **Settings → Privacy**. Tap **RU → EN** on Home for English.
+Open Elet Media from the apps menu. On first launch, **No thanks** declines daily reporting. Choosing usage statistics in 0.4.98 also enables [search outcome counts](PRIVACY.md#search-statistics). Monthly counting has its own switch under **Settings → Privacy**. Tap **RU → EN** on Home for English.
 
 **Try the sync timer while parked in P.** No video service account is needed. [What happens when you play the clip](PRIVACY.md#what-still-happens-with-sharing-off).
 
@@ -119,7 +119,7 @@ Audio in sync / return to iDrive / after sleep
 
 Example with fictional timings
 
-> 0.4.97 · phone hotspot · picture in 3 seconds, sound in 4. Pausing and skipping worked. Left at 01:04, resumed at 00:59. Audio stayed in sync. Returned to iDrive normally. Wake from sleep still to check.
+> 0.4.98 · phone hotspot · picture in 3 seconds, sound in 4. Pausing and skipping worked. Left at 01:04, resumed at 00:59. Audio stayed in sync. Returned to iDrive normally. Wake from sleep still to check.
 
 For a problem, include the step, what you expected and what happened. Leave out names, VINs, addresses, video titles, links, codes, photos and logs. Never send a VLESS profile or a pairing QR, even to support. The support QR is optional. [Review what it shares](PRIVACY.md#before-opening-a-support-link) before scanning.
 

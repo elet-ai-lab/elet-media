@@ -12,7 +12,9 @@
 
 ## In the app
 
-Open **Settings → Privacy** to inspect what you share. On a fresh profile the three options below are off. **No thanks** on the first screen declines both daily reports. Monthly counting has its own control.
+Open **Settings → Privacy** to inspect what you share. Sharing starts off on a fresh profile. **No thanks** on the first screen declines both daily reports. Monthly counting has its own control.
+
+*The 0.4.94 emulator below predates the search option.*
 
 ![Privacy settings in the emulator. Diagnostics, usage statistics and monthly active installations are off.](assets/privacy-en.png)
 
@@ -21,16 +23,24 @@ Open **Settings → Privacy** to inspect what you share. On a fresh profile the 
 | Setting | What the app can send |
 | --- | --- |
 | Share diagnostics | Counts of launches, playback attempts, first frames, failures, crashes and Park blocks, plus stall duration and startup time ranges |
-| Share usage statistics | Minutes watched and starts by source, plus starts by video resolution |
+| Share usage statistics | Minutes watched and starts by source, plus starts by video resolution and, when enabled, [search outcomes](#search-statistics) |
 | Monthly active installations | A random token and the UTC month. The token can be sent again on active days and changes each month. It contains no VIN or viewing history. |
 
-Daily summaries carry the app version, UTC day and a random report number. They omit persistent identifiers, account details, titles and viewing history. Use the two preview rows to inspect today's counters.
+Daily summaries carry the app version, UTC day and a random report number. They omit persistent identifiers, account details, titles and viewing history. Use the preview rows to inspect today’s counters.
 
 Each optional category relies on your consent. You can withdraw it at any time without affecting earlier processing. Diagnostics help identify faults. Usage and monthly counts help prioritize improvements and estimate active installations.
 
 The local queue covers today and the previous seven UTC days, with up to eight entries. Turning off a category clears its queue. The metrics service removes daily totals and report IDs on a minute-by-minute schedule with a 30-day cutoff. Turning sharing off does not recall earlier reports.
 
 The same cutoff applies to monthly tokens from the time they were last received. Turning the option off clears the local token. After a send attempt, turning it back on may take effect next month.
+
+### Search statistics
+
+**First launch in 0.4.98.** Choosing usage statistics in the opening dialog, including **Allow both**, enables search outcome counts too. Choose **No thanks** to decline daily reports. If you want usage statistics without search counts, leave sharing off in the dialog and enable only **Share usage statistics** in **Settings → Privacy**.
+
+**Updating from an earlier version.** A previous usage choice alone does not enable search counts. In **Settings → Privacy**, both **Share usage statistics** and **Include search outcomes in usage statistics** must be on. Turn off the second switch to stop sharing search counts while keeping other usage statistics. Open **Search statistics** to review today’s totals.
+
+These daily counts help distinguish an empty result from a failed search. Each selected service can record one outcome per attempt. The categories are results found, no results, timeout, access restricted, network error and other error. The summary contains no search text, video links or exact search times. The providers still receive your query to perform the search.
 
 ## What still happens with sharing off
 
@@ -40,7 +50,7 @@ The same cutoff applies to monthly tokens from the time they were last received.
 
 **After an interruption.** A separate option under **Settings → Support → Offer a report after an interruption** is on by default. It saves a diagnostic snapshot locally so you can review it if the app stops unexpectedly. Turning it off clears that snapshot. Saving it does not send a report.
 
-**Network requests.** Search, playback and sign-in can send queries, video requests and session information to providers. YouTube search can retry a query after a temporary failure. VK cover images may be requested again from the provider’s image servers. Installation and update checks contact distribution services. If you use the alternate download source hosted on GitHub, GitHub receives the file request and connection information, including your IP address. See [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Automatic update checks are on by default and can run at startup. You can turn them off under **Settings → Support → App update → Auto-check**.
+**Network requests.** Search, playback and sign-in can send queries, video requests and session information to providers. YouTube search can retry a query after a temporary failure. VK cover images may be requested again from the provider’s image servers. Installation and update checks contact distribution services. In 0.4.98 the app can automatically contact GitHub for a connectivity check or a backup download when the primary route fails. GitHub receives the requested path and connection information, including your IP address. This fallback does not send GitHub your search text. See [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Automatic update checks are on by default and can run at startup. You can turn them off under **Settings → Support → App update → Auto-check**.
 
 Connectivity checks may contact Elet and Google Public DNS. If the system cannot resolve a host name, the app may send it to a public DNS-over-HTTPS service. Network services can see your IP address.
 
@@ -52,7 +62,9 @@ Connectivity checks may contact Elet and Google Public DNS. If the system cannot
 
 **Pairing with a phone.** Both devices need access to Elet. The head unit creates a one-time key for a pairing window of up to two minutes. Your phone runs a page served by Elet. The page reads the key from the URL fragment, removes the fragment from the address bar and encrypts the link in your browser using WebCrypto AES-256-GCM. The relay receives a transfer ID and an encrypted message. It keeps the message in memory until the first retrieval or 12 seconds, whichever comes first. A marker without the message prevents replay for up to 120 seconds. If delivery is interrupted, request a new QR.
 
-**Before saving.** Check the HTTPS host is exactly **elet-updates.elet.ai** and compare the six digits on both screens. Cancel if they differ or you did not initiate pairing. Matching codes identify the transfer but cannot verify the page code. Network, Cloudflare and hosting logs may retain IP addresses, request times and paths.
+**Which address?** Check the HTTPS host against the vehicle display. The standard QR uses **elet-updates.elet.ai** through Cloudflare. In 0.4.98 the app can switch automatically before displaying a QR, or you can choose **Alternate QR code**. The alternate host **pair-direct.elet.ai** connects to Elet without the Cloudflare proxy. Switching creates a new key and transfer ID. Use only the latest QR. Stop if the address differs or a certificate warning appears.
+
+**Before saving.** Compare all six digits on both screens. Cancel if they differ or you did not initiate pairing. Matching codes identify the transfer but cannot verify the page code. Network and hosting logs may include IP addresses and request times. Cloudflare may also see the path on the standard route. The alternate route has no routine access log. Connection errors can leave network records.
 
 **On the vehicle.** After confirmation the app saves the profile in a separate file with owner-only permissions (0600) and no additional encryption at rest. Delete it before handing over the car. Never share the profile, pairing URL, QR, code or screenshots, including with support. Revoke exposed access with the provider.
 
@@ -70,7 +82,7 @@ The service hides confirmed reports after 90 days and deletes them and their rev
 
 ## Where information goes
 
-Google Workspace handles project mail. A private Google Apps Script uses delivery and sender headers, message and thread IDs, labels and the time it detects closure. It does not read message bodies or attachments. Cloudflare routes requests to Elet services. The support and metrics databases run on Oracle Cloud in Amsterdam, Netherlands. Elet uses connection information to deliver responses and protect these services. Network logs, provider records and backups have separate lifetimes. Registered support database snapshots are checked hourly and removed after 30 days unless held for review. These rules do not control independent copies held by service providers.
+Google Workspace handles project mail. A private Google Apps Script uses delivery and sender headers, message and thread IDs, labels and the time it detects closure. It does not read message bodies or attachments. Cloudflare routes requests to the primary Elet services. The alternate pairing address connects directly to the Elet gateway. The support and metrics databases run on Oracle Cloud in Amsterdam, Netherlands. Elet uses connection information to deliver responses and protect these services. Network logs, provider records and backups have separate lifetimes. Registered support database snapshots are checked hourly and removed after 30 days unless held for review. These rules do not control independent copies held by service providers.
 
 Providers may process information outside the European Economic Area, including in the United States. Depending on the destination and service, safeguards may include an EU adequacy decision or standard contractual clauses. See the [Google processing terms](https://cloud.google.com/terms/data-processing-addendum) and [Cloudflare processing terms](https://www.cloudflare.com/cloudflare-customer-dpa/). Contact the owner for details or a copy of applicable safeguards.
 

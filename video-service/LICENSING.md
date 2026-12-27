@@ -1,4 +1,4 @@
-# License notice for rezka-video-d 0.2.9 and the Elet Media 0.4.94 through 0.4.97 socket adapter
+# License notice for rezka-video-d 0.2.9 and the Elet Media 0.4.94 through 0.4.98 socket adapter
 
 Copyright © 2026 Artem Dubik for the Elet Media contributions below.
 
@@ -7,7 +7,7 @@ The Elet Media contributions to the following source files and their correspondi
 | Material | Scope in this snapshot |
 | --- | --- |
 | Video service 0.2.9 | daemon.js, download-store.js, ipc.js, profile-recovery.js, session-key.js, preserve-history.js and mgyi.js |
-| Socket adapter 0.4.94 through 0.4.97 | hardware-video.js and the shared mgyi.js |
+| Socket adapter 0.4.94 through 0.4.98 | hardware-video.js and the shared mgyi.js |
 | Service build and tests | build.sh, component.json, the service unit and the two JavaScript test files |
 | ytdec | Elet changes documented in [CHANGES.txt](native/ytdec/CHANGES.txt) |
 

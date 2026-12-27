@@ -4,15 +4,23 @@
 
 The open beta is available without signup. GitHub release archives contain these guides, demo media and the published playback components. Use MGU Store to install the app. The screenshots and edited slider demo show the 0.4.94 emulator with the built-in coastal background enabled.
 
+## 0.4.98 · Store and in-app update · 27 December 2026
+
+- **Downloads.** The 0.4.98 updater can use a verified GitHub backup when the primary connection fails. Keep your existing Store source. [Update in the app](INSTALL.md#already-installed).
+- **Phone pairing.** If the standard page doesn’t load, request a fresh QR for the alternate address. [English](CONNECTION.md#english) · [На русском](CONNECTION.md#ru)
+- **Search statistics.** Choosing usage statistics at first launch includes daily outcome counts by service. Previous consent alone leaves this off. [Review the setting](PRIVACY.md#search-statistics).
+
+[Bench results and pending checks](COMPATIBILITY.md#test-results-for-0498) · [Sizes and checksum](INSTALL.md#download-sizes)
+
 ## 0.4.97 · Store and in-app update · 26 December 2026
 
-**Open beta.** [Install with MGU Store](INSTALL.md#first-install) or [update inside Elet Media](INSTALL.md#already-installed).
+**Previous release.** [Install with MGU Store](INSTALL.md#first-install) or [update inside Elet Media](INSTALL.md#already-installed).
 
 - YouTube search and HDRezka can now show a connection tip after certain failures if Elet is reachable. If the selected service already uses VLESS, the app suggests checking that server.
 - The tip cannot establish why a request failed. Empty results, sign-in issues, certificate errors, quota errors and server errors do not trigger it.
 - From 0.4.94, 0.4.95 or 0.4.96 the tested update needs just the app. Video service 0.2.9 and the published socket adapter are unchanged.
 
-[Bench results](COMPATIBILITY.md#test-results-for-0497) · [Download sizes](INSTALL.md#download-sizes) · [Connection help](CONNECTION.md#english) · [На русском](CONNECTION.md#ru)
+[Bench results](COMPATIBILITY.md#test-results-for-0497) · [0.4.97 sizes](https://github.com/elet-ai-lab/elet-media/blob/v0.4.97/INSTALL.md#download-sizes) · [Connection help](CONNECTION.md#english) · [На русском](CONNECTION.md#ru)
 
 ## 0.4.96 · Store and in-app update · 26 December 2026
 

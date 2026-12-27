@@ -2,7 +2,7 @@
 
 [Overview](README.md) · [Compatibility](COMPATIBILITY.md)
 
-The [video service 0.2.9, modified ytdec decoder and socket adapter for 0.4.94 through 0.4.97](video-service/README.md) have their own [license notice](video-service/LICENSING.md). The grant covers the listed source and corresponding packaged code. It does not extend to the rest of the app, brand, guides or artwork. [GitHub’s terms](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) allow viewing and forking a public repository on GitHub. All third-party terms remain in effect. This repository includes no BMW SDK, installer or streaming-provider footage.
+The [video service 0.2.9, modified ytdec decoder and socket adapter for 0.4.94 through 0.4.98](video-service/README.md) have their own [license notice](video-service/LICENSING.md). The grant covers the listed source and corresponding packaged code. It does not extend to the rest of the app, brand, guides or artwork. [GitHub’s terms](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) allow viewing and forking a public repository on GitHub. All third-party terms remain in effect. This repository includes no BMW SDK, installer or streaming-provider footage.
 
 BMW and iDrive are trademarks of their respective owner. HDRezka, VK Video and YouTube are independent services. Their names describe compatibility. No endorsement or partnership is implied. Access, availability and permitted uses depend on each service and the rights to each work.
 
@@ -14,7 +14,7 @@ The [search demo](README.md#one-search-three-sources) uses the 0.4.94 emulator. 
 
 The [silent ferry clip](INSTALL.md#try-the-ferry) loops the generated shot forward and backward for 96 seconds. The [sync timer](INSTALL.md#first-minute-in-the-app) is a separate clip with audio.
 
-## 0.4.95 through 0.4.97 · Playback components
+## 0.4.95 through 0.4.98 · Playback components
 
 The video service package, decoder and published socket adapter are unchanged from 0.4.94. The app still includes the FFmpeg rebuild and relinking instructions. [Source files and build steps](video-service/README.md).
 
@@ -22,21 +22,21 @@ The video service package, decoder and published socket adapter are unchanged fr
 
 The 0.4.94 app package includes FFmpeg rebuild and relinking instructions, credits for the Ubuntu font atlases and separate notices for astring and meriyah. The 0.2.9 video service credits JustAnotherPU for RideTube. Its ytdec source archive includes a change history for 2 and 11 December 2026, the GPL text, the MPL 2.0 text and the Intel header license.
 
-These details describe the packages reviewed on 26 December. We rebuilt ytdec from the sources in 0.2.9 and repackaged the service. Both files matched their distributed counterparts byte for byte. See the [build steps and reference hashes](video-service/README.md).
+These details describe the packages reviewed on 26 and 27 December. We rebuilt ytdec from the sources in 0.2.9 and repackaged the service. Both files matched their distributed counterparts byte for byte. See the [build steps and reference hashes](video-service/README.md).
 
 ### Finding the source materials
 
 The app and the video service are separate packages. You can inspect their archives on a computer without running the installer.
 
 - **ytdec** · Open the [decoder source](video-service/native/ytdec/README.md) or look inside video service 0.2.9 under `files/`. The archive starting with `ytdec-source` includes build files, tests, licenses and a change history. The credits are in `NOTICE.txt` alongside the archive.
-- **FFmpeg** · In app 0.4.94 through 0.4.97, open `FFmpeg-rebuild.txt` under `package/javascript/licenses/`. It identifies the source download, checksums and instructions for rebuilding the WebAssembly module.
+- **FFmpeg** · In app 0.4.94 through 0.4.98, open `FFmpeg-rebuild.txt` under `package/javascript/licenses/`. It identifies the source download, checksums and instructions for rebuilding the WebAssembly module.
 - **Cluster render client** · In the app, see `cluster_render_client.js` under `package/javascript/` and the MPL text in the adjacent `licenses/` folder.
 
 If you received an update and cannot find these materials, use the [project contact](PRIVACY.md). Include the component name and version. No vehicle information is needed.
 
-## Software supplied separately with 0.4.94 through 0.4.97
+## Software supplied separately with 0.4.94 through 0.4.98
 
-This summary describes the 0.4.94 through 0.4.97 packages reviewed on 26 December. Each component retains its own terms. Consult the license texts and source materials for the version you received.
+This summary describes the 0.4.94 through 0.4.98 packages reviewed on 26 and 27 December. Each component retains its own terms. Consult the license texts and source materials for the version you received.
 
 - **MGU media client and MGU App Kit** — MIT notices for Leopold Pöchinger / IbexData GmbH and cauliflowermossgrape.
 - **Cluster render client** — MPL 2.0. The client is included as source.

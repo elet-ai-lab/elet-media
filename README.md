@@ -6,7 +6,7 @@
 
 **One watch history for your BMW.** Slide right to resume. Browse earlier videos by touch or with the iDrive controller. [Preview the experimental search](#one-search-three-sources) across HDRezka, VK Video and YouTube.
 
-**[Open beta 0.4.97](https://github.com/elet-ai-lab/elet-media/releases)** · English and Russian · Prepared BMW iDrive 7 with MGU Store · **Parked in P only**
+**[Open beta 0.4.98](https://github.com/elet-ai-lab/elet-media/releases)** · English and Russian · Prepared BMW iDrive 7 with MGU Store · **Parked in P only**
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/home-en.png">
@@ -17,14 +17,14 @@
 
 ## Try the beta
 
-No signup required. [Check your setup](COMPATIBILITY.md) before installing. [What changed in 0.4.97](CHANGELOG.md) · [Known issues](#known-issues)
+No signup required. [Check your setup](COMPATIBILITY.md) before installing. [What changed in 0.4.98](CHANGELOG.md) · [Known issues](#known-issues)
 
 - **New to Elet Media?** [Add the source in MGU Store](INSTALL.md#first-install). On a prepared system you can do this in the car, without a computer or USB drive.
 - **Already installed?** [Check for updates in the app](INSTALL.md#already-installed). Keep your existing Store source.
 - **Ready to play?** [Check sound and picture](INSTALL.md#first-minute-in-the-app) with the 96-second timer. No video account needed.
 - **Finished a test?** [Send a private result](INSTALL.md#send-a-private-result) in English or Russian. A successful test helps too.
 
-**Connection help** · [English](CONNECTION.md#english) · [На русском](CONNECTION.md#ru). Direct is the default. A VLESS profile is optional.
+**Connection help** · [English](CONNECTION.md#english) · [На русском](CONNECTION.md#ru). Direct is the default. [If a pairing page won’t open](CONNECTION.md#alternate-qr-code), try the alternate QR in 0.4.98.
 
 ## FAQ
 
@@ -60,12 +60,12 @@ In a 0.4.94 emulator check, Home showed **01:05** and playback resumed at **01:0
 
 ## Compatibility at a glance
 
-The only vehicle I’ve tested personally is a BMW X7. **0.4.97 is awaiting its first in-car check.**
+The only vehicle I’ve tested personally is a BMW X7. **0.4.98 is awaiting its first in-car check.**
 
 | System | What we know |
 | --- | --- |
 | **BMW X7 · iDrive 7** | [0.4.87–0.4.89](COMPATIBILITY.md#vehicle-tests) · Search, controller navigation, updates and short playback sessions on one car. |
-| **iDrive 7 test profiles** | [0.4.97](COMPATIBILITY.md#test-results-for-0497) · Store packages and update plans checked. Connection tips tested with simulated failures. |
+| **iDrive 7 test profiles** | [0.4.98](COMPATIBILITY.md#test-results-for-0498) · Store and signed update checks passed on the bench, including the backup download route. |
 | **Other BMW models with iDrive 7** | No published results yet. [Share your experience](#share-feedback). |
 | **iDrive 8, 8.5 and 9** | Outside this beta. |
 
@@ -113,9 +113,11 @@ Open **Downloads** on Home to find videos you saved for offline viewing. Downloa
 
 ![Home screen with the resume slider and three sample videos](assets/home-en.png)
 
-**Settings → Privacy** · Diagnostics, usage statistics and monthly installation counts are optional. [What still happens when sharing is off](PRIVACY.md#what-still-happens-with-sharing-off)
+**Settings → Privacy** · In 0.4.98, choosing usage statistics on first launch includes search outcomes. [Turn off search counts separately](PRIVACY.md#search-statistics). [What still happens when sharing is off](PRIVACY.md#what-still-happens-with-sharing-off)
 
-![Three optional reporting switches turned off in the privacy settings](assets/privacy-en.png)
+*Earlier layout in 0.4.94, before search statistics were added.*
+
+![Three optional reporting switches turned off in the 0.4.94 privacy settings](assets/privacy-en.png)
 
 </details>
 
