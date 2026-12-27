@@ -2,7 +2,7 @@
 
 [Overview](README.md) · [Compatibility](COMPATIBILITY.md) · [Setup](INSTALL.md) · [Roadmap](ROADMAP.md) · [GitHub Releases](https://github.com/elet-ai-lab/elet-media/releases)
 
-The open beta is available without signup. GitHub release archives contain these guides, demo media and the published playback components. Use MGU Store to install the app. The screenshots and edited slider demo show the 0.4.94 emulator with the built-in coastal background enabled.
+The open beta is available without signup. GitHub’s automatic source archives contain these guides, demo media and the published playback components. The separate .tgz files are packages for [MGU Store](INSTALL.md#github-releases). Use MGU Store to install the app. The screenshots and edited slider demo show the 0.4.94 emulator with the built-in coastal background enabled.
 
 ## 0.4.100 · Store and in-app update · 27 December 2026
 

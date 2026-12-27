@@ -25,7 +25,7 @@ On a [prepared iDrive 7](COMPATIBILITY.md), you can install directly in the car 
 **Already have Elet Media or an Elet source?** Keep it. The original long address and the backup source still work. Do not add the short address as a second source. If the app is installed, [update in the app](#already-installed). If only the source is present, refresh it and continue at step 3.
 
 1. For a new setup, open **MGU Store → Sources → Add source**.
-2. Enter the address below once. If the field already shows `https://`, type only `elet.ai/7`. Check the full address before confirming.
+2. Choose **one** source. If you came from the GitHub listing, follow [GitHub Releases](#github-releases) instead of entering the address below. Otherwise, enter the short address once. If the field already shows `https://`, type only `elet.ai/7`. Check the full address before confirming.
 
 ```text
 https://elet.ai/7
@@ -41,6 +41,12 @@ The short address returns the Store catalog directly. Seeing JSON in a browser i
 If the primary source is unreachable, ask for help before changing sources. Do not keep two Elet sources active together.
 
 Keep the network connected while the queue runs. After it finishes, wait for the next normal head unit startup. Check that **Settings → About** shows the version you selected before [testing playback](#first-minute-in-the-app).
+
+### GitHub Releases
+
+For a **first install with no Elet source**, select GitHub in MGU Store and enter `elet-ai-lab/elet-media`. Choose **Releases**. Skip the branch and tag options. Return to [step 3](#first-install) to refresh and install. The Store reads the catalog, checks the packages and queues dependencies. You do not need to download the ZIP, individual packages or JSON file yourself.
+
+If an Elet source is already saved, keep it. If the catalog is unavailable or entries appear twice, stop and [ask for help](#if-setup-stops).
 
 ## Already installed
 

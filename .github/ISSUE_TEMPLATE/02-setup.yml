@@ -30,6 +30,18 @@ body:
         - "Other or unknown"
     validations:
       required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: How did you start?
+      description: "Choose the original route if you remember it. Do not paste a URL."
+      options:
+        - "Store — Elet address"
+        - "Store — GitHub Releases"
+        - "Update inside Elet Media"
+        - "Other or unknown"
+    validations:
+      required: false
   - type: textarea
     id: observed
     attributes:

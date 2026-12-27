@@ -6,7 +6,7 @@
 
 **One watch history for your BMW.** Slide right to resume. Browse earlier videos by touch or with the iDrive controller. [Preview the experimental search](#one-search-three-sources) across HDRezka, VK Video and YouTube.
 
-**[Open beta 0.4.100](https://github.com/elet-ai-lab/elet-media/releases)** · English and Russian · Prepared BMW iDrive 7 with MGU Store · **Parked in P only**
+**[Open beta 0.4.100](https://github.com/elet-ai-lab/elet-media/releases/tag/v0.4.100)** · English and Russian · Prepared BMW iDrive 7 with MGU Store · **Parked in P only**
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/home-en.png">
@@ -40,7 +40,7 @@ Playback requires the car to be parked in P. If a normal vehicle function is aff
 <details>
 <summary><strong>Which address goes where?</strong></summary>
 
-- **First install** · Use `https://elet.ai/7` only as the [Store source](INSTALL.md#first-install). It opens a catalog in a browser. It is separate from phone pairing and video links. GitHub’s ZIP and the repository name cannot install the app.
+- **First install** · Use `https://elet.ai/7` only as the [Store source](INSTALL.md#first-install). It opens a catalog in a browser. It is separate from phone pairing and video links. If you came from an app catalog, [choose GitHub → Releases](INSTALL.md#github-releases) instead of the short address. Use one source only. The ZIP is for developers.
 - **Update** · Open **Settings → Support → App update** in Elet Media. No address to enter.
 - **Test videos** · Open [Saved links](INSTALL.md#first-minute-in-the-app) in Elet Media. The app supplies `https://` for you. The timer has sound. [The ferry](INSTALL.md#try-the-ferry) is silent.
 
