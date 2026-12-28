@@ -10,6 +10,7 @@ from core import candidate, digest, require, version
 from docs import HOME, overview
 from github import GitHub, REPO
 from origins import confirm
+from renewal import mirror
 from publish import origins
 from publish import CANON, ID7, MAIN, MIN, render, sync, tag_of
 
@@ -44,18 +45,21 @@ def main(mode):
                 and os.environ.get('GITHUB_REF') == 'refs/heads/main'
                 and os.environ.get('GITHUB_EVENT_NAME') in ('schedule','repository_dispatch','workflow_dispatch'),
                 'only the main workflow can synchronize')
+    write = mode == 'publish'
+    require(not write or enabled, 'publisher disabled')
+    client = GitHub(write)
+    renewed = mirror(client, write=write)
+    if mode == 'check':
+        require(not renewed, 'pending signed renewal')
     if mode == 'inspect':
-        changed = needs_update(GitHub())
-        if changed:
+        if renewed or needs_update(client):
             require(enabled, 'publisher disabled for handover')
             with open(os.environ['GITHUB_OUTPUT'],'a') as out:
                 print('publish=true',file=out)
             print('A release change or recovery requires reconciliation.')
             return
-    write = mode == 'publish'
-    require(not write or enabled, 'publisher disabled')
     with tempfile.TemporaryDirectory() as state:
-        result = sync(GitHub(write), Path(state), apply=write, full=(mode=='check'))
+        result = sync(client, Path(state), apply=write and not renewed, full=(mode=='check'))
     print('ID7',result['version'],result['status'],'main',result['main'],'id7',result['id7'],
           'catalog SHA-256',result['catalog'])
     if mode=='check':

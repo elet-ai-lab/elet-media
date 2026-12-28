@@ -22,3 +22,9 @@ python3 -IB .github/release/run.py check
 ```
 
 The first command is offline. The second downloads the full set of packages for verification. Both are read-only.
+
+## Signed mirror renewal
+
+A release publisher authorizes future signature windows separately for each approved version. The scheduled job checks the signed metadata against a read-only HTTPS relay. A renewal can advance only the timestamps and signature of `ota.json` on the ID7 branch. The current Store catalog, release assets and signed payload must agree. The job checks the proposed commit and current branch tips before a fast-forward update. A renewal leaves release tags and packages unchanged.
+
+If a check reports an overdue renewal, verify the upstream timer and remaining authorization windows before the current signature expires. For a changed release, finish publishing the matching ID7 files and verify both origins before confirming. Never edit signed metadata by hand.

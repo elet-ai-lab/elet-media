@@ -111,11 +111,14 @@ class GitHub:
     def rename(self, asset, name):
         return self.api('releases/assets/'+check_id(asset['id']),'PATCH',{'name':name})
 
-    def commit(self, parent, changes, tag):
+    def commit(self, parent, changes, tag, *, renewal=False):
+        if renewal:
+            require(set(changes)=={'ota.json'}, 'mirror files')
         tree=self.api('git/commits/'+parent)['tree']['sha']
         files=[dict(path=k,mode='100644',type='blob',content=v) for k,v in changes.items()]
         result=self.api('git/trees','POST',dict(base_tree=tree,tree=files))
-        data=dict(message='Document Elet Media '+tag+' for iDrive 7',tree=result['sha'],parents=[parent],
+        message = 'Renew signed ID7 metadata for '+tag if renewal else 'Document Elet Media '+tag+' for iDrive 7'
+        data=dict(message=message,tree=result['sha'],parents=[parent],
                   author={'name':'Elet Media','email':'elet-ai-lab@users.noreply.github.com'},
                   committer={'name':'Elet Media','email':'elet-ai-lab@users.noreply.github.com'})
         return self.api('git/commits','POST',data)['sha']
@@ -124,10 +127,10 @@ class GitHub:
         row=self.api('commits/'+target)
         require([p['sha'] for p in row['parents']]==[parent] and
                 {f['filename'] for f in row['files']}==set(changes) and
-                all(f['status']=='modified' for f in row['files']), 'unexpected documentation diff')
+                all(f['status']=='modified' for f in row['files']), 'unexpected commit diff')
         for f in row['files']:
             b=changes[f['filename']].encode()
-            require(hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==f['sha'],'documentation content')
+            require(hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==f['sha'],'commit content')
 
     def advance(self, sha):
         self.api('git/refs/heads/main','PATCH',{'sha':sha,'force':False})
