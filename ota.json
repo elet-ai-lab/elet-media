@@ -4,7 +4,7 @@
     {
       "id": "rezka_touch",
       "title": "Elet Media",
-      "version": "0.4.101",
+      "version": "0.4.102",
       "kind": "app",
       "mguHmi": [
         "ID7"
@@ -18,10 +18,10 @@
         "rezka-vk-guest": "0.2.3"
       },
       "artifact": {
-        "name": "rezka_touch@0.4.101.tgz",
-        "size": 8057070,
-        "sha256": "4a3babce73cdfa880edd62771a9a92ccf838feb397c541b6827e82ea4f1d33fd",
-        "url": "rezka_touch@0.4.101.tgz"
+        "name": "rezka_touch@0.4.102.tgz",
+        "size": 8058369,
+        "sha256": "cfecb14b8085894f6ed02a4435b205c6336ec2deb5116ea512e52e3d78b4bcef",
+        "url": "rezka_touch@0.4.102.tgz"
       },
       "description": "Media library and video player for BMW iDrive 7."
     }
@@ -58,16 +58,16 @@
   },
   "notes": {
     "ru": [
-      "Для установки требуется меньше места в квоте приложений BMW.",
-      "Кэш подстраивается под свободное место. В режиме «В дорогу» до 640 МиБ."
+      "Для установки достаточно 384 МиБ из лимита приложений BMW.",
+      "Временный кэш видео использует свободное место на диске видеослужбы."
     ],
     "en": [
-      "Installation uses less of the BMW app storage allowance.",
-      "Cache adapts to free space. Road trip mode allows up to 640 MiB."
+      "Installation now reserves 384 MiB of BMW app storage.",
+      "Video buffering adapts to free space on the video service drive."
     ]
   },
   "channel": "pilot",
-  "issued": 1798470965,
-  "expires": 1801062965,
-  "signature": "iu3jwBUjgSnREj7H60sXvVt2JweyQxVj/d/gunSseBAprohm0JTufOhipnJ9M+3yoh4B6/DuT/pkqqj0K0oTVcbrkgKOP30Zu30kigx5JnROg1LMvQPQY/mo2ii3Qje16H3AuLaFkgI+nw96ghaOnJL5J2UeZ2bVrkp7pjfkf9LAAY3rJRVqnDEYXv45OR+8AzxVC4tnl+BTaAO7+cLMe/DAUuMkrJD36ODjS9h1Is9Ya0zz3RG0YsjGO//BC9daRRQFl6UMl+MAVP6QhLVRI4KyBQcdM16FloPKiA7tWouxJTFfepTHrYok6hDDGeXx1yYTFZ5BhkmVCgl00EqBLnwCf2iRERTLSK0qFtbd1kRKEK5E4KltKhI/OAP8SRtRmjBvHy45mVbv6cmchBdDUuhBzWGBlPC9iGmUM5OuLxVcmpzbTSWNRjhJbW6c6U2iXRGYxGrp4UAMEvbOgCnxYwfcwNEChQPh8DyYPOa/US3W+yzP7C0I5pI2bbM+6xYO"
+  "issued": 1798501367,
+  "expires": 1801093367,
+  "signature": "RbPYcumX5K+i2t/0+A72FEt+qskKpQ/9az3UHTks0hCeUnIzrxk4RikPJzH02a3u0RenDlQzHe6QxA9lyQpL1FROMpFc4T3rzHhvLLA4JrMreKphpSVNTLwMnuu3N/MWbr/LAkOVC/rmwsZX6NQINJFWobGaenFz6pAfUfP2TLgG+QhzyOmW0zcTeBwiUnKkn3Qfw+TSqD362TUmVEAZHWsuYsbTSyofMp+RgZgghUEptJnTlEX8kjFqedQ8GKgi41F+lLhe3O2Q9CywdPAoLUqV+Qxidm7xtCz4js80UFL4KWL9H7DjNZl7CAlS/j2FOEfxkV9UGihUQvjTJpF3WBA4kodQNYvCI9TUi/QTcTm+dQzytFTGzR9WBs+u1oAFn/CGC7H81HOKyZSDmFxXtgAhVnCo54jQHaYVlrJjIbbjel59kOUssQ1dYA75CPMtjLLzwNw3Iy42Lq0pnm0FzYp0GqjJsBa6WQUerJLnpiTcrc1Hg6KpuZ1EY/zm+Ls6"
 }
