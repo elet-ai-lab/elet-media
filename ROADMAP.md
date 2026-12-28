@@ -2,7 +2,7 @@
 
 [Overview](README.md) · [Vehicle tests](COMPATIBILITY.md#vehicle-tests) · [Release notes](CHANGELOG.md) · [Send feedback](INSTALL.md#send-a-private-result)
 
-**Open beta 0.4.100** · 27 December 2026
+**Open beta 0.4.101** · [Release notes](CHANGELOG.md)
 
 [First installs](INSTALL.md#first-install) now use `https://elet.ai/7`. Keep your existing source for updates. [0.4.100](CHANGELOG.md) also adds a connection test for compatible profiles.
 

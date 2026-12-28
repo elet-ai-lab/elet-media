@@ -1,5 +1,7 @@
 # Credits and terms
 
+**Store 0.4.101** · The packaged video service and app socket adapter match the [published playback components](https://github.com/elet-ai-lab/elet-media/tree/v0.4.101/video-service). See the version-specific notices inside the packages.
+
 [Overview](README.md) · [Compatibility](COMPATIBILITY.md)
 
 The [video service 0.2.9, modified ytdec decoder and socket adapter for 0.4.94 through 0.4.100](video-service/README.md) have their own [license notice](video-service/LICENSING.md). The grant covers the listed source and corresponding packaged code. It does not extend to the rest of the app, brand, guides or artwork. [GitHub’s terms](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) allow viewing and forking a public repository on GitHub. All third-party terms remain in effect. The source tree contains no BMW SDK or streaming-provider footage. Release assets include Elet Media packages for MGU Store. Five additional dependencies are downloaded from their publishers. Each package retains its own terms.

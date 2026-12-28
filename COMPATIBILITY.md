@@ -7,7 +7,7 @@
 | Check | What to confirm |
 | --- | --- |
 | Head unit | iDrive 7 with MGU Store, the required SDK already present and the built-in Node runtime |
-| Installation tools | The 0.4.100 Store catalog lists MGU Updater 0.8.65 and mgu-deploy 0.8.34. Check these versions with your installer if unsure. |
+| Installation tools | Store 0.4.101 requires MGU Updater 0.8.65 and mgu-deploy 0.8.34 or newer. |
 | Network | A stable connection for MGU Store or the in-app updater, including access to the required download hosts |
 | Recovery | Enough space for the installation queue and a backup you or your installer can restore |
 
@@ -25,7 +25,7 @@ My BMW X7 is the only car I’ve tested so far. These are three checks on the **
 
 **Limits.** On 0.4.87, YouTube was slow to resume after pausing. The car stayed connected during the saved-video check. On 0.4.89, timing differences appeared in the logs. The silent recording cannot establish lip sync.
 
-None of these runs covered a first installation on a clean system. **0.4.100 is still awaiting vehicle verification.**
+None of these runs covered a first installation on a clean system. **Only the builds listed in the vehicle table have been checked in the car.**
 
 ### Help extend the table
 
@@ -111,6 +111,6 @@ Vehicle checks are still pending for both installation routes. We need to confir
 - **Emulator.** Interface checks include 1280 × 480 and 1920 × 720 layouts. The images here show the 1920 × 720 emulator. Screen size alone does not establish hardware support.
 - **Store test.** On 26 December, an isolated iDrive 7 test profile fetched the live Store catalog and installed all nine components for 0.4.93. All nine versions matched on readback. Five services were waiting for the next normal startup.
 
-The earlier vehicle and emulator results apply only to the versions and setups listed above. Vehicle compatibility for 0.4.100 is still being checked.
+The earlier vehicle and emulator results apply only to the versions and setups listed above. See the vehicle table for tested builds.
 
 Use video only while parked in P. If a normal vehicle function is affected, stop using the app and [report it privately](SECURITY.md).

@@ -6,7 +6,7 @@
 
 **One watch history for your BMW.** Slide right to resume. Browse earlier videos by touch or with the iDrive controller. [Preview the experimental search](#one-search-three-sources) across HDRezka, VK Video and YouTube.
 
-**[Open beta 0.4.100](https://github.com/elet-ai-lab/elet-media/releases/tag/v0.4.100)** · English and Russian · Prepared BMW iDrive 7 with MGU Store · **Parked in P only**
+**[Open beta 0.4.101](https://github.com/elet-ai-lab/elet-media/releases/tag/v0.4.101)** · English and Russian · Prepared BMW iDrive 7 with MGU Store · **Parked in P only**
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/home-en.png">
@@ -17,7 +17,7 @@
 
 ## Try the beta
 
-No signup required. [Check your setup](COMPATIBILITY.md) before installing. [What changed in 0.4.100](CHANGELOG.md) · [Known issues](#known-issues)
+No signup required. [Check your setup](COMPATIBILITY.md) before installing. [What changed in 0.4.101](CHANGELOG.md) · [Known issues](#known-issues)
 
 - **First install** · In [MGU Store → Sources → Add source](INSTALL.md#first-install), enter `https://elet.ai/7`. If `https://` is already there, type only `elet.ai/7`.
 - **Already installed?** [Check for updates in the app](INSTALL.md#already-installed). Keep your current Store source. Do not add a second one.
@@ -62,7 +62,7 @@ In a 0.4.94 emulator check, Home showed **01:05** and playback resumed at **01:0
 
 ## Compatibility at a glance
 
-The only vehicle I’ve tested personally is a BMW X7. **0.4.100 is awaiting its first in-car check.**
+The only vehicle I’ve tested personally is a BMW X7. **[Check the tested versions](COMPATIBILITY.md) before installing.**
 
 | System | What we know |
 | --- | --- |

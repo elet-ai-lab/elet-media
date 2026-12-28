@@ -57,6 +57,20 @@ If an Elet source is already saved, keep it. If the catalog is unavailable or en
 
 ## Download sizes
 
+<!-- elet-release-sync -->
+**Store 0.4.101** · All nine packages total 271,753,566 bytes. The app alone is 8,057,070 bytes. Your update plan depends on what is already installed.
+
+App SHA-256
+
+```text
+4a3babce73cdfa880edd62771a9a92ccf838feb397c541b6827e82ea4f1d33fd
+```
+
+[Playback sources](https://github.com/elet-ai-lab/elet-media/tree/v0.4.101/video-service) · [Notices](NOTICE.md#finding-the-source-materials)
+<!-- /elet-release-sync -->
+
+### Earlier test results
+
 **0.4.100 · verified on 27 December 2026.** These figures apply to the tested installations below. Earlier versions may need additional components. Use the plan shown on your system.
 
 | Tested path to 0.4.100 | MB |

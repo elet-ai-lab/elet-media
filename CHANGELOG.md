@@ -4,6 +4,13 @@
 
 The open beta is available without signup. GitHub’s automatic source archives contain these guides, demo media and the published playback components. The separate .tgz files are packages for [MGU Store](INSTALL.md#github-releases). Use MGU Store to install the app. The screenshots and edited slider demo show the 0.4.94 emulator with the built-in coastal background enabled.
 
+## 0.4.101 · Store and in-app update
+
+- Installation uses less of the BMW app storage allowance.
+- Cache adapts to free space. Road trip mode allows up to 640 MiB.
+
+[Release and packages](https://github.com/elet-ai-lab/elet-media/releases/tag/v0.4.101) · [Setup](INSTALL.md#first-install)
+
 ## 0.4.100 · Store and in-app update · 27 December 2026
 
 - **First install** · Use `https://elet.ai/7` in [MGU Store](INSTALL.md#first-install). If the field includes `https://`, enter only `elet.ai/7`. Existing users should [update in the app](INSTALL.md#already-installed) and keep their current source.
