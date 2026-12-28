@@ -4,7 +4,7 @@
     {
       "id": "rezka_touch",
       "title": "Elet Media",
-      "version": "0.4.100",
+      "version": "0.4.101",
       "kind": "app",
       "mguHmi": [
         "ID7"
@@ -18,10 +18,10 @@
         "rezka-vk-guest": "0.2.3"
       },
       "artifact": {
-        "name": "rezka_touch@0.4.100.tgz",
-        "size": 8056866,
-        "sha256": "9dc8eded3c7a3ea006e81438fdcc1cd47e6a4d28e6e9353642be5a3dcd9fcb1d",
-        "url": "rezka_touch@0.4.100.tgz"
+        "name": "rezka_touch@0.4.101.tgz",
+        "size": 8057070,
+        "sha256": "4a3babce73cdfa880edd62771a9a92ccf838feb397c541b6827e82ea4f1d33fd",
+        "url": "rezka_touch@0.4.101.tgz"
       },
       "description": "Media library and video player for BMW iDrive 7."
     }
@@ -58,16 +58,16 @@
   },
   "notes": {
     "ru": [
-      "VLESS различает ошибки адреса сервера и запуска клиента.",
-      "Если QQ не работает, попробуйте Chrome и сохраните его после проверки."
+      "Для установки требуется меньше места в квоте приложений BMW.",
+      "Кэш подстраивается под свободное место. В режиме «В дорогу» до 640 МиБ."
     ],
     "en": [
-      "VLESS now distinguishes server lookup failures from client startup errors.",
-      "If QQ fails, try Chrome and save it after a successful test."
+      "Installation uses less of the BMW app storage allowance.",
+      "Cache adapts to free space. Road trip mode allows up to 640 MiB."
     ]
   },
   "channel": "pilot",
-  "issued": 1798373396,
-  "expires": 1800965396,
-  "signature": "tBWa9opneqhdsC6mApyRu98+9H0U5xptkxLG2T3/S/OddeeHRtbdGTpbnkAaf3oMda3wGpJFGuACo3Rmirw6CRn1QWvLqaecvDzFllqI9O4XunpanJBUiLXTBrfQfeCOF/GPVNfixyoruZjFoHyxhOnctwNZO50MyIfjWpIx4LyAm7iNKdVcUMAHoTRbHasGpGI0f5P1fwotF23wfJTjfK5yTxeQWFKV3w6kYRe5mRCcMt+68cXxN+H5vsBrGLklxrSr7jOSfhpE411aqhKVj8vxXLKAbImIcHVuXmY2EqGRwE5kluwTug9emCSVbJbBfpqmMmIsn2UJ4EufiLxmSHYO2g6QkvXsycNPUPNtCfGnULgyUY6hvbRngGaKG1TsPBMHX7i1MFr0FER3EnIpFsokG0r7vj6g3DTsTwVFuBU+eYEtZEWiP5A9mabhM3mOWaeskwdQFnO2q0RxqmLS46OPwpndJd0A0QnwllbP4kDfEfzZp3n0SjjeVjzUOl6l"
+  "issued": 1798470965,
+  "expires": 1801062965,
+  "signature": "iu3jwBUjgSnREj7H60sXvVt2JweyQxVj/d/gunSseBAprohm0JTufOhipnJ9M+3yoh4B6/DuT/pkqqj0K0oTVcbrkgKOP30Zu30kigx5JnROg1LMvQPQY/mo2ii3Qje16H3AuLaFkgI+nw96ghaOnJL5J2UeZ2bVrkp7pjfkf9LAAY3rJRVqnDEYXv45OR+8AzxVC4tnl+BTaAO7+cLMe/DAUuMkrJD36ODjS9h1Is9Ya0zz3RG0YsjGO//BC9daRRQFl6UMl+MAVP6QhLVRI4KyBQcdM16FloPKiA7tWouxJTFfepTHrYok6hDDGeXx1yYTFZ5BhkmVCgl00EqBLnwCf2iRERTLSK0qFtbd1kRKEK5E4KltKhI/OAP8SRtRmjBvHy45mVbv6cmchBdDUuhBzWGBlPC9iGmUM5OuLxVcmpzbTSWNRjhJbW6c6U2iXRGYxGrp4UAMEvbOgCnxYwfcwNEChQPh8DyYPOa/US3W+yzP7C0I5pI2bbM+6xYO"
 }

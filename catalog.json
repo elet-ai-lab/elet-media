@@ -4,7 +4,7 @@
     {
       "id": "rezka_touch",
       "title": "Elet Media",
-      "version": "0.4.100",
+      "version": "0.4.101",
       "kind": "app",
       "mguHmi": [
         "ID7"
@@ -22,10 +22,10 @@
         "elet-channel": "0.1.2"
       },
       "artifact": {
-        "name": "rezka_touch@0.4.100.tgz",
-        "url": "rezka_touch@0.4.100.tgz",
-        "sha256": "9dc8eded3c7a3ea006e81438fdcc1cd47e6a4d28e6e9353642be5a3dcd9fcb1d",
-        "size": 8056866
+        "name": "rezka_touch@0.4.101.tgz",
+        "url": "rezka_touch@0.4.101.tgz",
+        "sha256": "4a3babce73cdfa880edd62771a9a92ccf838feb397c541b6827e82ea4f1d33fd",
+        "size": 8057070
       },
       "description": "iDrive 7 only. Install in Park. Store includes all required services.",
       "texts": {
