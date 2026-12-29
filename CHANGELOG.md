@@ -4,6 +4,13 @@
 
 The open beta is available without signup. GitHub’s automatic source archives contain these guides, demo media and the published playback components. The separate .tgz files are packages for [MGU Store](INSTALL.md#github-releases). Use MGU Store to install the app. The screenshots and edited slider demo show the 0.4.94 emulator with the built-in coastal background enabled.
 
+## 0.4.102 · Store and in-app update
+
+- Installation now reserves 384 MiB of BMW app storage.
+- Video buffering adapts to free space on the video service drive.
+
+[Release and packages](https://github.com/elet-ai-lab/elet-media/releases/tag/v0.4.102) · [Setup](INSTALL.md#first-install)
+
 ## 0.4.101 · Store and in-app update
 
 - Installation uses less of the BMW app storage allowance.

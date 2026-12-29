@@ -7,7 +7,7 @@
 | Check | What to confirm |
 | --- | --- |
 | Head unit | iDrive 7 with MGU Store, the required SDK already present and the built-in Node runtime |
-| Installation tools | Store 0.4.101 requires MGU Updater 0.8.65 and mgu-deploy 0.8.34 or newer. |
+| Installation tools | Store 0.4.102 requires MGU Updater 0.8.65 and mgu-deploy 0.8.34 or newer. |
 | Network | A stable connection for MGU Store or the in-app updater, including access to the required download hosts |
 | Recovery | Enough space for the installation queue and a backup you or your installer can restore |
 
