@@ -8,6 +8,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from core import candidate, digest, require, version
 from docs import HOME, overview
+from audit import preflight
 from github import GitHub, REPO
 from origins import confirm
 from renewal import mirror
@@ -53,6 +54,10 @@ def main(mode):
         require(not renewed, 'pending signed renewal')
     if mode == 'inspect':
         if renewed or needs_update(client):
+            if not renewed:
+                refs = client.heads()
+                require(refs[MAIN]==os.environ['GITHUB_SHA'],'stale workflow revision')
+                preflight(client,refs,time.time())
             require(enabled, 'publisher disabled for handover')
             with open(os.environ['GITHUB_OUTPUT'],'a') as out:
                 print('publish=true',file=out)

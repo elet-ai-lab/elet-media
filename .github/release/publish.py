@@ -6,7 +6,8 @@ from pathlib import Path
 from urllib.parse import quote, urljoin
 from core import APP, LOCAL, PUBLIC, ROOT, candidate, compare, digest, parse, parts, require, signed, unique, verified, version
 from github import CAT, DOWNLOAD, fetch
-from docs import FILES, HOME, body, docs, overview
+from docs import FILES, HOME, body, overview
+from audit import prepare, validate
 from origins import verify_receipt
 
 STORE='https://elet-updates.elet.ai/store/id7/catalog.json'
@@ -206,7 +207,6 @@ def sync(gh,state,apply=False,full=False,clock=time.time,web=fetch):
             save(state/'phase.json',dump(dict(step=name,at=int(clock()))))
     if apply:
         phase('verify')
-        repair(gh,state)
     refs=gh.heads()
     head,main=refs[ID7],refs[MAIN]
     if apply and os.environ.get('GITHUB_ACTIONS')=='true':
@@ -230,16 +230,18 @@ def sync(gh,state,apply=False,full=False,clock=time.time,web=fetch):
     versions=[version(k[1:]) for k in set(rows)|{key[10:] for key in refs if key.startswith('refs/tags/')}
               if re.fullmatch(r'v\d+\.\d+\.\d+',k)]
     require(versions and max(versions)<=version(v),'newer release or tag exists')
+    files={f:gh.snapshot(main,f,262144).decode() for f in FILES}
+    public=overview(files['README.md'])
+    target_files=prepare(files,ota,doc,refs)
+    if apply:
+        require(gh.heads()==refs,'repository changed before recovery')
+        repair(gh,state)
     old=gh.read_asset(gh.index()[CANON])
     current=parse(old)
     require(render(current)==old,'unexpected active catalog format')
     previous=route(current,PUBLIC)
     changed=compare(previous,doc)
     require(changed or render(doc)==old,'same version mutation')
-    files={f:gh.snapshot(main,f,262144).decode() for f in FILES}
-    public=overview(files['README.md'])
-    require(version(public)<=version(v),'documentation ahead')
-    target_files=docs(files,ota,doc) if public!=v else None
     r=rows.get(tag)
     if r:
         asset_map(r,doc,not r['draft'])
@@ -333,8 +335,7 @@ def sync(gh,state,apply=False,full=False,clock=time.time,web=fetch):
     asset_map(after[tag],doc,True)
     for f,expected in files.items():
         require(gh.snapshot(main,f,262144)==expected.encode(),'public docs readback')
-    require(overview(files['README.md'])==v and '## '+v+' ·' in files['CHANGELOG.md']
-            and '**Open beta '+v+'**' in files['ROADMAP.md'] and parts(doc)[APP]['artifact']['sha256'] in files['INSTALL.md'],'doc drift')
+    validate(files,ota,doc,final)
     phase('complete')
     return dict(target=dest,status='published' if changed else 'current',version=v,main=main,id7=head,
                 catalog=digest(render(doc)),expires=ota['expires'])

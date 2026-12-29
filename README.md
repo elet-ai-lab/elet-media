@@ -6,7 +6,9 @@
 
 **One watch history for your BMW.** Slide right to resume. Browse earlier videos by touch or with the iDrive controller. [Preview the experimental search](#one-search-three-sources) across HDRezka, VK Video and YouTube.
 
-**[Open beta 0.4.102](https://github.com/elet-ai-lab/elet-media/releases/tag/v0.4.102)** · English and Russian · Prepared BMW iDrive 7 with MGU Store · **Parked in P only**
+[![ID7 release checks](https://github.com/elet-ai-lab/elet-media/actions/workflows/id7-releases.yml/badge.svg?branch=main)](https://github.com/elet-ai-lab/elet-media/actions/workflows/id7-releases.yml) · **[Open beta 0.4.102](https://github.com/elet-ai-lab/elet-media/releases/tag/v0.4.102)** · [Update status](#update-status)
+
+English and Russian · Prepared BMW iDrive 7 with MGU Store · **Parked in P only**
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/home-en.png">
@@ -27,6 +29,12 @@ No signup required. [Check your setup](COMPATIBILITY.md) before installing. [Wha
 **Quick start** · [English PDF](guides/Elet-Media-EN.pdf) · [Памятка на русском (PDF)](guides/Elet-Media-RU.pdf)
 
 **Connection help** · [English](CONNECTION.md#english) · [На русском](CONNECTION.md#ru). Direct is the default. [If a pairing page won’t open](CONNECTION.md#alternate-qr-code), try the alternate QR.
+
+## Update status
+
+The badge shows the latest GitHub check of the signed update, Store catalogs and release files. [View the check log](https://github.com/elet-ai-lab/elet-media/actions/workflows/id7-releases.yml) or [see what changed](CHANGELOG.md). In-car results are listed separately in [Compatibility](COMPATIBILITY.md#vehicle-tests).
+
+If a check fails, keep your current source and [check for updates in the app](INSTALL.md#already-installed). Stop if the app reports a signature or checksum error. [Get help](INSTALL.md#if-setup-stops).
 
 ## FAQ
 

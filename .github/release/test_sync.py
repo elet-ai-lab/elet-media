@@ -8,6 +8,7 @@ from unittest.mock import patch, Mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from core import digest
+from test_docs import TestDocumentation
 from renewal import check_window, DAY, mirror, ID7, MAIN
 from publish import BASE, CANON, repair, render, origins, RU, OTA, STORE, SHORT, RELAY, PUBLIC, route, dump
 from origins import receipt, verify_receipt, CONTEXT, PUBLISHER

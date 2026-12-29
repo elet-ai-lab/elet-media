@@ -4,7 +4,7 @@
 
 **Open beta 0.4.102** · [Release notes](CHANGELOG.md)
 
-[First installs](INSTALL.md#first-install) now use `https://elet.ai/7`. Keep your existing source for updates. [0.4.100](CHANGELOG.md) also adds a connection test for compatible profiles.
+[First install](INSTALL.md#first-install) · Choose one source in MGU Store. [Already installed?](INSTALL.md#already-installed) Keep your current source. [Check update status](README.md#update-status).
 
 ## Now · verify the beta
 

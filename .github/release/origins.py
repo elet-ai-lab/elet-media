@@ -1,7 +1,8 @@
 """Public ID7 publishing receipt for an edge challenge on a GitHub-hosted runner."""
 import re
 import time
-from core import candidate, compact, digest, require, signed
+from core import compact, digest, require, signed
+from audit import preflight
 from github import GitHub, fetch
 
 CONTEXT = 'elet-media/id7-origins'
@@ -43,22 +44,23 @@ def verify_receipt(client, head, doc, raw):
     print('Verified the publisher receipt at',sha,'for the signed release.')
 
 
-def confirm(check_live):
+def confirm(check_live, *, expected_refs=None):
     # This runs on the publishing host, after Store, OTA and both mirrors are live.
     client = GitHub(write=True)
     require(client.api_user()==PUBLISHER, 'unexpected publisher')
     ref = 'refs/heads/id7'
-    head = client.heads()[ref]
-    raw = client.snapshot(head,'ota.json')
-    doc = candidate(raw,client.snapshot(head,'catalog.json'),time.time())
+    refs = client.heads()
+    require(expected_refs is None or refs==expected_refs, 'release changed before confirmation')
+    head = refs[ref]
+    raw,doc = preflight(client,refs,time.time())
     check_live(doc,raw,fetch)
     sha = anchor(client,head)
     label = fingerprint(doc,raw)
     rows = client.api('commits/'+sha+'/statuses?per_page=30')
-    require(client.heads()[ref]==head, 'release changed during confirmation')
+    require(client.heads()==refs, 'release changed during confirmation')
     if not receipt(rows,label):
         client.api('statuses/'+sha,'POST',dict(state='success',context=CONTEXT,description=label))
     rows = client.api('commits/'+sha+'/statuses?per_page=30')
-    require(receipt(rows,label) and client.heads()[ref]==head, 'origin status readback')
+    require(receipt(rows,label) and client.heads()==refs, 'origin status readback')
     client.api('dispatches','POST',dict(event_type='id7-published'))
     print('Verified live catalogs and dispatched ID7 reconciliation at',sha)

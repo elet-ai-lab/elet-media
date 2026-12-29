@@ -4,13 +4,17 @@ The [ID7 releases workflow](https://github.com/elet-ai-lab/elet-media/actions/wo
 
 ## Maintainers
 
-Publish the packages to the ID7 branch before publishing both catalogs. Verify the Store and OTA endpoints. From a current checkout of main on the publishing host, run `python3 -IB .github/release/run.py confirm` with the authorized GitHub CLI account. It checks the live endpoints, records the verification on the Store commit and sends the `id7-published` event. The publisher checks the public URLs directly. Hosted runners read the same live OTA, Store and short URL responses through fixed HTTPS relay paths. They also check the independent Store mirror and read the publisher receipt through the authenticated GitHub API. A missing receipt, failed request or mismatch stops synchronization. The schedule provides a fallback. A manual run without the option verifies the existing release, including all nine downloads.
+Publish the packages to the ID7 branch before publishing both catalogs. Verify the Store and OTA endpoints. Use the publisher’s release command after the approved files reach all channels. It checks the approved bundle, verifies renewal coverage, records the verification on the Store commit and sends the `id7-published` event. The underlying `confirm` step alone does not enroll a release for renewal. The publisher checks the public URLs directly. Hosted runners read the same live OTA, Store and short URL responses through fixed HTTPS relay paths. They also check the independent Store mirror and read the publisher receipt through the authenticated GitHub API. A missing receipt, failed request or mismatch stops synchronization. The schedule provides a fallback. A manual run without the option verifies the existing release, including all nine downloads.
 
 The workflow only accepts a signed update and a matching Store catalog. It never signs an update or executes downloaded packages. It checks the playback sources before uploading the four Elet packages. Five external packages remain at their original publishers.
 
 The catalog release keeps one active `catalog.json`. A temporary upload is checked before the old file is renamed. Earlier catalogs remain as backups. A new runner can recover an interrupted rename by matching the backup to the pending asset ID. The two renames are separate operations and a read may need to be retried.
 
 A single job can publish. The presence of the reviewed `enabled` marker allows the write job to run. The job updates the beta, catalog and documentation while preserving prior version tags. If a dependency, public source or documentation check fails, review the mismatch before retrying. Do not move tags or create a competing release.
+
+## Documentation checks
+
+The [status badge](../../README.md#update-status) follows this workflow on main. The release check compares current version labels, notes, download sizes, app SHA-256, tool versions and source links with the signed release and the matching Store catalog. It checks links to local files, sections, issue forms and version tags. Dated test results keep their original version numbers. A proposed release is checked before staging the beta and verified again after publication.
 
 ## Local checks
 
