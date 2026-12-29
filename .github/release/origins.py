@@ -1,9 +1,8 @@
 """Public ID7 publishing receipt for an edge challenge on a GitHub-hosted runner."""
-import json
 import re
 import time
 from core import candidate, compact, digest, require, signed
-from github import GitHub, REPO, fetch
+from github import GitHub, fetch
 
 CONTEXT = 'elet-media/id7-origins'
 PUBLISHER = 7089491
@@ -35,10 +34,13 @@ def receipt(rows, expected):
 
 def verify_receipt(client, head, doc, raw):
     sha = anchor(client,head)
-    url = 'https://api.github.com/repos/'+REPO+'/commits/'+sha+'/statuses?per_page=30'
-    rows = json.loads(fetch(url,524288))
+    # Use the repository job token through gh, never a shared anonymous API quota.
+    try:
+        rows = client.api('commits/'+sha+'/statuses?per_page=30')
+    except RuntimeError as error:
+        raise RuntimeError('GitHub publisher status lookup failed at '+sha) from error
     require(receipt(rows,fingerprint(doc,raw)), 'missing verified origin status for this release')
-    print('Verified the publisher receipt at',sha,'for challenged origins.')
+    print('Verified the publisher receipt at',sha,'for the signed release.')
 
 
 def confirm(check_live):

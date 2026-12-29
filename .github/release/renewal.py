@@ -5,9 +5,9 @@ import time
 from core import candidate, compact, digest, parse, require, signed, version
 from github import fetch
 from origins import verify_receipt
-from publish import CANON, ID7, MAIN, MIN, asset_map, dump, origins, render, tag_of
+from publish import CANON, ID7, MAIN, MIN, OTA, RELAY, asset_map, dump, origins, render, tag_of
 
-RELAY = 'https://ru.elet.ai/id7/ota.json'
+OTA_READER = RELAY[OTA]
 FILE = 'ota.json'
 DAY = 86400
 
@@ -27,7 +27,7 @@ def mirror(client, write=False, web=fetch, clock=time.time):
         require(refs[MAIN]==os.environ['GITHUB_SHA'], 'stale workflow revision')
     old = client.snapshot(head,FILE)
     before = signed(old)
-    fresh = web(RELAY)
+    fresh = web(OTA_READER)
     now = clock()
     after = signed(fresh,now)
     require(fresh==dump(parse(fresh)), 'noncanonical renewal')
@@ -55,7 +55,7 @@ def mirror(client, write=False, web=fetch, clock=time.time):
     require(client.snapshot(target,FILE)==fresh and client.snapshot(target,CANON)==store,
             'proposed mirror readback')
     origins(doc,fresh,web,proof)
-    require(web(RELAY)==fresh, 'upstream changed')
+    require(web(OTA_READER)==fresh, 'upstream changed')
     check_window(before,after,clock())
     require(client.heads()==refs,'repository changed')
     client.api('git/refs/heads/id7','PATCH',{'sha':target,'force':False})

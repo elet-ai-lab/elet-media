@@ -13,6 +13,7 @@ STORE='https://elet-updates.elet.ai/store/id7/catalog.json'
 OTA='https://elet-updates.elet.ai/id7/catalog.json'
 SHORT='https://elet.ai/7'
 RU='https://ru.elet.ai/7'
+RELAY = {OTA: PUBLIC+'id7/ota.json', STORE: PUBLIC+'id7/store.json', SHORT: PUBLIC+'id7/short.json'}
 CANON='catalog.json'
 MAIN='refs/heads/main'
 ID7='refs/heads/id7'
@@ -60,22 +61,22 @@ def asset_ok(asset, data):
 
 
 def origins(doc, raw, get=fetch, proof=None):
-    blocked=[]
+    # The publisher checks client-facing URLs directly. Hosted jobs use the
+    # exact HTTPS readers plus an independent Store and the publisher receipt.
+    hosted = proof is not None
     for url,base in [(OTA,None),(STORE,''),(SHORT,urljoin(STORE,'.')),(RU,PUBLIC)]:
+        source = RELAY.get(url,url) if hosted else url
         try:
-            data=get(url)
+            data=get(source)
         except RuntimeError as error:
-            if not proof or url==RU or str(error)!='curl failed 22 HTTP 403':
-                raise
-            blocked.append(url)
-            continue
+            raise RuntimeError('Catalog read failed at '+source) from error
         if url==OTA:
-            require(data==raw,'live OTA differs')
+            require(data==raw,'live OTA differs at '+source)
         else:
-            require(parse(data)==route(doc,base),'Store does not match signed release at '+url)
-    if blocked:
-        print('HTTP 403 on', ', '.join(blocked))
+            require(parse(data)==route(doc,base),'Store does not match signed release at '+source)
+    if hosted:
         proof()
+        print('Verified live OTA, Store and /7 via HTTPS relay and independent Store.')
 
 
 def audit_app(raw, version_text, read_source):

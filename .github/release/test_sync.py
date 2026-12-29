@@ -1,4 +1,5 @@
 """Offline checks for a clean runner after an interrupted catalog switch."""
+import contextlib, io
 import sys
 import tempfile
 from pathlib import Path
@@ -8,8 +9,8 @@ from unittest.mock import patch, Mock
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from core import digest
 from renewal import check_window, DAY, mirror, ID7, MAIN
-from publish import BASE, CANON, repair, render, origins, RU, PUBLIC, route, dump
-from origins import receipt, CONTEXT, PUBLISHER
+from publish import BASE, CANON, repair, render, origins, RU, OTA, STORE, SHORT, RELAY, PUBLIC, route, dump
+from origins import receipt, verify_receipt, CONTEXT, PUBLISHER
 
 
 class Index:
@@ -61,22 +62,50 @@ class TestRecovery(TestCase):
             self.assertFalse(receipt([dict(good,**change),good],'verified'))
         self.assertFalse(receipt([],'verified'))
 
+    def live(self):
+        return {OTA:b'ota',STORE:dump(BASE),SHORT:dump(route(BASE,STORE.rsplit('/',1)[0]+'/')),
+                RU:dump(route(BASE,PUBLIC))}
+
     def test_origin_guard(self):
+        direct=self.live()
+        origins(BASE,b'ota',direct.__getitem__)
+        hosted={RELAY.get(k,k):v for k,v in direct.items()}
+        self.assertEqual(set(hosted),{RU, PUBLIC+'id7/ota.json', PUBLIC+'id7/store.json', PUBLIC+'id7/short.json'})
         calls=[]
-        def get(url):
-            if url==RU:
-                return dump(route(BASE,PUBLIC))
-            raise RuntimeError('curl failed 22 HTTP 403')
-        origins(BASE,b'ota',get,lambda:calls.append(1))
-        self.assertEqual(calls,[1])
-        with self.assertRaises(RuntimeError):
-            origins(BASE,b'ota',get)
-        with self.assertRaises(RuntimeError):
-            origins(BASE,b'ota',lambda url:get('all'),lambda:None)
-        with self.assertRaises(ValueError):
-            origins(BASE,b'ota',lambda url:b'bad',lambda:None)
-        with self.assertRaises(RuntimeError):
-            origins(BASE,b'ota',lambda url:(_ for _ in ()).throw(RuntimeError('HTTP 500')),lambda:None)
+        with contextlib.redirect_stdout(io.StringIO()):
+            origins(BASE,b'ota',lambda u:(calls.append(u),hosted[u])[1],lambda:calls.append('proof'))
+        self.assertEqual(calls,[RELAY[OTA],RELAY[STORE],RELAY[SHORT],RU,'proof'])
+        for data,proof in ((direct,None),(hosted,Mock())):
+            for endpoint in data:
+                for code in (403,500):
+                    def failed(url):
+                        if url==endpoint:
+                            raise RuntimeError('curl failed 22 HTTP '+str(code))
+                        return data[url]
+                    with self.assertRaisesRegex(RuntimeError,'Catalog read failed'):
+                        origins(BASE,b'ota',failed,proof)
+                with self.assertRaises(ValueError):
+                    origins(BASE,b'ota',{**data,endpoint:b'{}'}.__getitem__,proof)
+            if proof:
+                proof.assert_not_called()
+        with self.assertRaisesRegex(ValueError,'receipt refused'):
+            origins(BASE,b'ota',hosted.__getitem__,Mock(side_effect=ValueError('receipt refused')))
+
+    def test_status_uses_repository_api(self):
+        client=Mock()
+        sha='d'*40
+        good=dict(context=CONTEXT,state='success',creator={'id':PUBLISHER},description='verified')
+        with patch('origins.fingerprint',return_value='verified'), contextlib.redirect_stdout(io.StringIO()):
+            client.api.side_effect=[[{'sha':sha}],[good]]
+            verify_receipt(client,'a'*40,BASE,b'ota')
+            client.api.assert_called_with('commits/'+sha+'/statuses?per_page=30')
+            for invalid in [[],[dict(good,state='error'),good],[dict(good,creator={'id':0})]]:
+                client.api.side_effect=[[{'sha':sha}],invalid]
+                with self.assertRaises(ValueError):
+                    verify_receipt(client,'a'*40,BASE,b'ota')
+            client.api.side_effect=[[{'sha':sha}],RuntimeError('GitHub refused status')]
+            with self.assertRaisesRegex(RuntimeError,'publisher status lookup failed'):
+                verify_receipt(client,'a'*40,BASE,b'ota')
 
     def test_keep_existing(self):
         self.gh.entries[CANON]=33
@@ -101,6 +130,7 @@ class TestRenewal(TestCase):
         with self.assertRaises(ValueError):
             check_window(self.before,self.after,self.after['expires'])
 
+    @patch('sys.stdout',new=io.StringIO())
     def test_only_one_file(self):
         import os
         from renewal import FILE
