@@ -32,7 +32,7 @@ No signup required. [Check your setup](COMPATIBILITY.md) before installing. [Wha
 
 ## Update status
 
-The badge shows the latest GitHub check of the signed update, Store catalogs and release files. [View the check log](https://github.com/elet-ai-lab/elet-media/actions/workflows/id7-releases.yml) or [see what changed](CHANGELOG.md). In-car results are listed separately in [Compatibility](COMPATIBILITY.md#vehicle-tests).
+The badge shows the latest [release workflow result](https://github.com/elet-ai-lab/elet-media/actions/workflows/id7-releases.yml) on the main branch. A full check includes all nine downloads. Routine checks can finish without downloading the packages. See [release notes](CHANGELOG.md) and [in-car results](COMPATIBILITY.md#vehicle-tests).
 
 If a check fails, keep your current source and [check for updates in the app](INSTALL.md#already-installed). Stop if the app reports a signature or checksum error. [Get help](INSTALL.md#if-setup-stops).
 

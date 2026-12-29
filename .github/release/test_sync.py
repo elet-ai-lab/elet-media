@@ -108,6 +108,26 @@ class TestRecovery(TestCase):
             with self.assertRaisesRegex(RuntimeError,'publisher status lookup failed'):
                 verify_receipt(client,'a'*40,BASE,b'ota')
 
+    @patch('sys.stdout',new=io.StringIO())
+    def test_recover_before_pending_renewal(self):
+        import os, run
+        env = dict(GITHUB_ACTIONS='true', GH_TOKEN='fixture', GITHUB_REPOSITORY=run.REPO,
+                   GITHUB_EVENT_NAME='schedule', GITHUB_REF=MAIN, GITHUB_SHA='a'*40,
+                   GITHUB_OUTPUT=str(self.root/'output'))
+        self.gh.heads = lambda:{MAIN:'a'*40}
+        with patch.dict(os.environ,env), patch('run.GitHub',return_value=self.gh), \
+                patch('run.mirror') as mirror, patch('run.sync') as sync:
+            run.main('inspect')
+            mirror.assert_not_called()
+            self.assertEqual((self.root/'output').read_text(),'publish=true\n')
+            def pending(client,write):
+                self.assertIn(CANON,client.index())
+                return True
+            mirror.side_effect=pending
+            run.main('publish')
+            mirror.assert_called_once_with(self.gh,write=True)
+            self.assertFalse(sync.call_args.kwargs['apply'])
+
     def test_keep_existing(self):
         self.gh.entries[CANON]=33
         self.gh.payload[33]=b'current'

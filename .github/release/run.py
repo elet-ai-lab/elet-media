@@ -12,7 +12,7 @@ from audit import preflight
 from github import GitHub, REPO
 from origins import confirm
 from renewal import mirror
-from publish import origins
+from publish import origins, repair
 from publish import CANON, ID7, MAIN, MIN, render, sync, tag_of
 
 ENABLE = Path(__file__).with_name('enabled')
@@ -49,12 +49,19 @@ def main(mode):
     write = mode == 'publish'
     require(not write or enabled, 'publisher disabled')
     client = GitHub(write)
-    renewed = mirror(client, write=write)
+    missing = mode!='check' and CANON not in client.index()
+    if missing:
+        require(client.heads()[MAIN]==os.environ['GITHUB_SHA'],'stale recovery revision')
+        if write:
+            with tempfile.TemporaryDirectory() as state:
+                repair(client,Path(state))
+    # A missing catalog prevents the renewal guard from reading the active asset.
+    renewed = False if missing and not write else mirror(client, write=write)
     if mode == 'check':
         require(not renewed, 'pending signed renewal')
     if mode == 'inspect':
-        if renewed or needs_update(client):
-            if not renewed and CANON in client.index():
+        if missing or renewed or needs_update(client):
+            if not renewed and not missing:
                 refs = client.heads()
                 require(refs[MAIN]==os.environ['GITHUB_SHA'],'stale workflow revision')
                 preflight(client,refs,time.time())
