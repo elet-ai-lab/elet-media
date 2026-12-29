@@ -54,7 +54,7 @@ def main(mode):
         require(not renewed, 'pending signed renewal')
     if mode == 'inspect':
         if renewed or needs_update(client):
-            if not renewed:
+            if not renewed and CANON in client.index():
                 refs = client.heads()
                 require(refs[MAIN]==os.environ['GITHUB_SHA'],'stale workflow revision')
                 preflight(client,refs,time.time())

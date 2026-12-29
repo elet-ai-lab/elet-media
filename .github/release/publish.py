@@ -207,6 +207,8 @@ def sync(gh,state,apply=False,full=False,clock=time.time,web=fetch):
             save(state/'phase.json',dump(dict(step=name,at=int(clock()))))
     if apply:
         phase('verify')
+        # Restore an interrupted catalog switch even if a later document check fails.
+        repair(gh,state)
     refs=gh.heads()
     head,main=refs[ID7],refs[MAIN]
     if apply and os.environ.get('GITHUB_ACTIONS')=='true':
@@ -233,9 +235,6 @@ def sync(gh,state,apply=False,full=False,clock=time.time,web=fetch):
     files={f:gh.snapshot(main,f,262144).decode() for f in FILES}
     public=overview(files['README.md'])
     target_files=prepare(files,ota,doc,refs)
-    if apply:
-        require(gh.heads()==refs,'repository changed before recovery')
-        repair(gh,state)
     old=gh.read_asset(gh.index()[CANON])
     current=parse(old)
     require(render(current)==old,'unexpected active catalog format')
