@@ -1,6 +1,6 @@
 # Credits and terms
 
-**Store 0.4.102** · The packaged video service and app socket adapter match the [published playback components](https://github.com/elet-ai-lab/elet-media/tree/v0.4.102/video-service). See the version-specific notices inside the packages.
+**Store 0.4.103** · The packaged video service and app socket adapter match the [published playback components](https://github.com/elet-ai-lab/elet-media/tree/v0.4.103/video-service). See the version-specific notices inside the packages.
 
 [Overview](README.md) · [Compatibility](COMPATIBILITY.md)
 

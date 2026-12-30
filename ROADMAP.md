@@ -2,7 +2,7 @@
 
 [Overview](README.md) · [Vehicle tests](COMPATIBILITY.md#vehicle-tests) · [Release notes](CHANGELOG.md) · [Send feedback](INSTALL.md#send-a-private-result)
 
-**Open beta 0.4.102** · [Release notes](CHANGELOG.md)
+**Open beta 0.4.103** · [Release notes](CHANGELOG.md)
 
 [First install](INSTALL.md#first-install) · Choose one source in MGU Store. [Already installed?](INSTALL.md#already-installed) Keep your current source. [Check update status](README.md#update-status).
 

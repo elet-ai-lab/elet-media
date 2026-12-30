@@ -6,7 +6,7 @@
 
 **One watch history for your BMW.** Slide right to resume. Browse earlier videos by touch or with the iDrive controller. [Preview the experimental search](#one-search-three-sources) across HDRezka, VK Video and YouTube.
 
-[![ID7 release checks](https://github.com/elet-ai-lab/elet-media/actions/workflows/id7-releases.yml/badge.svg?branch=main)](https://github.com/elet-ai-lab/elet-media/actions/workflows/id7-releases.yml) · **[Open beta 0.4.102](https://github.com/elet-ai-lab/elet-media/releases/tag/v0.4.102)** · [Update status](#update-status)
+[![ID7 release checks](https://github.com/elet-ai-lab/elet-media/actions/workflows/id7-releases.yml/badge.svg?branch=main)](https://github.com/elet-ai-lab/elet-media/actions/workflows/id7-releases.yml) · **[Open beta 0.4.103](https://github.com/elet-ai-lab/elet-media/releases/tag/v0.4.103)** · [Update status](#update-status)
 
 English and Russian · Prepared BMW iDrive 7 with MGU Store · **Parked in P only**
 
@@ -19,7 +19,7 @@ English and Russian · Prepared BMW iDrive 7 with MGU Store · **Parked in P onl
 
 ## Try the beta
 
-No signup required. [Check your setup](COMPATIBILITY.md) before installing. [What changed in 0.4.102](CHANGELOG.md) · [Known issues](#known-issues)
+No signup required. [Check your setup](COMPATIBILITY.md) before installing. [What changed in 0.4.103](CHANGELOG.md) · [Known issues](#known-issues)
 
 - **First install** · In [MGU Store → Sources → Add source](INSTALL.md#first-install), enter `https://elet.ai/7`. If `https://` is already there, type only `elet.ai/7`.
 - **Already installed?** [Check for updates in the app](INSTALL.md#already-installed). Keep your current Store source. Do not add a second one.
