@@ -4,7 +4,7 @@
     {
       "id": "rezka_touch",
       "title": "Elet Media",
-      "version": "0.4.102",
+      "version": "0.4.103",
       "kind": "app",
       "mguHmi": [
         "ID7"
@@ -18,10 +18,10 @@
         "rezka-vk-guest": "0.2.3"
       },
       "artifact": {
-        "name": "rezka_touch@0.4.102.tgz",
-        "size": 8058369,
-        "sha256": "cfecb14b8085894f6ed02a4435b205c6336ec2deb5116ea512e52e3d78b4bcef",
-        "url": "rezka_touch@0.4.102.tgz"
+        "name": "rezka_touch@0.4.103.tgz",
+        "size": 8062715,
+        "sha256": "ff0c7f6cfc0c1ba1c42707a57001a213db417bf147d850ef30e3fdba2cb9aaa2",
+        "url": "rezka_touch@0.4.103.tgz"
       },
       "description": "Media library and video player for BMW iDrive 7."
     }
@@ -58,16 +58,16 @@
   },
   "notes": {
     "ru": [
-      "Для установки достаточно 384 МиБ из лимита приложений BMW.",
-      "Временный кэш видео использует свободное место на диске видеослужбы."
+      "В «Поддержке» сохраняется отчёт о последнем сбое или прерывании.",
+      "При обновлении видно, где возникла задержка. Улучшена остановка звука."
     ],
     "en": [
-      "Installation now reserves 384 MiB of BMW app storage.",
-      "Video buffering adapts to free space on the video service drive."
+      "Support keeps the latest crash and interruption reports on this device.",
+      "Updates show which step timed out. Improved audio cleanup after a restart."
     ]
   },
   "channel": "pilot",
-  "issued": 1798501367,
-  "expires": 1801093367,
-  "signature": "RbPYcumX5K+i2t/0+A72FEt+qskKpQ/9az3UHTks0hCeUnIzrxk4RikPJzH02a3u0RenDlQzHe6QxA9lyQpL1FROMpFc4T3rzHhvLLA4JrMreKphpSVNTLwMnuu3N/MWbr/LAkOVC/rmwsZX6NQINJFWobGaenFz6pAfUfP2TLgG+QhzyOmW0zcTeBwiUnKkn3Qfw+TSqD362TUmVEAZHWsuYsbTSyofMp+RgZgghUEptJnTlEX8kjFqedQ8GKgi41F+lLhe3O2Q9CywdPAoLUqV+Qxidm7xtCz4js80UFL4KWL9H7DjNZl7CAlS/j2FOEfxkV9UGihUQvjTJpF3WBA4kodQNYvCI9TUi/QTcTm+dQzytFTGzR9WBs+u1oAFn/CGC7H81HOKyZSDmFxXtgAhVnCo54jQHaYVlrJjIbbjel59kOUssQ1dYA75CPMtjLLzwNw3Iy42Lq0pnm0FzYp0GqjJsBa6WQUerJLnpiTcrc1Hg6KpuZ1EY/zm+Ls6"
+  "issued": 1798652414,
+  "expires": 1801244414,
+  "signature": "gY9mw6mPsq/olGxFPN/Z97hwL7/1lkehf8JOrLdG53eyPo4qkbEUp/zOeEedy6xV+BybcK+5eUVtC+LChC6fQctI0foVVU9SjBJk53+Ht9EUr2ZcqfDXBwGtYeNmOtnc5CZsuQW39kbbr5/TJkGzDSPuNn+RsWkNHIMGhtqEm41/bFrcZU6kBOYlKc5m2GSlQFJfcIMjX/aVfOQaZ10FE+gZk4rcdvKZ40jxKkpCR0ssv52kaV06dSI3rr4jc12OINYnzZ1MtPxzKjgVn57NKEEWNipDG81AdFdyQAJhJcQB5t1xSprxmZx89uOCzLmYN1dWazcswTbi2EVA8poPHcsXBtQMq1FOc2gVQ/Ml2N5YkH9AMAUfz53FHNfifFBlAvL1ZC+UkQ8xmeznP+AwbTl6qn19j/iMM7avCvdqjgA8Z8U3laDcugBDtKDKWKJunRN6isvjAnQcOsjL4iuKtCmHbmMTUNfwkPKZBgLz7e4jvFIuULXijoWZvyAT4Cio"
 }
