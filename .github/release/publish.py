@@ -74,7 +74,12 @@ def origins(doc, raw, get=fetch, proof=None):
         if url==OTA:
             require(data==raw,'live OTA differs at '+source)
         else:
-            require(parse(data)==route(doc,base),'Store does not match signed release at '+source)
+            # Existing sources can switch to the exact GitHub catalog after
+            # all versioned assets are live. RU remains an independent mirror.
+            expected = route(doc,base)
+            if url in (STORE,SHORT) and data == render(doc):
+                continue
+            require(parse(data)==expected,'Store does not match signed release at '+source)
     if hosted:
         proof()
         print('Verified live OTA, Store and /7 via HTTPS relay and independent Store.')

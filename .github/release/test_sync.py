@@ -67,6 +67,25 @@ class TestRecovery(TestCase):
         return {OTA:b'ota',STORE:dump(BASE),SHORT:dump(route(BASE,STORE.rsplit('/',1)[0]+'/')),
                 RU:dump(route(BASE,PUBLIC))}
 
+    def test_github_download_routes(self):
+        direct=self.live()
+        approved=render(BASE)
+        for selected in ((SHORT,), (STORE,), (SHORT,STORE)):
+            deployed={**direct, **{key:approved for key in selected}}
+            origins(BASE,b'ota',deployed.__getitem__)
+            relay={RELAY.get(k,k):v for k,v in deployed.items()}
+            proof=Mock()
+            origins(BASE,b'ota',relay.__getitem__,proof)
+            proof.assert_called_once_with()
+        wrong=approved.replace(b'/releases/download/',b'/other/download/')
+        self.assertNotEqual(wrong,approved)
+        for key in (SHORT,STORE,RU):
+            for bad in (wrong,approved.replace(b'github.com/',b'github.com.example/')):
+                with self.assertRaises(ValueError):
+                    origins(BASE,b'ota',{**direct,key:bad}.__getitem__)
+        with self.assertRaises(ValueError):
+            origins(BASE,b'ota',{**direct,RU:approved}.__getitem__)
+
     def test_origin_guard(self):
         direct=self.live()
         origins(BASE,b'ota',direct.__getitem__)
