@@ -1,0 +1,236 @@
+{
+  "schema": 2,
+  "components": [
+    {
+      "id": "rezka_touch",
+      "title": "Elet Media",
+      "version": "0.4.104",
+      "kind": "app",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "mgu-deploy": "0.8.34",
+        "mgu-updater": "0.8.65",
+        "mgu-render": "0.6.29",
+        "mgu-uplink": "0.7.20",
+        "mgu-python": "1.0.3",
+        "mgu-browser-engine": "0.1.0",
+        "jap-node22": "22.23.4",
+        "rezka-video-d": "0.2.9",
+        "rezka-vk-guest": "0.2.9",
+        "elet-channel": "0.1.2",
+        "rezka-yt-audio": "0.1.2"
+      },
+      "artifact": {
+        "name": "rezka_touch@0.4.104.tgz",
+        "size": 8074948,
+        "sha256": "cc1ae9ea5cf43d10049cdcd78e69023dd7baecb1b4e679578495124a2d82c8d4",
+        "url": "rezka_touch@0.4.104.tgz"
+      }
+    },
+    {
+      "id": "mgu-render",
+      "kind": "tool",
+      "version": "0.6.29",
+      "title": "MGU Renderer",
+      "texts": {
+        "ru": {
+          "title": "MGU Renderer"
+        }
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "optional": true,
+      "artifact": {
+        "name": "mgu-render@0.6.29.tgz",
+        "url": "https://github.com/robertnisipeanu/mgu-store/releases/download/mgu-render%400.6.29/mgu-render%400.6.29.tgz",
+        "sha256": "f14045fe717f2969723e8562451d74fab07e93a6233cdc149eaf94aef9c44f0a",
+        "size": 106652
+      },
+      "mguProvides": "renderer"
+    },
+    {
+      "id": "mgu-uplink",
+      "kind": "tool",
+      "version": "0.7.20",
+      "title": "MGU Uplink",
+      "texts": {
+        "ru": {
+          "title": "MGU Uplink"
+        }
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "optional": true,
+      "artifact": {
+        "name": "mgu-uplink@0.7.20.tgz",
+        "url": "https://github.com/robertnisipeanu/mgu-store/releases/download/mgu-uplink%400.7.20/mgu-uplink%400.7.20.tgz",
+        "sha256": "0ab6292aa1dded4e4e9bd4a6b4def3d79613b3396c34d5457e7812c08770e72f",
+        "size": 3544182
+      }
+    },
+    {
+      "id": "mgu-python",
+      "kind": "tool",
+      "version": "1.0.3",
+      "title": "Python",
+      "texts": {
+        "ru": {
+          "title": "Python"
+        }
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "optional": true,
+      "artifact": {
+        "name": "mgu-python@1.0.3.tgz",
+        "url": "https://github.com/robertnisipeanu/mgu-store/releases/download/mgu-python%401.0.3/mgu-python%401.0.3.tgz",
+        "sha256": "98ce27bcee265ba6846446ad7867193fbdc9e0447195dbf22bcfaabf7e2f2533",
+        "size": 14441404
+      }
+    },
+    {
+      "id": "mgu-browser-engine",
+      "kind": "tool",
+      "version": "0.1.0",
+      "title": "Chromium engine",
+      "texts": {
+        "ru": {
+          "title": "Движок Chromium"
+        }
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "mgu-deploy": "0.7.17"
+      },
+      "optional": true,
+      "artifact": {
+        "name": "mgu-browser-engine@0.1.0.tgz",
+        "url": "https://github.com/pllanaio/mgu-browser/releases/download/v0.10.0/mgu-browser-engine%400.1.0.tgz",
+        "sha256": "0b6a73c964354214262d01f2d9bec2d0ab253cac8d27de04708912e804ef0874",
+        "size": 181048639
+      }
+    },
+    {
+      "id": "jap-node22",
+      "kind": "tool",
+      "version": "22.23.4",
+      "title": "Node.js 22",
+      "texts": {
+        "ru": {
+          "title": "Node.js 22"
+        }
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "optional": true,
+      "artifact": {
+        "name": "jap-node22@22.23.4.tgz",
+        "url": "https://github.com/waliworld/iDrive8-RideTube/releases/download/stable-1/jap-node22@22.23.4.tgz",
+        "sha256": "96e78d2f70c8febbd415ec758e227616b585134a02d50132b6a74499e44ac50a",
+        "size": 50538736
+      }
+    },
+    {
+      "id": "rezka-video-d",
+      "kind": "tool",
+      "version": "0.2.9",
+      "title": "Elet Media · Video",
+      "texts": {
+        "ru": {
+          "title": "Elet Media · Видео"
+        }
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "mgu-render": "0.6.29"
+      },
+      "optional": true,
+      "artifact": {
+        "name": "rezka-video-d@0.2.9.tgz",
+        "url": "https://github.com/elet-ai-lab/elet-media/releases/download/v0.4.103/rezka-video-d%400.2.9.tgz",
+        "sha256": "3e68eaf27208d8d739bdb42a2d1c6999185410600b5bfb833471cee011501047",
+        "size": 494495
+      }
+    },
+    {
+      "id": "rezka-vk-guest",
+      "kind": "tool",
+      "version": "0.2.9",
+      "title": "Elet Media · VK",
+      "texts": {
+        "ru": {
+          "title": "Elet Media · VK"
+        }
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "mgu-browser-engine": "0.1.0",
+        "jap-node22": "22.23.4",
+        "mgu-python": "1.0.3",
+        "mgu-uplink": "0.7.20"
+      },
+      "optional": true,
+      "artifact": {
+        "name": "rezka-vk-guest@0.2.9.tgz",
+        "url": "https://github.com/elet-ai-lab/elet-media/releases/download/v0.4.103/rezka-vk-guest%400.2.9.tgz",
+        "sha256": "08f935243ead169d0171caadca2059b0d13904033a2a092537a79f6a3599cd41",
+        "size": 13499192
+      },
+      "uninstallable": true
+    },
+    {
+      "id": "elet-channel",
+      "kind": "tool",
+      "version": "0.1.2",
+      "title": "Elet Media updates",
+      "optional": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "mgu-deploy": "0.8.34"
+      },
+      "artifact": {
+        "name": "elet-channel@0.1.2.tgz",
+        "url": "https://github.com/elet-ai-lab/elet-media/releases/download/v0.4.103/elet-channel%400.1.2.tgz",
+        "size": 23196,
+        "sha256": "dd4614aa2145b3362a8b9c252ae80358c9841ed2f4f185945fde8de6480801c0"
+      }
+    },
+    {
+      "id": "rezka-yt-audio",
+      "title": "Elet Media YouTube audio",
+      "version": "0.1.2",
+      "kind": "tool",
+      "requires": {
+        "mgu-python": "1.0.3"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true,
+      "artifact": {
+        "name": "rezka-yt-audio@0.1.2.tgz",
+        "size": 16722,
+        "sha256": "aaa81cf2efa68f842b36dbe70076a46e4a27d1379458f2e21bc7f6cc11846a44",
+        "url": "rezka-yt-audio@0.1.2.tgz"
+      }
+    }
+  ]
+}
