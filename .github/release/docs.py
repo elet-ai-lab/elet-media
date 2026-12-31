@@ -24,9 +24,9 @@ def body(ota):
 
 {plain(ota)}
 
-**First install** · Choose one source in MGU Store. Enter `https://elet.ai/7` or select GitHub → `elet-ai-lab/elet-media` → **Releases**. [Installation guide]({HOME}/blob/main/INSTALL.md#first-install)
+**First install** · In MGU Store, select **GitHub** → `elet-ai-lab/elet-media` → **Releases**. [Installation guide]({HOME}/blob/main/INSTALL.md#first-install)
 
-**Already installed?** Keep your current source and [update in Elet Media]({HOME}/blob/main/INSTALL.md#already-installed). Use video only while parked in P.
+**Already installed?** Use [Update in MGU Store or switch from a saved web address]({HOME}/blob/main/INSTALL.md#already-installed). Use video only while parked in P.
 
 MGU Store checks the four Elet packages and downloads five dependencies from their publishers. [Sizes and SHA-256]({HOME}/blob/v{v}/INSTALL.md#download-sizes) · [Playback sources]({HOME}/tree/v{v}/video-service) · [Notices]({HOME}/blob/main/NOTICE.md) · [Privacy]({HOME}/blob/main/PRIVACY.md)
 

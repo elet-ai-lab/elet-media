@@ -8,7 +8,7 @@
 
 ## Before you start
 
-**Which version should I use?** For a first install, check the refreshed official Store source below. For an update, use the app’s signed update check. The [download table](#download-sizes) describes a tested release. Newer builds can reach the app before this page changes. Never install an older build to match an example here.
+**Which version should I use?** Refresh the GitHub source in MGU Store and check the version on the Elet Media card. The [download table](#download-sizes) describes a tested release. Never downgrade to match an example. If you joined the [separate YouTube TV pilot](https://github.com/elet-ai-lab/elet-media-beta#readme), stay on that channel and follow its instructions.
 
 **Stop** if the source is unfamiliar, the refreshed offer conflicts with the catalog, or a signature, checksum or package verification fails. Do not bypass a warning or switch to an unverified source. [Get help](#if-setup-stops).
 
@@ -22,38 +22,35 @@ Check available space, a current backup and a recovery plan. Keep the car in Par
 
 On a [prepared iDrive 7](COMPATIBILITY.md), you can install directly in the car without a computer or USB drive. [Check your setup first](#before-you-start).
 
-**Already have Elet Media or an Elet source?** Keep it. The original long address and the backup source still work. Do not add the short address as a second source. If the app is installed, [update in the app](#already-installed). If only the source is present, refresh it and continue at step 3.
-
-1. For a new setup, open **MGU Store → Sources → Add source**.
-2. Choose **one** source. If you came from the GitHub listing, follow [GitHub Releases](#github-releases) instead of entering the address below. Otherwise, enter the short address once. If the field already shows `https://`, type only `elet.ai/7`. Check the full address before confirming.
-
-```text
-https://elet.ai/7
-```
-
-3. Refresh the source and find **Elet Media** on the **Store** tab. Confirm that there is exactly one entry from the selected official source. Check that the version in the installation prompt matches the refreshed listing. If the entry is missing, duplicated or inconsistent, [stop and ask for help](#if-setup-stops).
-4. Select **Install** once. Store queues the required components automatically.
-
-The short address returns the Store catalog directly. Seeing JSON in a browser is normal. Use it only in MGU Store. App updates, pairing QR codes and test videos use different routes.
-
-[Matching video service and decoder sources](https://github.com/elet-ai-lab/elet-media/tree/e246a76c20725f33b3046534f926f050827c3756/video-service) · [Licenses and FFmpeg sources](NOTICE.md#finding-the-source-materials) · [Download sizes](#download-sizes)
-
-If the primary source is unreachable, ask for help before changing sources. Do not keep two Elet sources active together.
-
-Keep the network connected while the queue runs. After it finishes, wait for the next normal head unit startup. Check that **Settings → About** shows the version you selected before [testing playback](#first-minute-in-the-app).
+**Already have an Elet source?** [Check your current source](#already-installed) first.
 
 ### GitHub Releases
 
-For a **first install with no Elet source**, select GitHub in MGU Store and enter `elet-ai-lab/elet-media`. Choose **Releases**. Skip the branch and tag options. Return to [step 3](#first-install) to refresh and install. The Store reads the catalog, checks the packages and queues dependencies. You do not need to download the ZIP, individual packages or JSON file yourself.
+1. Open **MGU Store → Sources → Add source → GitHub**.
+2. Enter only the repository name shown below. Leave the branch and tag blank.
 
-If an Elet source is already saved, keep it. If the catalog is unavailable or entries appear twice, stop and [ask for help](#if-setup-stops).
+   ```text
+   elet-ai-lab/elet-media
+   ```
+
+3. Select **Releases**. Wait for **9 components**. The catalog and packages come from GitHub. Store handles dependencies. You do not need to download a ZIP or JSON file yourself.
+4. Refresh the **Store** tab. Check for one **Elet Media** card and a matching version in the install prompt. Select **Install** once. If anything differs, [stop and ask for help](#if-setup-stops).
+
+Keep the network connected while the queue runs. After it finishes, wait for the next normal head unit startup. Check **Settings → About** before [testing playback](#first-minute-in-the-app).
+
+[Matching video service and decoder sources](video-service/README.md) · [Licenses and FFmpeg sources](NOTICE.md#finding-the-source-materials) · [Download sizes](#download-sizes)
 
 ## Already installed
 
-1. Note the installed version in **Settings → About**. Keep your existing Store source. Never downgrade or add a second source. You do not need to enter `elet.ai/7` to update.
-2. Open **Settings → Support → App update → Check now**. No address is required. Starting with 0.4.98, the updater can try a GitHub backup if the primary download is unreachable. The same signature and checksum checks apply. Earlier versions may still need the primary connection. If the app reports that you are up to date, [try the sync timer](#first-minute-in-the-app). If the check fails, [stop and ask for help](#if-setup-stops).
-3. For a verified newer offer, review the target version, packages, size and release notes shown in the app. If the updater does not recognize your installation, asks for recovery or shows an unclear plan, stop and ask for help. [Tested paths for the documented build](#download-sizes).
-4. Select **Download and install** once. Confirm the offered version in **Settings → About** after completion. If it differs, do not retry before [checking the result](#if-setup-stops).
+Note your version in **Settings → About**. Wait for any downloads to finish. Keep Elet Media, your profile and all shared components installed.
+
+- **Already using GitHub Releases?** Refresh the existing `elet-ai-lab/elet-media` source. Do not add it again.
+- **Using a saved web address?** Save the original source details for recovery. Follow [steps 1–3](#github-releases). If GitHub cannot load all nine components, keep the old source and stop. Once the GitHub catalog is available, remove **only the previous Elet source entry** in Sources. Do not uninstall the app. If Store asks to remove software, cancel and [get help](#if-setup-stops).
+- **Using the separate pilot?** Keep its [beta source](https://github.com/elet-ai-lab/elet-media-beta#readme). Do not switch to a lower version.
+
+Refresh Store. Open **Elet Media → Update** only if a newer version is offered on a single card. Check the version and packages before confirming once. When the queue finishes, check the installed version, watch history and settings. If no update appears, check the current version before trying again.
+
+**To use GitHub for downloads**, update through MGU Store. The built-in updater in earlier builds can still contact Elet through Cloudflare. Changing the Store source does not change it. To stop automatic checks in those builds, turn off **Settings → Support → App update → Auto-check**. [Network details](PRIVACY.md#what-still-happens-with-sharing-off).
 
 ## Download sizes
 
@@ -105,28 +102,15 @@ Anyone can download these sources for free. Do not enter these links in Store.
 
 Open Elet Media from the apps menu. On first launch, **No thanks** declines daily reporting. Choosing usage statistics in the opening dialog also enables [search outcome counts](PRIVACY.md#search-statistics). Monthly counting has its own switch under **Settings → Privacy**. Tap **RU → EN** on Home for English.
 
-**Try the sync timer while parked in P.** No video service account is needed. [What happens when you play the clip](PRIVACY.md#what-still-happens-with-sharing-off).
+Use a video you have permission to play. Stay parked in P.
 
-1. Open **Settings → Technical → Advanced** (the row marked **HLS links**). In **Saved links**, choose **Add link**.
-2. The HTTPS prefix is already there. Type only `elet-updates.elet.ai/v` and select **Done → Watch**. The app saves the address. Never include a password or access token. This video address does not belong in MGU Store. For a silent full-screen demo, [try the ferry](#try-the-ferry).
-3. **Play.** The 96-second clip flashes two markers and plays a short tone every two seconds. Check whether they line up. Pause, resume and skip ten seconds in each direction.
-4. **Leave and resume.** After a minute, note the playback time. Use **Back** to leave full screen, close the player and return to Home. Slide right on **Continue watching**. Note the first time shown. [A few seconds may repeat](COMPATIBILITY.md#test-results-for-0494).
-5. **Return to iDrive.** Check normal controls. After the next normal sleep cycle, check whether Elet Media starts again. Stop immediately if a vehicle function is affected.
+1. Check that the sound matches the picture. Pause, resume and skip ten seconds in each direction.
+2. After a minute, note the playback time. Use **Back** to leave full screen, close the player and return to Home. Slide right on **Continue watching**. Note the first time shown. [A few seconds may repeat](COMPATIBILITY.md#test-results-for-0494).
+3. Return to iDrive and check normal controls. After the next normal sleep cycle, check whether Elet Media starts again. Stop immediately if a vehicle function is affected.
 
 ## Try the ferry
 
-**The Last Ferry is silent.** To check audio sync, use the [timer with a tone](#first-minute-in-the-app) instead. Both clips run for 96 seconds and use the same host. Check the last letter of the address.
-
-1. While parked in P, open **Settings → Technical → Advanced → Saved links**. If the ferry is already saved, choose **Watch** and skip to step 3.
-2. Select **Add link**. After the built-in `https://`, type only the line below. Choose **Done → Watch**.
-
-```text
-elet-updates.elet.ai/f
-```
-
-3. Tap the picture. **Fill screen** crops the edges to use the whole display. **Fit video** shows the entire frame.
-
-This [AI-generated shot](NOTICE.md#demonstration-footage) loops forward and backward. The link stays on the device and playback can appear in your history. [What the server receives](PRIVACY.md#what-still-happens-with-sharing-off).
+Watch [The Last Ferry on GitHub](assets/resume.mp4?raw=1) for a six-second, silent preview. The [edited demo](NOTICE.md#demonstration-footage) shows the emulator. To try the controls in the car, play your own video and tap the picture. **Fill screen** crops the edges to use the whole display. **Fit video** shows the entire frame.
 
 ## Send a private result
 

@@ -15,15 +15,15 @@ English and Russian · Prepared BMW iDrive 7 with MGU Store · **Parked in P onl
   <img width="100%" src="assets/resume.webp" alt="The blue slider moves right and The Last Ferry resumes across the full display.">
 </picture>
 
-*The Last Ferry* · [Try this clip in Elet Media](INSTALL.md#try-the-ferry) · [Edited 0.4.94 emulator demo](NOTICE.md#demonstration-footage) · [Download MP4 (6 s)](assets/resume.mp4?raw=1) · [Still image](assets/home-en.png)
+*The Last Ferry* · [Full-screen controls](INSTALL.md#try-the-ferry) · [Edited 0.4.94 emulator demo](NOTICE.md#demonstration-footage) · [Download MP4 (6 s)](assets/resume.mp4?raw=1) · [Still image](assets/home-en.png)
 
 ## Try the beta
 
 No signup required. [Check your setup](COMPATIBILITY.md) before installing. [What changed in 0.4.103](CHANGELOG.md) · [Known issues](#known-issues)
 
-- **First install** · In [MGU Store → Sources → Add source](INSTALL.md#first-install), enter `https://elet.ai/7`. If `https://` is already there, type only `elet.ai/7`.
-- **Already installed?** [Check for updates in the app](INSTALL.md#already-installed). Keep your current Store source. Do not add a second one.
-- **Ready to play?** [Check sound and picture](INSTALL.md#first-minute-in-the-app) with the 96-second timer. No video account needed.
+- **First install** · In [MGU Store → Sources → Add source](INSTALL.md#first-install), select **GitHub** → `elet-ai-lab/elet-media` → **Releases**.
+- **Already installed?** [Switch from an older source or update through Store](INSTALL.md#already-installed). Keep the app installed.
+- **Ready to play?** [Check playback and resume](INSTALL.md#first-minute-in-the-app) with a video you can use.
 - **Finished a test?** [Send a private result](INSTALL.md#send-a-private-result) in English or Russian. A successful test helps too.
 
 **Quick start** · [English PDF](guides/Elet-Media-EN.pdf) · [Памятка на русском (PDF)](guides/Elet-Media-RU.pdf)
@@ -34,7 +34,7 @@ No signup required. [Check your setup](COMPATIBILITY.md) before installing. [Wha
 
 The badge shows the latest [release workflow result](https://github.com/elet-ai-lab/elet-media/actions/workflows/id7-releases.yml) on the main branch. A full check includes all nine downloads. Routine checks can finish without downloading the packages. See [release notes](CHANGELOG.md) and [in-car results](COMPATIBILITY.md#vehicle-tests).
 
-If a check fails, keep your current source and [check for updates in the app](INSTALL.md#already-installed). Stop if the app reports a signature or checksum error. [Get help](INSTALL.md#if-setup-stops).
+If a check fails, wait for a successful check before installing. Stop if Store reports a signature or checksum error. [Get help](INSTALL.md#if-setup-stops).
 
 ## FAQ
 
@@ -46,18 +46,18 @@ Playback requires the car to be parked in P. If a normal vehicle function is aff
 </details>
 
 <details>
-<summary><strong>Which address goes where?</strong></summary>
+<summary><strong>What do I enter in MGU Store?</strong></summary>
 
-- **First install** · Use `https://elet.ai/7` only as the [Store source](INSTALL.md#first-install). It opens a catalog in a browser. It is separate from phone pairing and video links. If you came from an app catalog, [choose GitHub → Releases](INSTALL.md#github-releases) instead of the short address. Use one source only. The ZIP is for developers.
-- **Update** · Open **Settings → Support → App update** in Elet Media. No address to enter.
-- **Test videos** · Open [Saved links](INSTALL.md#first-minute-in-the-app) in Elet Media. The app supplies `https://` for you. The timer has sound. [The ferry](INSTALL.md#try-the-ferry) is silent.
+Choose **GitHub** and enter only `elet-ai-lab/elet-media`. Choose **Releases** and leave the branch and tag blank. The main catalog lists nine components. Store downloads them from GitHub. You do not need a website address, a ZIP file or a GitHub account.
+
+[Switch from a saved web address](INSTALL.md#already-installed) · [Russian quick start](guides/Elet-Media-RU.pdf)
 
 </details>
 
 <details>
 <summary><strong>What if Store shows a different version or two copies?</strong></summary>
 
-Refresh the [official Store source](INSTALL.md#first-install). Its live version can be newer than the examples here. If two copies appear, the source is unfamiliar or the offered version disagrees with the refreshed catalog, [stop and ask for help](INSTALL.md#if-setup-stops). For an existing installation, [update inside the app](INSTALL.md#already-installed).
+Refresh the [official Store source](INSTALL.md#first-install). Its live version can be newer than the examples here. If two copies appear, the source is unfamiliar or the offered version disagrees with the refreshed catalog, [stop and ask for help](INSTALL.md#if-setup-stops). For an existing installation, [check the Store update steps](INSTALL.md#already-installed).
 
 </details>
 
@@ -75,7 +75,7 @@ The only vehicle I’ve tested personally is a BMW X7. **[Check the tested versi
 | System | What we know |
 | --- | --- |
 | **BMW X7 · iDrive 7** | [0.4.87–0.4.89](COMPATIBILITY.md#vehicle-tests) · Search, controller navigation, updates and short playback sessions on one car. |
-| **iDrive 7 test profiles** | [0.4.100](COMPATIBILITY.md#test-results-for-04100) · All nine packages installed on a Linux model using the short address. Signed updates were checked separately. |
+| **iDrive 7 test profiles** | [0.4.100](COMPATIBILITY.md#test-results-for-04100) · All nine packages installed on a Linux model using an earlier Store source. Signed updates were checked separately. |
 | **Other BMW models with iDrive 7** | No published results yet. [Share your experience](#share-feedback). |
 | **iDrive 8, 8.5 and 9** | Outside this beta. |
 

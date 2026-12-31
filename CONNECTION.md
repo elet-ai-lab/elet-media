@@ -4,7 +4,7 @@
 
 ## English
 
-**First install only** · In [MGU Store](INSTALL.md#first-install), enter `https://elet.ai/7` or just `elet.ai/7` if `https://` is prefilled. Keep an existing source. Do not enter this address for pairing, updates or playback.
+**Install or update** · In [MGU Store](INSTALL.md#first-install), choose **GitHub** → `elet-ai-lab/elet-media` → **Releases**. [Switch from a saved web address](INSTALL.md#already-installed). Phone pairing is separate.
 
 **Start with Direct.** No VLESS profile is required to install or update Elet Media. If a YouTube search or HDRezka request fails, check the car’s connection first. While parked in P, try the [sync timer](INSTALL.md#first-minute-in-the-app) and repeat the same search. Test search and playback separately.
 
@@ -32,7 +32,7 @@ For [private feedback](INSTALL.md#send-a-private-result), include the version, s
 
 ## RU
 
-**Только для первой установки** · В MGU Store → Sources → Add source введите `https://elet.ai/7`. Если `https://` уже есть, допишите только `elet.ai/7`. Если источник уже добавлен, оставьте его. Второй не нужен. Для обновления выберите **Настройки → Поддержка → Обновление приложения → Проверить сейчас**. Короткий адрес не подходит для QR или видео. [Памятка по установке (PDF)](guides/Elet-Media-RU.pdf)
+**Установка и обновление** · В MGU Store откройте «Источники» → «Добавить источник» → **GitHub** → `elet-ai-lab/elet-media` → **«Релизы»**. Если GitHub уже добавлен, обновите список. [Переход со старого адреса и обновление через Store](guides/Elet-Media-RU.pdf). Для привязки телефона нужен отдельный QR-код.
 
 **Сначала проверьте прямое подключение.** Для установки и обновления Elet Media профиль VLESS не требуется. Если не работает поиск YouTube или запрос к HDRezka, проверьте интернет на головном устройстве. На стоянке в P запустите [таймер со звуком](INSTALL.md#first-minute-in-the-app) и повторите тот же поиск. Поиск и запуск видео проверяйте отдельно.
 

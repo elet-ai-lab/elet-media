@@ -3,7 +3,7 @@ import re
 from urllib.parse import unquote, urlsplit
 
 from core import APP, ROOT, candidate, parts, require, signed, version
-from docs import END, FILES, HOME, MARK, docs, overview, plain
+from docs import END, FILES, HOME, MARK, body, docs, overview, plain
 
 WORKFLOW = HOME+'/actions/workflows/id7-releases.yml'
 BADGE = f'[![ID7 release checks]({WORKFLOW}/badge.svg?branch=main)]({WORKFLOW})'
@@ -68,8 +68,16 @@ def validate(files, ota, store, refs):
     require(overview(readme)==v and readme.count(BADGE)==1 and
             f'[What changed in {v}](CHANGELOG.md)' in readme and
             '[Update status](#update-status)' in readme, 'README version or status')
-    require('https://elet.ai/7' in readme and '\nhttps://elet.ai/7\n' in files['INSTALL.md'],
-            'first install source')
+    route = '**GitHub** → `elet-ai-lab/elet-media` → **Releases**'
+    instructions = files['INSTALL.md'].split('## First install',1)[-1].split('## Already installed',1)[0]
+    require(route in readme and route in body(ota)
+            and 'Add source → GitHub' in instructions
+            and '\n   elet-ai-lab/elet-media\n' in instructions
+            and 'Select **Releases**' in instructions, 'first install source')
+    pages = [*files.values(), body(ota), (SITE/'CONNECTION.md').read_text(encoding='utf8'),
+             (SITE/'PRIVACY.md').read_text(encoding='utf8')]
+    require(not any(re.search(r'\belet\.ai/(?:7\b|[vf]\b|(?:store/)?id7/)', page, re.I)
+                    for page in pages), 'legacy download address')
     require(re.findall(r'^\*\*Open beta ([\d.]+)\*\*',files['ROADMAP.md'],re.M)==[v],
             'Roadmap version')
     log = files['CHANGELOG.md']

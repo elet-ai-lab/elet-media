@@ -27,7 +27,7 @@ The open beta is available without signup. GitHub’s automatic source archives 
 
 ## 0.4.100 · Store and in-app update · 27 December 2026
 
-- **First install** · Use `https://elet.ai/7` in [MGU Store](INSTALL.md#first-install). If the field includes `https://`, enter only `elet.ai/7`. Existing users should [update in the app](INSTALL.md#already-installed) and keep their current source.
+- [Install through GitHub Releases](INSTALL.md#first-install) or [update in MGU Store](INSTALL.md#already-installed).
 - **Connection check** · VLESS distinguishes server lookup failures from client startup errors. If QQ fails and the app offers Chrome, you can test it before saving. [English](CONNECTION.md#english) · [На русском](CONNECTION.md#ru)
 - **Phone pairing** · The pairing pages were updated for WebKit. Scan a fresh QR if an earlier transfer failed.
 
@@ -39,7 +39,7 @@ This release added XHTTP and REALITY for compatible VLESS profiles and a YouTube
 
 ## 0.4.98 · Store and in-app update · 27 December 2026
 
-- **Downloads.** The 0.4.98 updater can use a verified GitHub backup when the primary connection fails. Keep your existing Store source. [Update in the app](INSTALL.md#already-installed).
+- **Downloads.** The 0.4.98 updater can use a verified GitHub backup when the primary connection fails. [Current Store instructions](INSTALL.md#already-installed).
 - **Phone pairing.** If the standard page doesn’t load, request a fresh QR for the alternate address. [English](CONNECTION.md#english) · [На русском](CONNECTION.md#ru)
 - **Search statistics.** Choosing usage statistics at first launch includes daily outcome counts by service. Previous consent alone leaves this off. [Review the setting](PRIVACY.md#search-statistics).
 
@@ -47,7 +47,7 @@ This release added XHTTP and REALITY for compatible VLESS profiles and a YouTube
 
 ## 0.4.97 · Store and in-app update · 26 December 2026
 
-**Previous release.** [Install with MGU Store](INSTALL.md#first-install) or [update inside Elet Media](INSTALL.md#already-installed).
+**Previous release.** [Install with MGU Store](INSTALL.md#first-install) or [update through Store](INSTALL.md#already-installed).
 
 - YouTube search and HDRezka can now show a connection tip after certain failures if Elet is reachable. If the selected service already uses VLESS, the app suggests checking that server.
 - The tip cannot establish why a request failed. Empty results, sign-in issues, certificate errors, quota errors and server errors do not trigger it.
@@ -59,7 +59,7 @@ This release added XHTTP and REALITY for compatible VLESS profiles and a YouTube
 
 **Previous release.** This build introduced one optional personal VLESS profile for selected services. The profile and service routes start off. Pairing uses a phone and a code shown on both screens. [Review what is transferred and stored](PRIVACY.md#optional-vless-profile) before pairing.
 
-The Store source also accepts mixed case in the catalog path. Use the [canonical address](INSTALL.md#first-install) with lowercase `https://`.
+The Store source also accepts mixed case in the catalog path. For current installations, use [GitHub Releases](INSTALL.md#first-install).
 
 ## 0.4.95 · Store and in-app update · 26 December 2026
 

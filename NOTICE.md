@@ -14,7 +14,7 @@ The interface was recorded in the 0.4.94 emulator using sample history. We gener
 
 The [search demo](README.md#one-search-three-sources) uses the 0.4.94 emulator. We entered `ferry` once and supplied fictional responses locally for HDRezka, VK Video and YouTube. The titles, channels and durations are examples. We added the touch indicator and sample-data label and edited the timing. This demo shows the interface only. It does not measure live search speed or verify playback from any service.
 
-The [silent ferry clip](INSTALL.md#try-the-ferry) loops the generated shot forward and backward for 96 seconds. The [sync timer](INSTALL.md#first-minute-in-the-app) is a separate clip with audio.
+The [six-second preview](assets/resume.mp4?raw=1) is silent. The earlier 96-second test stream looped the ferry shot forward and backward. A separate timer clip was used to check audio sync.
 
 ## 0.4.95 through 0.4.100 · Playback components
 

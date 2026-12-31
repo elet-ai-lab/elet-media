@@ -4,7 +4,7 @@
 
 **Open beta 0.4.103** · [Release notes](CHANGELOG.md)
 
-[First install](INSTALL.md#first-install) · Choose one source in MGU Store. [Already installed?](INSTALL.md#already-installed) Keep your current source. [Check update status](README.md#update-status).
+[First install](INSTALL.md#first-install) · [Update through MGU Store](INSTALL.md#already-installed) · [Check update status](README.md#update-status)
 
 ## Now · verify the beta
 
@@ -28,7 +28,7 @@
 - More video sources that can share search and watch history.
 - Resuming after CarPlay navigation prompts.
 
-These ideas have no committed release date. New versions will appear in [GitHub Releases](https://github.com/elet-ai-lab/elet-media/releases). Install through [MGU Store](INSTALL.md#first-install) and update [inside the app](INSTALL.md#already-installed).
+These ideas have no committed release date. New versions will appear in [GitHub Releases](https://github.com/elet-ai-lab/elet-media/releases). Install through [MGU Store](INSTALL.md#first-install) and update [through Store](INSTALL.md#already-installed).
 
 ## How to help
 

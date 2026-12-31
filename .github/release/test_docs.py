@@ -26,6 +26,10 @@ class TestDocumentation(TestCase):
     def test_release_drift(self):
         for name,old,new in (
             ('README.md',BADGE,''),
+            ('README.md','**GitHub** → `elet-ai-lab/elet-media`','another source'),
+            ('INSTALL.md','   elet-ai-lab/elet-media\n','   elet-ai-lab/elet-media-beta\n'),
+            ('INSTALL.md','Select **Releases**','Select the branch'),
+            ('CHANGELOG.md','Test release.','Test release. https://elet.ai/7'),
             ('README.md','What changed in 999.0.1','What changed in 1.0.0'),
             ('README.md','assets/home-en.png','assets/absent.png'),
             ('README.md','#update-status','#missing-section'),
@@ -41,6 +45,13 @@ class TestDocumentation(TestCase):
                 damaged[name] = damaged[name].replace(old,new,1)
                 with self.assertRaises(ValueError):
                     validate(damaged,self.ota,self.store,self.refs)
+
+    def test_legacy_address_in_unrelated_section(self):
+        for name in ('README.md','INSTALL.md','ROADMAP.md'):
+            damaged = dict(self.files)
+            damaged[name] += '\nUse elet.ai/7 instead.\n'
+            with self.subTest(name=name),self.assertRaisesRegex(ValueError,'legacy download address'):
+                validate(damaged,self.ota,self.store,self.refs)
 
     def test_missing_release(self):
         damaged = dict(self.files)

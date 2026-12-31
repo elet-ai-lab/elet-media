@@ -8,7 +8,7 @@
 | --- | --- |
 | Head unit | iDrive 7 with MGU Store, the required SDK already present and the built-in Node runtime |
 | Installation tools | Store 0.4.103 requires MGU Updater 0.8.65 and mgu-deploy 0.8.34 or newer. |
-| Network | A stable connection for MGU Store or the in-app updater, including access to the required download hosts |
+| Network | A stable connection to GitHub and its download hosts for MGU Store |
 | Recovery | Enough space for the installation queue and a backup you or your installer can restore |
 
 This project does not supply an SDK or instructions for modifying a factory head unit. iDrive 8, 8.5 and 9 are outside the beta.
@@ -37,7 +37,7 @@ If you’d like your result listed, say whether we may publish an anonymous summ
 
 | Check | Result |
 | --- | --- |
-| [First install](INSTALL.md#first-install) | MGU Updater 0.8.65 and Deploy 0.8.34 installed all nine components from `https://elet.ai/7` on a Linux model of iDrive 7. Five services were waiting for the next system startup. |
+| [First install](INSTALL.md#first-install) | MGU Updater 0.8.65 and Deploy 0.8.34 installed all nine components from an earlier HTTPS source on a Linux model of iDrive 7. Five services were waiting for the next system startup. |
 | Update | From 0.4.99 the signed update selected only the app. In the model the saved position and settings survived. A repeat check offered nothing. Existing Store installations retained their source. |
 | Recovery | The test rejected a deliberately damaged installation. Automatic rollback was deferred. If setup stops, [get help before retrying](INSTALL.md#if-setup-stops). |
 | Pairing | WebKit and Chromium completed a test transfer through both QR addresses using a synthetic profile. On a test server that rejected QQ, the Chrome option worked after a separate test. |

@@ -14,7 +14,7 @@ A single job can publish. The presence of the reviewed `enabled` marker allows t
 
 ## Documentation checks
 
-The [status badge](../../README.md#update-status) follows this workflow on main. The release check compares current version labels, notes, download sizes, app SHA-256, tool versions and source links with the signed release and the matching Store catalog. It checks links to local files, sections, issue forms and version tags. Dated test results keep their original version numbers. A proposed release is checked before staging the beta and verified again after publication.
+The [status badge](../../README.md#update-status) follows this workflow on main. The release check compares current version labels, notes, download sizes, app SHA-256, tool versions and source links with the signed release and the matching Store catalog. It requires the GitHub Releases installation route and rejects legacy download addresses in the user guides and generated notes. It checks links to local files, sections, issue forms and version tags. Dated test results keep their original version numbers. A proposed release is checked before staging the beta and verified again after publication.
 
 ## Local checks
 
