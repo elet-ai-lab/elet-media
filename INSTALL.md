@@ -45,10 +45,10 @@ Keep the network connected while the queue runs. After it finishes, wait for the
 Note your version in **Settings → About**. Wait for any downloads to finish. Keep Elet Media, your profile and all shared components installed.
 
 - **Already using GitHub Releases?** Refresh the existing `elet-ai-lab/elet-media` source. Do not add it again.
-- **Using a saved web address?** Save the original source details for recovery. Follow [steps 1–3](#github-releases). If GitHub cannot load all nine components, keep the old source and stop. Once the GitHub catalog is available, remove **only the previous Elet source entry** in Sources. Do not uninstall the app. If Store asks to remove software, cancel and [get help](#if-setup-stops).
+- **Using a saved web address?** Save the original source details for recovery. Check that the installed app is named **Elet Media**. If the title differs or you have more than one Elet source already, stop and [ask for help](#if-setup-stops). Follow [steps 1–3](#github-releases). If GitHub cannot load all nine components, keep the old source and stop. Once the GitHub catalog is available, remove **only the previous Elet source entry** in Sources. Do not uninstall the app. If Store asks to remove software, cancel and [get help](#if-setup-stops).
 - **Using the separate pilot?** Keep its [beta source](https://github.com/elet-ai-lab/elet-media-beta#readme). Do not switch to a lower version.
 
-Refresh Store. Open **Elet Media → Update** only if a newer version is offered on a single card. Check the version and packages before confirming once. When the queue finishes, check the installed version, watch history and settings. If no update appears, check the current version before trying again.
+Refresh Store. If the card disappears, is duplicated, or still belongs to the old source, restore the saved source and [get help](#if-setup-stops). Do not reinstall. Open **Elet Media → Update** only if a newer version is offered on a single card. Check the version and packages before confirming once. When the queue finishes, check the installed version, watch history and settings. If no update appears, check the current version before trying again.
 
 **To use GitHub for downloads**, update through MGU Store. The built-in updater in earlier builds can still contact Elet through Cloudflare. Changing the Store source does not change it. To stop automatic checks in those builds, turn off **Settings → Support → App update → Auto-check**. [Network details](PRIVACY.md#what-still-happens-with-sharing-off).
 

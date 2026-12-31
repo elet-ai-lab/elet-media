@@ -6,7 +6,7 @@
 
 **Install or update** · In [MGU Store](INSTALL.md#first-install), choose **GitHub** → `elet-ai-lab/elet-media` → **Releases**. [Switch from a saved web address](INSTALL.md#already-installed). Phone pairing is separate.
 
-**Start with Direct.** No VLESS profile is required to install or update Elet Media. If a YouTube search or HDRezka request fails, check the car’s connection first. While parked in P, try the [sync timer](INSTALL.md#first-minute-in-the-app) and repeat the same search. Test search and playback separately.
+**Start with Direct.** No VLESS profile is required to install or update Elet Media. If a YouTube search or HDRezka request fails, check the car’s connection first. While parked in P, run a [playback check](INSTALL.md#first-minute-in-the-app) and repeat the same search. Test search and playback separately.
 
 Since 0.4.97 a connection tip can appear when Elet is reachable but a request to one of these services fails. The tip does not establish why it failed. Empty results, sign-in errors and certificate errors need separate checks. Never ignore a certificate warning.
 
@@ -34,7 +34,7 @@ For [private feedback](INSTALL.md#send-a-private-result), include the version, s
 
 **Установка и обновление** · В MGU Store откройте «Источники» → «Добавить источник» → **GitHub** → `elet-ai-lab/elet-media` → **«Релизы»**. Если GitHub уже добавлен, обновите список. [Переход со старого адреса и обновление через Store](guides/Elet-Media-RU.pdf). Для привязки телефона нужен отдельный QR-код.
 
-**Сначала проверьте прямое подключение.** Для установки и обновления Elet Media профиль VLESS не требуется. Если не работает поиск YouTube или запрос к HDRezka, проверьте интернет на головном устройстве. На стоянке в P запустите [таймер со звуком](INSTALL.md#first-minute-in-the-app) и повторите тот же поиск. Поиск и запуск видео проверяйте отдельно.
+**Сначала проверьте прямое подключение.** Для установки и обновления Elet Media профиль VLESS не требуется. Если не работает поиск YouTube или запрос к HDRezka, проверьте интернет на головном устройстве. На стоянке в P проверьте [воспроизведение видео](INSTALL.md#first-minute-in-the-app) и повторите тот же поиск. Поиск и запуск видео проверяйте отдельно.
 
 С версии 0.4.97 приложение может показать подсказку, если Elet доступен, а запрос к площадке не прошёл. Подсказка не устанавливает причину сбоя. Пустую выдачу, ошибки входа и сертификата проверяйте отдельно. Не игнорируйте предупреждения о сертификате.
 
